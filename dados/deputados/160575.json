@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 4,
-  "tramitacao": 100,
+  "tramitacao": 102,
   "encerrado": 9,
-  "sem_informacao": 9
+  "sem_informacao": 7
  },
  "projetos": [
   {
@@ -93,9 +93,9 @@
    "ano": 2026,
    "ementa": "Institui a Lei de Proteção da Soberania Econômica Nacional contra a Aplicação Extraterritorial de Medidas Estrangeiras, dispõe sobre a proteção das pessoas submetidas à jurisdição brasileira contra medidas coercitivas unilaterais incompatíveis com o ordenamento jurídico nacional, e dá outras providências.",
    "apresentacao": "2026-08-14",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643776",
    "primeiro_autor": false
   },
@@ -405,9 +405,9 @@
    "ano": 2026,
    "ementa": "Institui, no âmbito da Câmara dos Deputados, espaço de acolhimento e cuidado destinado a crianças que acompanhem suas mães, pais ou responsáveis durante a participação em atividades institucionais da Casa, especialmente audiências públicas, seminários, comissões, sessões solenes e demais eventos legislativos.",
    "apresentacao": "2026-11-25",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660026",
    "primeiro_autor": true
   },

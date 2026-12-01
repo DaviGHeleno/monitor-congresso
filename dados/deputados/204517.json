@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 4,
-  "tramitacao": 63,
+  "tramitacao": 64,
   "encerrado": 5,
-  "sem_informacao": 4
+  "sem_informacao": 3
  },
  "projetos": [
   {
@@ -80,9 +80,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei Complementar nº 212, de 13 de janeiro de 2025, para suspender, pelo prazo de 12 meses, a exigibilidade do pagamento das obrigações financeiras devidas pelos Estados e pelo Distrito Federal no âmbito do Programa de Pleno Pagamento de Dívidas dos Estados (Propag), em decorrência da reprogramação das entregas de recursos de que trata a Lei Complementar nº 176, de 29 de dezembro de 2020.",
    "apresentacao": "2026-11-26",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660269",
    "primeiro_autor": true
   },

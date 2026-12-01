@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 3,
-  "tramitacao": 87,
+  "tramitacao": 88,
   "encerrado": 5,
-  "sem_informacao": 8
+  "sem_informacao": 7
  },
  "projetos": [
   {
@@ -106,9 +106,9 @@
    "ano": 2026,
    "ementa": "Institui a Lei de Proteção da Soberania Econômica Nacional contra a Aplicação Extraterritorial de Medidas Estrangeiras, dispõe sobre a proteção das pessoas submetidas à jurisdição brasileira contra medidas coercitivas unilaterais incompatíveis com o ordenamento jurídico nacional, e dá outras providências.",
    "apresentacao": "2026-08-14",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643776",
    "primeiro_autor": true
   },
@@ -275,7 +275,7 @@
    "ano": 2026,
    "ementa": "Institui a Campanha Nacional de Conscientização para a Inclusão das Pessoas com Deficiência nas instituições de ensino da educação básica.",
    "apresentacao": "2026-04-09",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615043",
@@ -782,7 +782,7 @@
    "ano": 2024,
    "ementa": "Institui incentivo financeiro-educacional, na modalidade de poupança, destinado aos estudantes matriculados em cursos de ensino superior, e dá outras providências.",
    "apresentacao": "2024-11-01",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466483",

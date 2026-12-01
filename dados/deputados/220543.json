@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 3,
   "aprovado": 5,
-  "tramitacao": 112,
+  "tramitacao": 116,
   "encerrado": 22,
-  "sem_informacao": 16
+  "sem_informacao": 12
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Dispõe sobre medidas obrigatórias para o inventário, a preservação física e digital, a digitalização, a recuperação, o controle de qualidade, a indexação, a integração eletrônica e a pesquisa histórica dos acervos de guarda permanente do Registro Civil das Pessoas Naturais anteriores à vigência da Lei nº 6.015, de 31 de dezembro de 1973; institui o Programa Nacional de Preservação dos Acervos Históricos do Registro Civil das Pessoas Naturais; altera as Leis nº 6.015, de 31 de dezembro de 1973, nº 8.935, de 18 de novembro de 1994, nº 11.977, de 7 de julho de 2009, e nº 14.382, de 27 de junho de 2022; e dá outras providências.",
    "apresentacao": "2026-11-26",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660119",
    "primeiro_autor": true
   },
@@ -28,9 +28,9 @@
    "ano": 2026,
    "ementa": "Inclui a previsão de disque denúncia contra bullying na Lei nº 13.185, de 6 de novembro de 2015.",
    "apresentacao": "2026-11-23",
-   "situacao": null,
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2657767",
    "primeiro_autor": true
   },
@@ -93,9 +93,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei n° 8.069, de 13 de julho de 1990, para incentivar o estabelecimento de diretrizes de segurança na assistência ao trabalho de parto, promovendo a identificação precoce de sinais de distocias e de comprometimento materno ou fetal durante o trabalho de parto.",
    "apresentacao": "2026-09-17",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646662",
    "primeiro_autor": true
   },
@@ -106,9 +106,9 @@
    "ano": 2026,
    "ementa": "Institui o Programa Nacional de Acesso a Pesquisas e Ensaios Clínicos para Pessoas com Doenças Raras e Ultrarraras sem Tratamento Disponível, no âmbito do Sistema Único de Saúde (SUS), e dá outras providências.",
    "apresentacao": "2026-09-16",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646511",
    "primeiro_autor": true
   },
@@ -509,7 +509,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), a fim de instituir o Prontuário Único Nacional de Violência Doméstica.",
    "apresentacao": "2025-10-27",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2576298",
@@ -1432,7 +1432,7 @@
    "ano": 2023,
    "ementa": "Altera a Lei nº 12.651, de 25 de maio de 2012, para estabelecer a definição de “identidade ecológica” e regulamentar as hipóteses de compensação da Reserva Legal.",
    "apresentacao": "2023-11-28",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406887",

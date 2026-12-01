@@ -3,11 +3,37 @@
  "resumo": {
   "lei": 2,
   "aprovado": 2,
-  "tramitacao": 57,
+  "tramitacao": 58,
   "encerrado": 2,
-  "sem_informacao": 3
+  "sem_informacao": 4
  },
  "projetos": [
+  {
+   "id": 2660725,
+   "sigla": "PL",
+   "numero": 6022,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 12.007, de 29 de julho de 2009, para assegurar aos consumidores de serviços públicos ou privados, inclusive de abastecimento de água, esgotamento sanitário, distribuição de energia elétrica e serviços de valor adicionado, o acesso eletrônico a comprovantes individualizados de quitação de faturas.",
+   "apresentacao": "2026-11-30",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660725",
+   "primeiro_autor": true
+  },
+  {
+   "id": 2660724,
+   "sigla": "PL",
+   "numero": 6021,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 10.703, de 18 de julho de 2003, para tornar obrigatória a verificação biométrica por reconhecimento facial na identificação dos titulares de linhas de telefonia móvel pré-paga.",
+   "apresentacao": "2026-11-30",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660724",
+   "primeiro_autor": true
+  },
   {
    "id": 2651979,
    "sigla": "PL",
@@ -158,9 +184,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso a Informação), para dispor sobre a obrigatoriedade de disponibilização de informações em linguagem simples e acessível pelos entes da administração pública direta e indireta em seus portais e sítios eletrônicos oficiais.",
    "apresentacao": "2026-08-20",
-   "situacao": null,
+   "situacao": "Aguardando Apensação",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644304",
    "primeiro_autor": true
   },
@@ -392,7 +418,7 @@
    "ano": 2026,
    "ementa": "Denomina “Trevo Bispa Keila Campos Costa Ferreira” o complexo viário federal localizado no km 209,270 da BR-116/SP, no município de Guarulhos, Estado de São Paulo.",
    "apresentacao": "2026-02-02",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600195",
