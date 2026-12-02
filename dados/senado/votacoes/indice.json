@@ -1,5 +1,50 @@
 [
  {
+  "id": "7122",
+  "data": "2026-12-02",
+  "data_hora": "2026-12-02",
+  "descricao": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos do parecer da Comissão Diretora, em segundo turno.",
+  "resultado": "aprovada",
+  "tipo": "merito",
+  "proposicao": {
+   "id": 166999,
+   "sigla": "PEC",
+   "numero": 1,
+   "ano": 2025,
+   "ementa": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166999"
+  },
+  "totais": {
+   "Sim": 63,
+   "Presidente": 1
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "7121",
+  "data": "2026-12-02",
+  "data_hora": "2026-12-02",
+  "descricao": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos dos pareceres, em primeiro turno.",
+  "resultado": "aprovada",
+  "tipo": "merito",
+  "proposicao": {
+   "id": 166999,
+   "sigla": "PEC",
+   "numero": 1,
+   "ano": 2025,
+   "ementa": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166999"
+  },
+  "totais": {
+   "Sim": 59,
+   "Não": 1,
+   "Presidente": 1
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
   "id": "7120",
   "data": "2026-11-18",
   "data_hora": "2026-11-18",
