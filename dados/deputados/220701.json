@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 5,
-  "tramitacao": 103,
+  "tramitacao": 102,
   "encerrado": 16,
-  "sem_informacao": 19
+  "sem_informacao": 20
  },
  "projetos": [
   {
@@ -145,9 +145,9 @@
    "ano": 2026,
    "ementa": "Altera o art. 9º da Emenda Constitucional nº 132, de 20 de dezembro de 2023, para permitir a concessão de créditos do Imposto sobre Bens e Serviços através de fomento indireto a doadores e patrocinadores de projetos culturais e esportivos.",
    "apresentacao": "2026-06-10",
-   "situacao": "Aguardando Deliberação",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631190",
    "primeiro_autor": false
   },
@@ -340,7 +340,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para dispor sobre o perdimento de veículos utilizados no abandono de animais.",
    "apresentacao": "2025-08-21",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2551204",

@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 1,
-  "tramitacao": 68,
+  "tramitacao": 71,
   "encerrado": 5,
-  "sem_informacao": 9
+  "sem_informacao": 6
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 9.250, de 26 de dezembro de 1995, para assegurar prioridade na restituição do Imposto sobre a Renda das Pessoas Físicas aos contribuintes que tenham como dependentes crianças ou adolescentes com transtorno do espectro autista, deficiência ou doença grave.",
    "apresentacao": "2026-10-21",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648645",
    "primeiro_autor": true
   },
@@ -28,9 +28,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 15.432, de 13 de junho de 2026, para disciplinar a cessão dos direitos e obrigações decorrentes da delegação de serviços complementares de transporte público coletivo.",
    "apresentacao": "2026-09-21",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646874",
    "primeiro_autor": true
   },
@@ -54,7 +54,7 @@
    "ano": 2026,
    "ementa": "Denomina \"Rodovia André Luís Almeida\" o trecho de rodovia federal que liga o entroncamento com a rodovia MG-129 ao Distrito de Florália, no Município de Santa Bárbara, Estado de Minas Gerais.",
    "apresentacao": "2026-08-14",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643775",
@@ -613,9 +613,9 @@
    "ano": 2023,
    "ementa": "Dispõe sobre a proibição de reuso e o correto descarte de embalagens de tintas imobiliárias e produtos correlatos em todo o território nacional afim de proteger a saúde humana e animal.",
    "apresentacao": "2023-10-24",
-   "situacao": null,
+   "situacao": "Aguardando Recurso",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2398549",
    "primeiro_autor": true
   },

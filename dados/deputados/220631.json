@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 1,
-  "tramitacao": 30,
+  "tramitacao": 29,
   "encerrado": 5,
-  "sem_informacao": 0
+  "sem_informacao": 1
  },
  "projetos": [
   {
@@ -106,9 +106,9 @@
    "ano": 2024,
    "ementa": "Dispõe sobre a análise e remediação de solos e alimentos em áreas afetadas por enchentes causadas por eventos climáticos intensos e dá outras providências.",
    "apresentacao": "2024-08-15",
-   "situacao": "Pronta para Pauta",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453445",
    "primeiro_autor": true
   },

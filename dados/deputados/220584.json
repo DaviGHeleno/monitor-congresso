@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 4,
-  "tramitacao": 58,
+  "tramitacao": 60,
   "encerrado": 7,
-  "sem_informacao": 7
+  "sem_informacao": 5
  },
  "projetos": [
   {
@@ -15,7 +15,7 @@
    "ano": 2026,
    "ementa": "Institui a Semana Nacional de Conscientização sobre a Doação e a Transfusão de Sangue em Cães e Gatos.",
    "apresentacao": "2026-11-23",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2657828",
@@ -28,7 +28,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 9.503, de 1997 (Código de Trânsito Brasileiro), para criar o Registro Nacional de Identificação de Emergência de Motociclistas (RENIEM).",
    "apresentacao": "2026-11-19",
-   "situacao": "Aguardando Autorização do Despacho",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655580",
@@ -41,9 +41,9 @@
    "ano": 2026,
    "ementa": "Dispõe sobre a comercialização, do fornecimento e do consumo de bebidas alcoólicas em parques aquáticos, parques de diversões e parques temáticos que disponham de atrações mecânicas ou atividades recreativas de risco, e dá outras providências.",
    "apresentacao": "2026-10-27",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648974",
    "primeiro_autor": true
   },
@@ -54,9 +54,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para prever, nos planos privados de assistência à saúde, a cobertura do serviço de cuidador de pessoa idosa no âmbito da internação domiciliar prestada em substituição à internação hospitalar.",
    "apresentacao": "2026-09-29",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647194",
    "primeiro_autor": true
   },
@@ -171,7 +171,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 15.202, de 11 de setembro de 2025, para incluir os profissionais da educação escolar básica entre os destinatários do documento de identificação nacional.",
    "apresentacao": "2026-02-02",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600073",
@@ -184,7 +184,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, que institui a Política Nacional de Busca de Pessoas Desaparecidas, a fim de dispor sobre a divulgação de informações de pessoas desaparecidas no âmbito do portal digital único e das redes sociais do Poder Executivo federal.",
    "apresentacao": "2025-12-03",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2592000",

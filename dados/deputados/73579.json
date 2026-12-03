@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 9,
-  "tramitacao": 233,
+  "tramitacao": 234,
   "encerrado": 24,
-  "sem_informacao": 12
+  "sem_informacao": 11
  },
  "projetos": [
   {
@@ -28,9 +28,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para disciplinar a informação ao consumidor sobre a redução quantitativa de produtos comercializados no mercado nacional, e dá outras providências.",
    "apresentacao": "2026-08-10",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642394",
    "primeiro_autor": true
   },
@@ -210,7 +210,7 @@
    "ano": 2026,
    "ementa": "Altera os Anexos XI e XVII da Lei Complementar nº 214, de 16 de janeiro de 2025, e acrescenta o art. 413 A à mesma lei, para dispor sobre veículos, aeronaves e embarcações destinados a órgãos estatais de defesa, segurança pública e inteligência, e dá outras providências.",
    "apresentacao": "2026-10-21",
-   "situacao": "Aguardando Autorização do Despacho",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648638",
@@ -1471,7 +1471,7 @@
    "ano": 2024,
    "ementa": "Altera o artigo 261 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal Brasileiro, para dispor sobre aquisição, preparação ou utilização de embarcação ou aeronave para ato de violência, inclui o art. 261-A à referida lei, para estabelecer como crime a direção de aeronave sem o devido licenciamento,  revoga os artigos 33 e 35 da Lei nº 3.688, de 3 de outubro de  1941,e dá outras providências.",
    "apresentacao": "2024-07-10",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448532",

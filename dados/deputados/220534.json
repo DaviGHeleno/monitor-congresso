@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 4,
-  "tramitacao": 143,
+  "tramitacao": 144,
   "encerrado": 8,
-  "sem_informacao": 9
+  "sem_informacao": 8
  },
  "projetos": [
   {
@@ -80,9 +80,9 @@
    "ano": 2026,
    "ementa": "Institui o Programa Nacional Movimento 60+ e o Crédito Movimento 60+, destinados a ampliar o acesso de pessoas idosas de baixa renda à prática regular de atividade física, mediante rede credenciada e contrapartida dos prestadores, e dá outras providências",
    "apresentacao": "2026-08-28",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644815",
    "primeiro_autor": true
   },
@@ -496,7 +496,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 11.346, de 15 de setembro de 2006, para instituir o Programa Nacional Armazém Solidário (Pronas) e dá outras providências",
    "apresentacao": "2025-09-04",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557351",

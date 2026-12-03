@@ -3,7 +3,7 @@
  "resumo": {
   "lei": 0,
   "aprovado": 3,
-  "tramitacao": 111,
+  "tramitacao": 112,
   "encerrado": 17,
   "sem_informacao": 16
  },
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Institui a Política Nacional de Transparência, Controle da Qualidade e Combate à Adulteração de Suplementos Alimentares; estabelece diretrizes para monitoramento laboratorial, autocontrole, rastreabilidade, divulgação de informações, recolhimento de produtos e fiscalização do comércio eletrônico; altera a Lei nº 6.437, de 20 de agosto de 1977; e dá outras providências.",
    "apresentacao": "2026-10-21",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648697",
    "primeiro_autor": true
   },
@@ -28,9 +28,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para proibir, em todo o território nacional, a fabricação, a importação, a comercialização e o uso de fantasias, alegorias, adereços e ornamentos confeccionados com partes de origem animal, estabelecer mecanismos de fiscalização e responsabilização administrativa e dá outras providências.",
    "apresentacao": "2026-10-21",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648636",
    "primeiro_autor": true
   },
@@ -124,6 +124,19 @@
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2628183",
    "primeiro_autor": true
+  },
+  {
+   "id": 2627301,
+   "sigla": "PL",
+   "numero": 2562,
+   "ano": 2026,
+   "ementa": "Acrescenta a alínea k ao inciso II do art. 8º da Lei nº 9.250, de 26 de dezembro de 1995, para admitir a dedução de despesas com saúde veterinária, alimentação e bem-estar de animais domésticos na apuração da base de cálculo do Imposto de Renda da Pessoa Física.",
+   "apresentacao": "2026-05-22",
+   "situacao": "Tramitando em Conjunto",
+   "situacao_data": null,
+   "categoria": "tramitacao",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2627301",
+   "primeiro_autor": false
   },
   {
    "id": 2617406,
@@ -743,7 +756,7 @@
    "ano": 2025,
    "ementa": "Altera o art. 24 da Lei nº 11.340, de 7 de agosto de 2006, para incluir novas medidas protetivas patrimoniais em casos de violência doméstica e familiar.",
    "apresentacao": "2025-02-04",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482875",

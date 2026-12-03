@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 5,
   "aprovado": 11,
-  "tramitacao": 481,
+  "tramitacao": 479,
   "encerrado": 18,
-  "sem_informacao": 13
+  "sem_informacao": 15
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 13.185, de 6 de novembro de 2015, para estabelecer procedimentos obrigatórios de prevenção e enfrentamento à intimidação sistemática (bullying) nos estabelecimentos de ensino, assegurar atendimento às vítimas e prever medidas de responsabilização das instituições e dos agressores.",
    "apresentacao": "2026-11-10",
-   "situacao": "Aguardando Chancela e Publicação do Despacho",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652518",
    "primeiro_autor": true
   },
@@ -1250,7 +1250,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei Complementar nº 64, de 18 de maio de 1990 (Lei de Inelegibilidades), para incluir, entre as causas de inelegibilidade decorrentes de condenação criminal, a lesão corporal praticada contra a mulher por razões da condição do sexo feminino.",
    "apresentacao": "2026-10-30",
-   "situacao": "Aguardando Autorização do Despacho",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649648",
@@ -1315,7 +1315,7 @@
    "ano": 2026,
    "ementa": "Dispõe sobre garantias aos usuários de sistemas de arrecadação eletrônica de pedágio em rodovias concedidas, nos casos de falha de leitura da tag eletrônica, e dá outras providências.",
    "apresentacao": "2026-02-04",
-   "situacao": "Aguardando Vistas",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600782",
@@ -1653,9 +1653,9 @@
    "ano": 2026,
    "ementa": "Altera o art. 9º da Emenda Constitucional nº 132, de 20 de dezembro de 2023, para permitir a concessão de créditos do Imposto sobre Bens e Serviços através de fomento indireto a doadores e patrocinadores de projetos culturais e esportivos.",
    "apresentacao": "2026-06-10",
-   "situacao": "Aguardando Deliberação",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631190",
    "primeiro_autor": false
   },
@@ -1939,7 +1939,7 @@
    "ano": 2025,
    "ementa": "Dispõe sobre a responsabilidade do fornecedor em auxiliar o consumidor na substituição ou encaminhamento para assistência técnica de produtos com defeito.",
    "apresentacao": "2025-09-30",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2565715",
@@ -4396,7 +4396,7 @@
    "ano": 2024,
    "ementa": "Altera o art. 118 da Lei nº 8.213, de 24 de julho de 1991, para dispor sobre a garantia provisória de emprego decorrente de acidente de trabalho.",
    "apresentacao": "2024-06-19",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2442228",

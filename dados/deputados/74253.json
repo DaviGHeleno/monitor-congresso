@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 1,
-  "tramitacao": 67,
+  "tramitacao": 66,
   "encerrado": 7,
-  "sem_informacao": 1
+  "sem_informacao": 2
  },
  "projetos": [
   {
@@ -15,7 +15,7 @@
    "ano": 2026,
    "ementa": "Institui a Política Nacional para o Desenvolvimento da Medicina Nuclear.",
    "apresentacao": "2026-08-24",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644381",
@@ -132,9 +132,9 @@
    "ano": 2026,
    "ementa": "Altera o art. 9º da Emenda Constitucional nº 132, de 20 de dezembro de 2023, para permitir a concessão de créditos do Imposto sobre Bens e Serviços através de fomento indireto a doadores e patrocinadores de projetos culturais e esportivos.",
    "apresentacao": "2026-06-10",
-   "situacao": "Aguardando Deliberação",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631190",
    "primeiro_autor": false
   },
@@ -392,7 +392,7 @@
    "ano": 2024,
    "ementa": "Proíbe o exercício da atividade de formulador de gasolina e óleo diesel por pessoa jurídica ainda não autorizada pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) e dá outras providências.",
    "apresentacao": "2024-11-05",
-   "situacao": "Aguardando Vistas",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467072",

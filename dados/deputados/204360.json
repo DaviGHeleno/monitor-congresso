@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 7,
-  "tramitacao": 47,
+  "tramitacao": 49,
   "encerrado": 2,
-  "sem_informacao": 8
+  "sem_informacao": 6
  },
  "projetos": [
   {
@@ -41,9 +41,9 @@
    "ano": 2026,
    "ementa": "Institui diretrizes nacionais para a atenção integral às pessoas com doenças respiratórias crônicas no âmbito do Sistema Único de Saúde (SUS).",
    "apresentacao": "2026-09-14",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646425",
    "primeiro_autor": true
   },
@@ -67,9 +67,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para instituir a divulgação periódica de indicadores nacionais de cobertura vacinal e de desempenho da gestão da imunização.",
    "apresentacao": "2026-08-24",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644403",
    "primeiro_autor": false
   },
