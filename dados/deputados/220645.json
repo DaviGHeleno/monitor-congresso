@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 3,
-  "tramitacao": 114,
+  "tramitacao": 113,
   "encerrado": 7,
-  "sem_informacao": 15
+  "sem_informacao": 17
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 14.620, de 13 de julho de 2023, a Lei nº 11.124, de 16 de junho de 2005, e a Lei nº 15.069, de 23 de dezembro de 2024, para dispor sobre equipamentos comunitários de cuidado e convivência, como lavanderias coletivas, brinquedotecas, espaços de acolhimento de crianças e creches nos empreendimentos do Programa Minha Casa, Minha Vida e da habitação de interesse social.",
    "apresentacao": "2026-12-01",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660860",
    "primeiro_autor": true
   },
@@ -444,11 +444,24 @@
    "ano": 2026,
    "ementa": "Acrescenta o Art. 126-A à Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal) para proibir que o condenado que cumpra pena por crimes contra o Estado Democrático de Direito tenha remição de pena por trabalho em áreas estratégicas de atividade do Estado brasileiro.",
    "apresentacao": "2026-02-02",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600153",
    "primeiro_autor": true
+  },
+  {
+   "id": 2661427,
+   "sigla": "PRC",
+   "numero": 57,
+   "ano": 2026,
+   "ementa": "Altera o Código de Ética e Decoro Parlamentar da Câmara dos Deputados e o Regulamento do Conselho de Ética e Decoro Parlamentar da Câmara dos Deputados para prever o conceito de violência política de gênero e raça e outras disposições correlatas.",
+   "apresentacao": "2026-12-02",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661427",
+   "primeiro_autor": false
   },
   {
    "id": 2606313,
@@ -782,9 +795,9 @@
    "ano": 2025,
    "ementa": "Altera a redação da alínea “a” do Artigo 46 da Lei nº 4.375, de 17 de agosto de 1964 - Lei do Serviço Militar, para dispor a exclusão de multa para pessoas transmasculinas referente ao atraso no alistamento militar.",
    "apresentacao": "2025-02-03",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482471",
    "primeiro_autor": true
   },
@@ -899,9 +912,9 @@
    "ano": 2024,
    "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde), para prever ações de vigilância, fiscalização, estudo e proteção contra a contaminação por agrotóxicos nocivos à saúde, em especial atenção aos impactos na saúde indígena.",
    "apresentacao": "2024-12-02",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2474173",
    "primeiro_autor": false
   },

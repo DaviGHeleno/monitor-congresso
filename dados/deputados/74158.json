@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 0,
-  "tramitacao": 55,
+  "tramitacao": 54,
   "encerrado": 2,
-  "sem_informacao": 4
+  "sem_informacao": 5
  },
  "projetos": [
   {
@@ -327,9 +327,9 @@
    "ano": 2025,
    "ementa": "Altera a Lei n° 12.711, de 29 de agosto de 2012, para assegurar reserva de vaga em instituição federal de ensino superior e de ensino técnico de nível médio para estudante com deficiência que não tenha cursado integralmente a etapa anterior de estudo em escola pública ou em escola conveniada com o poder público, e dá outras providências.",
    "apresentacao": "2025-02-14",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484007",
    "primeiro_autor": true
   },

@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 2,
-  "tramitacao": 112,
+  "tramitacao": 113,
   "encerrado": 6,
-  "sem_informacao": 11
+  "sem_informacao": 10
  },
  "projetos": [
   {
@@ -873,9 +873,9 @@
    "ano": 2024,
    "ementa": "Dispõe sobre a incorporação do exame de sangue PrecivityAD no Sistema Único de Saúde (SUS) para a detecção precoce da doença de Alzheimer e estabelece diretrizes para sua implementação em todo o território nacional.",
    "apresentacao": "2024-08-16",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453800",
    "primeiro_autor": true
   },

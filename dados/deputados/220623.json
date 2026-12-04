@@ -3,11 +3,37 @@
  "resumo": {
   "lei": 2,
   "aprovado": 5,
-  "tramitacao": 173,
+  "tramitacao": 170,
   "encerrado": 14,
-  "sem_informacao": 17
+  "sem_informacao": 22
  },
  "projetos": [
+  {
+   "id": 2661729,
+   "sigla": "PL",
+   "numero": 6082,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 14.850, de 2 de maio de 2024, que institui a Política Nacional de Qualidade do Ar, para dispor sobre o conteúdo mínimo do Plano para Episódios Críticos de Poluição do Ar e instituir o Protocolo Nacional de Resposta à Fumaça, e a Lei nº 11.947, de 16 de junho de 2009, para assegurar a alimentação escolar durante a suspensão de aulas em razão de episódio crítico de poluição do ar.",
+   "apresentacao": "2026-12-02",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661729",
+   "primeiro_autor": true
+  },
+  {
+   "id": 2661003,
+   "sigla": "PL",
+   "numero": 6050,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para fixar em dezoito anos a idade mínima para o casamento e suprimir a possibilidade de casamento de adolescentes mediante autorização dos pais ou representantes legais ou suprimento judicial.",
+   "apresentacao": "2026-12-01",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661003",
+   "primeiro_autor": true
+  },
   {
    "id": 2660729,
    "sigla": "PL",
@@ -210,9 +236,9 @@
    "ano": 2026,
    "ementa": "Institui a Política Nacional de Adequação do Tamanho das Turmas da Educação Básica, estabelece limites máximos de estudantes por turma e cria o Índice Nacional de Superlotação de Turmas.",
    "apresentacao": "2026-09-25",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647140",
    "primeiro_autor": true
   },
@@ -886,9 +912,9 @@
    "ano": 2025,
    "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o feminicídio de mulheres políticas como circunstância qualificadora específica do feminicídio.",
    "apresentacao": "2025-12-05",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2593292",
    "primeiro_autor": true
   },
@@ -1367,9 +1393,9 @@
    "ano": 2025,
    "ementa": "Institui o Estatuto da Pessoa Intersexo (Lei Jacob Cristopher) e dá outras providências.",
    "apresentacao": "2025-03-31",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2491063",
    "primeiro_autor": true
   },
@@ -1627,9 +1653,9 @@
    "ano": 2024,
    "ementa": "Altera a Lei nº 4.375, de 17 de agosto de 1964, para dispor sobre o alistamento militar de homens trans.",
    "apresentacao": "2024-10-28",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2464777",
    "primeiro_autor": true
   },
@@ -1640,9 +1666,9 @@
    "ano": 2024,
    "ementa": "Altera o art. 121 e o art. 226 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, para prever o lesbocídio como circunstância qualificadora do crime de homicídio e o estupro corretivo lesbofóbico como majorante do crime de estupro.",
    "apresentacao": "2024-10-16",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462935",
    "primeiro_autor": false
   },

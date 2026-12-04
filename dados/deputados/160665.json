@@ -5,9 +5,22 @@
   "aprovado": 2,
   "tramitacao": 42,
   "encerrado": 2,
-  "sem_informacao": 2
+  "sem_informacao": 3
  },
  "projetos": [
+  {
+   "id": 2661298,
+   "sigla": "PL",
+   "numero": 6063,
+   "ano": 2026,
+   "ementa": "Altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo.",
+   "apresentacao": "2026-12-02",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661298",
+   "primeiro_autor": true
+  },
   {
    "id": 2648807,
    "sigla": "PL",

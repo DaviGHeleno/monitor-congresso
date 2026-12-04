@@ -5,9 +5,22 @@
   "aprovado": 3,
   "tramitacao": 54,
   "encerrado": 4,
-  "sem_informacao": 10
+  "sem_informacao": 11
  },
  "projetos": [
+  {
+   "id": 2661794,
+   "sigla": "PL",
+   "numero": 6084,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar a pirâmide financeira e readequar proporcionalmente as penas das fraudes praticadas contra número indeterminado de pessoas, e revoga o inciso IX do art. 2º da Lei nº 1.521, de 26 de dezembro de 1951.",
+   "apresentacao": "2026-12-03",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661794",
+   "primeiro_autor": true
+  },
   {
    "id": 2654838,
    "sigla": "PL",
@@ -197,7 +210,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017",
    "apresentacao": "2026-07-01",
-   "situacao": "Aguardando Envio ao Senado Federal",
+   "situacao": "Aguardando Apreciação pelo Senado Federal",
    "situacao_data": null,
    "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636164",

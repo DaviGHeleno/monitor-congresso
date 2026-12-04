@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 1,
-  "tramitacao": 60,
+  "tramitacao": 61,
   "encerrado": 3,
-  "sem_informacao": 2
+  "sem_informacao": 1
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 13.146, de 6 de julho de 2015, para assegurar acessibilidade, autonomia e igualdade de condições às pessoas com deficiência visual na utilização de serviços bancários e financeiros.",
    "apresentacao": "2026-11-03",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649799",
    "primeiro_autor": true
   },
@@ -275,7 +275,7 @@
    "ano": 2025,
    "ementa": "Altera o parágrafo 1º do art. 10 da Medida Provisória nº 2.200-2, de 24 de agosto de 2001, para equiparar a assinatura eletrônica com certificado digital no âmbito da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil) ao reconhecimento de firma.",
    "apresentacao": "2025-04-08",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Aguardando Análise de Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2495620",

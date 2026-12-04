@@ -4,8 +4,8 @@
   "lei": 1,
   "aprovado": 5,
   "tramitacao": 70,
-  "encerrado": 6,
-  "sem_informacao": 5
+  "encerrado": 7,
+  "sem_informacao": 4
  },
  "projetos": [
   {
@@ -223,7 +223,7 @@
    "ano": 2025,
    "ementa": "Susta a Portaria MJSP nº 911, de 27 de março de 2025.",
    "apresentacao": "2025-03-28",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Vistas",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490884",
@@ -873,9 +873,9 @@
    "ano": 2023,
    "ementa": "Altera a Lei nº 9.503, de 1997, Código de Trânsito Brasileiro, para regular a circulação de tratores e máquinas agrícolas sob condições especiais.",
    "apresentacao": "2023-06-22",
-   "situacao": null,
+   "situacao": "Arquivada",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "encerrado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2371212",
    "primeiro_autor": true
   },
