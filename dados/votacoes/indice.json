@@ -1,5 +1,44 @@
 [
  {
+  "id": "2458742-137",
+  "data": "2026-12-04",
+  "data_hora": "2026-12-04T12:43:43",
+  "descricao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465.",
+  "resultado": "aprovada",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PEC",
+   "numero": 34,
+   "ano": 2024,
+   "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional."
+  },
+  "totais": {
+   "Sim": 465
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2458742-130",
+  "data": "2026-12-04",
+  "data_hora": "2026-12-04T11:55:48",
+  "descricao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451.",
+  "resultado": "aprovada",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PEC",
+   "numero": 34,
+   "ano": 2024,
+   "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional."
+  },
+  "totais": {
+   "Não": 3,
+   "Sim": 448
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
   "id": "2562481-46",
   "data": "2026-12-03",
   "data_hora": "2026-12-03T16:59:51",
