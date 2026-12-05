@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 0,
-  "tramitacao": 88,
+  "tramitacao": 89,
   "encerrado": 8,
-  "sem_informacao": 10
+  "sem_informacao": 9
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Assegura aos trabalhadores terceirizados que exerçam atividades ou operações perigosas, nos termos da Norma Regulamentadora nº 16 do Ministério do Trabalho e Emprego, o direito ao adicional de periculosidade em condições de igualdade com os empregados contratados diretamente pela empresa tomadora dos serviços, dispõe sobre a perícia técnica independente para caracterização da periculosidade e dá outras providências.",
    "apresentacao": "2026-11-30",
-   "situacao": null,
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660587",
    "primeiro_autor": true
   },
@@ -93,7 +93,7 @@
    "ano": 2026,
    "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
    "apresentacao": "2026-11-13",
-   "situacao": "Ag. Análise de Inconstitucionalidade",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Autorização)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653944",
@@ -522,7 +522,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, e a Lei Complementar nº 101, de 4 de maio de 2000, para excluir as despesas das Universidades Públicas Federais e dos Institutos Federais de Educação, Ciência e Tecnologia dos limites de despesas primárias e das metas de resultado primário do Regime Fiscal Sustentável, bem como vedar o contingenciamento, o bloqueio e a limitação de empenho e movimentação financeira dessas despesas.",
    "apresentacao": "2026-11-23",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2657784",
@@ -1107,7 +1107,7 @@
    "ano": 2024,
    "ementa": "Altera o art. 198 da Constituição Federal, para promover o enquadramento dos servidores públicos federais ocupantes do cargo de auxiliar de enfermagem para a carreira dos técnicos de enfermagem.",
    "apresentacao": "2024-05-23",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436224",

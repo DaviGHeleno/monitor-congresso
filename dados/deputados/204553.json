@@ -2,10 +2,10 @@
  "id": 204553,
  "resumo": {
   "lei": 0,
-  "aprovado": 2,
-  "tramitacao": 65,
+  "aprovado": 3,
+  "tramitacao": 66,
   "encerrado": 7,
-  "sem_informacao": 9
+  "sem_informacao": 7
  },
  "projetos": [
   {
@@ -41,9 +41,9 @@
    "ano": 2026,
    "ementa": "Dispõe sobre a vedação à utilização de recursos públicos para contratação de artistas que promovam ofensas discriminatórias contra Estados ou regiões brasileiras, estimulem a hostilidade entre brasileiros ou atentem contra a unidade nacional.",
    "apresentacao": "2026-11-05",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651158",
    "primeiro_autor": true
   },
@@ -821,9 +821,9 @@
    "ano": 2024,
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
    "apresentacao": "2024-09-19",
-   "situacao": null,
+   "situacao": "Aguardando Envio ao Senado Federal",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
    "primeiro_autor": false
   },

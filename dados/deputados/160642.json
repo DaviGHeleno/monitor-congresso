@@ -2,10 +2,10 @@
  "id": 160642,
  "resumo": {
   "lei": 1,
-  "aprovado": 3,
+  "aprovado": 4,
   "tramitacao": 58,
   "encerrado": 3,
-  "sem_informacao": 1
+  "sem_informacao": 0
  },
  "projetos": [
   {
@@ -353,7 +353,7 @@
    "ano": 2024,
    "ementa": "Declara a cidade de Toritama, no estado de Pernambuco, Capital Nacional do Jeans.",
    "apresentacao": "2024-05-28",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436860",
@@ -444,9 +444,9 @@
    "ano": 2024,
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
    "apresentacao": "2024-09-19",
-   "situacao": null,
+   "situacao": "Aguardando Envio ao Senado Federal",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
    "primeiro_autor": false
   },

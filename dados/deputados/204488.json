@@ -2,10 +2,10 @@
  "id": 204488,
  "resumo": {
   "lei": 0,
-  "aprovado": 2,
+  "aprovado": 3,
   "tramitacao": 130,
   "encerrado": 11,
-  "sem_informacao": 17
+  "sem_informacao": 16
  },
  "projetos": [
   {
@@ -1237,7 +1237,7 @@
    "ano": 2024,
    "ementa": "Altera a Lei nº 9.605, de fevereiro de 1998, para aumentar a pena do crime de morte de animal causada por envenenamento.",
    "apresentacao": "2024-07-12",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2449114",
@@ -1497,9 +1497,9 @@
    "ano": 2024,
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
    "apresentacao": "2024-09-19",
-   "situacao": null,
+   "situacao": "Aguardando Envio ao Senado Federal",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
    "primeiro_autor": false
   },

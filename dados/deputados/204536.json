@@ -2,10 +2,10 @@
  "id": 204536,
  "resumo": {
   "lei": 3,
-  "aprovado": 4,
+  "aprovado": 5,
   "tramitacao": 301,
   "encerrado": 22,
-  "sem_informacao": 24
+  "sem_informacao": 23
  },
  "projetos": [
   {
@@ -990,7 +990,7 @@
    "ano": 2025,
    "ementa": "Lei Tremembé – Antilucro Criminal",
    "apresentacao": "2025-12-04",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2593009",
@@ -2940,9 +2940,9 @@
    "ano": 2024,
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
    "apresentacao": "2024-09-19",
-   "situacao": null,
+   "situacao": "Aguardando Envio ao Senado Federal",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
    "primeiro_autor": false
   },

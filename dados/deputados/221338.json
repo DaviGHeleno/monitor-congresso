@@ -2,10 +2,10 @@
  "id": 221338,
  "resumo": {
   "lei": 2,
-  "aprovado": 3,
-  "tramitacao": 99,
+  "aprovado": 4,
+  "tramitacao": 100,
   "encerrado": 13,
-  "sem_informacao": 15
+  "sem_informacao": 13
  },
  "projetos": [
   {
@@ -54,7 +54,7 @@
    "ano": 2026,
    "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
    "apresentacao": "2026-11-13",
-   "situacao": "Ag. Análise de Inconstitucionalidade",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Autorização)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653944",
@@ -652,9 +652,9 @@
    "ano": 2024,
    "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde), para prever ações de vigilância, fiscalização, estudo e proteção contra a contaminação por agrotóxicos nocivos à saúde, em especial atenção aos impactos na saúde indígena.",
    "apresentacao": "2024-12-02",
-   "situacao": null,
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2474173",
    "primeiro_autor": false
   },
@@ -951,9 +951,9 @@
    "ano": 2024,
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
    "apresentacao": "2024-09-19",
-   "situacao": null,
+   "situacao": "Aguardando Envio ao Senado Federal",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
    "primeiro_autor": false
   },

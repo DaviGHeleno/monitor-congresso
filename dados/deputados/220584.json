@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 4,
-  "tramitacao": 59,
+  "tramitacao": 60,
   "encerrado": 7,
-  "sem_informacao": 6
+  "sem_informacao": 5
  },
  "projetos": [
   {
@@ -171,9 +171,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 15.202, de 11 de setembro de 2025, para incluir os profissionais da educação escolar básica entre os destinatários do documento de identificação nacional.",
    "apresentacao": "2026-02-02",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600073",
    "primeiro_autor": true
   },
@@ -184,7 +184,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, que institui a Política Nacional de Busca de Pessoas Desaparecidas, a fim de dispor sobre a divulgação de informações de pessoas desaparecidas no âmbito do portal digital único e das redes sociais do Poder Executivo federal.",
    "apresentacao": "2025-12-03",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2592000",
@@ -379,7 +379,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 9.503, de 1997, que Institui o Código de Trânsito Brasileiro, para dispor sobre o exame de direção veicular dos candidatos com Transtorno do Espectro Autista ou com Síndrome de Down.",
    "apresentacao": "2025-03-26",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490194",
@@ -470,7 +470,7 @@
    "ano": 2025,
    "ementa": "Autoriza o Congresso Nacional, por motivo de segurança nacional, a permitir que a República Federativa do Brasil, adote medidas imediatas de reciprocidade a País-Membro que, em desacordo com as normas da Organização Mundial do Comércio, determine a elevação de tarifas de produtos brasileiros destinados à exportação.",
    "apresentacao": "2025-02-06",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483132",

@@ -2,10 +2,10 @@
  "id": 220656,
  "resumo": {
   "lei": 2,
-  "aprovado": 4,
+  "aprovado": 5,
   "tramitacao": 72,
   "encerrado": 4,
-  "sem_informacao": 8
+  "sem_informacao": 7
  },
  "projetos": [
   {
@@ -275,7 +275,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei 8.069 de 13 de julho de 1990, dispondo sobre a possibilidade de utilização do fundo da Criança e Adolescente para custeio de projetos para pessoas com espectro autista e com doenças raras.",
    "apresentacao": "2025-03-24",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2488609",
@@ -691,9 +691,9 @@
    "ano": 2024,
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
    "apresentacao": "2024-09-19",
-   "situacao": null,
+   "situacao": "Aguardando Envio ao Senado Federal",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
    "primeiro_autor": false
   },

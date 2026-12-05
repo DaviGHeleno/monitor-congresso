@@ -2,10 +2,10 @@
  "id": 220569,
  "resumo": {
   "lei": 2,
-  "aprovado": 6,
+  "aprovado": 7,
   "tramitacao": 123,
   "encerrado": 11,
-  "sem_informacao": 12
+  "sem_informacao": 11
  },
  "projetos": [
   {
@@ -587,7 +587,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para agravar a pena e prever multa nos casos de manutenção de cães acorrentados de forma permanente ou cruel.",
    "apresentacao": "2025-05-29",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2518845",
@@ -652,7 +652,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto do Idoso), e a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para tornar hediondos e inafiançáveis os crimes de maus-tratos e abandono contra idosos, agravando-se a pena se o crime for praticado por descendente ou parente, consanguíneo ou afim, até o segundo grau.",
    "apresentacao": "2025-04-14",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497444",
@@ -1458,9 +1458,9 @@
    "ano": 2024,
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
    "apresentacao": "2024-09-19",
-   "situacao": null,
+   "situacao": "Aguardando Envio ao Senado Federal",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
    "primeiro_autor": false
   },

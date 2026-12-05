@@ -2,10 +2,10 @@
  "id": 204504,
  "resumo": {
   "lei": 2,
-  "aprovado": 2,
-  "tramitacao": 55,
+  "aprovado": 3,
+  "tramitacao": 57,
   "encerrado": 2,
-  "sem_informacao": 7
+  "sem_informacao": 4
  },
  "projetos": [
   {
@@ -132,9 +132,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para dispor sobre a remição da pena por meio da doação voluntária de sangue",
    "apresentacao": "2026-11-09",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651409",
    "primeiro_autor": true
   },
@@ -418,9 +418,9 @@
    "ano": 2026,
    "ementa": "Denomina “Trevo Bispa Keila Campos Costa Ferreira” o complexo viário federal localizado no km 209,270 da BR-116/SP, no município de Guarulhos, Estado de São Paulo.",
    "apresentacao": "2026-02-02",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600195",
    "primeiro_autor": true
   },
@@ -613,9 +613,9 @@
    "ano": 2024,
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
    "apresentacao": "2024-09-19",
-   "situacao": null,
+   "situacao": "Aguardando Envio ao Senado Federal",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
    "primeiro_autor": false
   },

@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 2,
-  "tramitacao": 102,
+  "tramitacao": 103,
   "encerrado": 11,
-  "sem_informacao": 1
+  "sem_informacao": 0
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Susta os efeitos da Portaria SG/PR nº 218, de 16 de novembro de 2026, que institui o Observatório Nacional da Participação Digital, no âmbito da Secretaria-Geral da Presidência da República.",
    "apresentacao": "2026-12-01",
-   "situacao": null,
+   "situacao": "Ag. Análise de Inconstitucionalidade",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660949",
    "primeiro_autor": true
   },
@@ -340,7 +340,7 @@
    "ano": 2025,
    "ementa": "Dispõe sobre a unificação obrigatória do teor das certidões dos feitos distribuídos de natureza civil ou criminal no âmbito dos diversos órgãos e tribunais do Poder Judiciário da União ou dos Estados em um único documento com validade em todo o território nacional para os diversos fins indicados em lei.",
    "apresentacao": "2025-02-05",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483085",
@@ -405,7 +405,7 @@
    "ano": 2025,
    "ementa": "Susta a Portaria MJSP nº 911, de 27 de março de 2025.",
    "apresentacao": "2025-03-28",
-   "situacao": "Aguardando Vistas",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490884",

@@ -2,10 +2,10 @@
  "id": 204412,
  "resumo": {
   "lei": 3,
-  "aprovado": 5,
-  "tramitacao": 128,
+  "aprovado": 6,
+  "tramitacao": 129,
   "encerrado": 9,
-  "sem_informacao": 6
+  "sem_informacao": 4
  },
  "projetos": [
   {
@@ -54,7 +54,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990, e a Lei nº 14.597, de 14 de junho de 2023, para vedar a participação de crianças e adolescentes em atividades esportivas, recreativas, turísticas, comerciais, publicitárias ou promocionais de alto risco, nas condições que especifica.",
    "apresentacao": "2026-06-15",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632414",
@@ -717,9 +717,9 @@
    "ano": 2025,
    "ementa": "Reconhece como patrimônio cultural e imaterial do Brasil a Procissão do Senhor Bom Jesus da Lapa, realizada no Município de Iaciara, Estado de Goiás.",
    "apresentacao": "2025-04-23",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2499914",
    "primeiro_autor": true
   },
@@ -1536,9 +1536,9 @@
    "ano": 2024,
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
    "apresentacao": "2024-09-19",
-   "situacao": null,
+   "situacao": "Aguardando Envio ao Senado Federal",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
    "primeiro_autor": false
   },

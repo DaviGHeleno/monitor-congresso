@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 5,
-  "tramitacao": 91,
+  "tramitacao": 92,
   "encerrado": 12,
-  "sem_informacao": 3
+  "sem_informacao": 2
  },
  "projetos": [
   {
@@ -327,9 +327,9 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 9.503, de 1997 (Código de Trânsito Brasileiro), para tipificar como crime de trânsito a participação em eventos com veículos automotores em via pública que coloquem em risco a segurança viária.",
    "apresentacao": "2025-05-22",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515460",
    "primeiro_autor": true
   },
@@ -678,7 +678,7 @@
    "ano": 2025,
    "ementa": "Susta a Portaria MJSP nº 911, de 27 de março de 2025.",
    "apresentacao": "2025-03-28",
-   "situacao": "Aguardando Vistas",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490884",

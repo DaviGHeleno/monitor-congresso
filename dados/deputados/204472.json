@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 5,
-  "tramitacao": 368,
+  "tramitacao": 369,
   "encerrado": 26,
-  "sem_informacao": 15
+  "sem_informacao": 14
  },
  "projetos": [
   {
@@ -2511,9 +2511,9 @@
    "ano": 2025,
    "ementa": "Estabelece medidas para permitir o bloqueio e o rastreamento, e facilitar a investigação de crimes cibernéticos praticados mediante a utilização de linha telefônica de serviço fixo comutado ou móvel celular, e dá outras providências.",
    "apresentacao": "2025-05-14",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508585",
    "primeiro_autor": true
   },
@@ -2758,7 +2758,7 @@
    "ano": 2025,
    "ementa": "Susta a Portaria MJSP nº 911, de 27 de março de 2025.",
    "apresentacao": "2025-03-28",
-   "situacao": "Aguardando Vistas",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490884",

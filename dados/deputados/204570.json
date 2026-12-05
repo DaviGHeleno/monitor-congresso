@@ -2,10 +2,10 @@
  "id": 204570,
  "resumo": {
   "lei": 0,
-  "aprovado": 1,
+  "aprovado": 2,
   "tramitacao": 121,
   "encerrado": 7,
-  "sem_informacao": 7
+  "sem_informacao": 6
  },
  "projetos": [
   {
@@ -327,7 +327,7 @@
    "ano": 2026,
    "ementa": "Dispõe sobre a obrigatoriedade de fornecimento de estepe com especificações idênticas às rodas originais nos veículos automotores comercializados no Brasil, proibindo a comercialização de veículos com estepe temporário, estepe fino ou de uso limitado, e dá outras providências.",
    "apresentacao": "2026-03-25",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611850",
@@ -366,7 +366,7 @@
    "ano": 2026,
    "ementa": "Dispõe sobre a obrigatoriedade de inclusão da letra do Hino Nacional Brasileiro na capa dos livros didáticos distribuídos às escolas públicas da educação básica, faculta sua adoção às instituições privadas e dá outras providências.",
    "apresentacao": "2026-02-24",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603971",
@@ -1406,9 +1406,9 @@
    "ano": 2024,
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
    "apresentacao": "2024-09-19",
-   "situacao": null,
+   "situacao": "Aguardando Envio ao Senado Federal",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
    "primeiro_autor": false
   },
