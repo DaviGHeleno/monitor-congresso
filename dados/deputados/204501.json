@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 4,
   "aprovado": 4,
-  "tramitacao": 54,
+  "tramitacao": 56,
   "encerrado": 4,
-  "sem_informacao": 10
+  "sem_informacao": 8
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar a pirâmide financeira e readequar proporcionalmente as penas das fraudes praticadas contra número indeterminado de pessoas, e revoga o inciso IX do art. 2º da Lei nº 1.521, de 26 de dezembro de 1951.",
    "apresentacao": "2026-12-03",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661794",
    "primeiro_autor": true
   },
@@ -67,9 +67,9 @@
    "ano": 2026,
    "ementa": "Dispõe sobre a incidência do Imposto de Renda Retido na Fonte sobre os rendimentos de títulos e valores mobiliários.",
    "apresentacao": "2026-11-13",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653945",
    "primeiro_autor": false
   },
@@ -743,7 +743,7 @@
    "ano": 2024,
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
    "apresentacao": "2024-09-19",
-   "situacao": "Aguardando Envio ao Senado Federal",
+   "situacao": "Aguardando Autógrafos na Mesa",
    "situacao_data": null,
    "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",

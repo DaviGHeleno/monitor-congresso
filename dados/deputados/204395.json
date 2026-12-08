@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 3,
-  "tramitacao": 56,
+  "tramitacao": 57,
   "encerrado": 2,
-  "sem_informacao": 8
+  "sem_informacao": 7
  },
  "projetos": [
   {
@@ -54,9 +54,9 @@
    "ano": 2026,
    "ementa": "Institui, nos termos do inciso VIII do § 1º do art. 225 da Constituição Federal, medidas de incentivo à produção de biodiesel e à agricultura familiar, bem como altera a Lei Complementar nº 214, de 16 de janeiro de 2025.",
    "apresentacao": "2026-12-01",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660937",
    "primeiro_autor": true
   },

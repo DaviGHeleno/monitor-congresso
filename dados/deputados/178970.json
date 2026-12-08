@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 2,
-  "tramitacao": 132,
+  "tramitacao": 135,
   "encerrado": 8,
-  "sem_informacao": 10
+  "sem_informacao": 7
  },
  "projetos": [
   {
@@ -67,9 +67,9 @@
    "ano": 2026,
    "ementa": "Dispõe sobre a incidência do Imposto de Renda Retido na Fonte sobre os rendimentos de títulos e valores mobiliários.",
    "apresentacao": "2026-11-13",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653945",
    "primeiro_autor": false
   },
@@ -93,9 +93,9 @@
    "ano": 2026,
    "ementa": "Institui a Política Nacional de Fomento às Plataformas Digitais Coletivas de Interesse Público para Serviços de Transporte e Entregas, estabelece mecanismos de financiamento, desenvolvimento tecnológico, proteção social e dá outras providências.",
    "apresentacao": "2026-11-09",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651864",
    "primeiro_autor": true
   },
@@ -106,9 +106,9 @@
    "ano": 2026,
    "ementa": "Institui a Política Nacional de Memória e Reparação Institucional do Movimento Estudantil Brasileiro, estabelece diretrizes para a identificação e a reconstrução documental dos danos decorrentes da repressão política durante o regime autoritário de 1964 a 1985 e dispõe sobre medidas de preservação e recuperação do patrimônio histórico, cultural e institucional das entidades estudantis.",
    "apresentacao": "2026-11-09",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651863",
    "primeiro_autor": true
   },
@@ -184,7 +184,7 @@
    "ano": 2026,
    "ementa": "Institui a Política Nacional do Passe Livre Estudantil, cria a CIDE-Mobilidade Estudantil e o Fundo Nacional do Passe Livre Estudantil, altera a legislação de trânsito e ambiental, e dá outras providências.",
    "apresentacao": "2026-07-08",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638108",
@@ -1536,7 +1536,7 @@
    "ano": 2024,
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
    "apresentacao": "2024-09-19",
-   "situacao": "Aguardando Envio ao Senado Federal",
+   "situacao": "Aguardando Autógrafos na Mesa",
    "situacao_data": null,
    "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",

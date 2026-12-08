@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 3,
-  "tramitacao": 517,
+  "tramitacao": 522,
   "encerrado": 18,
-  "sem_informacao": 36
+  "sem_informacao": 31
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Institui a Lei Acompanhante Livre, assegura a autonomia do paciente e o caráter não compulsório do acompanhamento durante a internação hospitalar ou a permanência em observação, veda o condicionamento da assistência à presença de acompanhante e a transferência indevida de responsabilidades assistenciais a familiares ou cuidadores, e estabelece medidas de proteção, continuidade do cuidado e responsabilização dos estabelecimentos de saúde.",
    "apresentacao": "2026-12-01",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660956",
    "primeiro_autor": true
   },
@@ -28,9 +28,9 @@
    "ano": 2026,
    "ementa": "Institui a Lei Infância sem Dívida, estabelece mecanismos de proteção patrimonial e financeira de crianças e adolescentes contra a utilização fraudulenta ou abusiva de seus dados pessoais em operações de crédito e contratações financeiras, dispõe sobre a prevenção de fraudes, a suspensão de cobranças indevidas, a regularização cadastral e a responsabilização dos fornecedores, e dá outras providências.",
    "apresentacao": "2026-12-01",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660954",
    "primeiro_autor": true
   },
@@ -301,9 +301,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para estabelecer normas gerais de política urbana destinadas à proteção do ponto tradicional de trabalho do vendedor ambulante nos processos de reorganização, requalificação ou restrição do uso de espaços públicos; instituir garantias de participação, motivação, transição e prioridade de realocação; estabelecer salvaguardas relativas à apreensão de mercadorias, equipamentos e instrumentos de trabalho; mitigar impactos socioeconômicos decorrentes de intervenções urbanas; e preservar as competências dos entes federativos sobre ordenamento territorial, poder de polícia e gestão dos bens públicos.",
    "apresentacao": "2026-10-20",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648596",
    "primeiro_autor": true
   },
@@ -340,9 +340,9 @@
    "ano": 2026,
    "ementa": "Institui a Lei Nacional de Garantia do Pagamento Médico e de Continuidade Assistencial, dispõe sobre a prevenção do inadimplemento remuneratório de médicos por pessoas jurídicas que prestem, organizem, contratem, intermedeiem ou administrem serviços médicos, estabelece mecanismos de transparência, controle contratual, retenção e pagamento direto em contratos, parcerias e ajustes com o Poder Público, altera a Lei nº 3.268, de 30 de setembro de 1957, a Lei nº 9.637, de 15 de maio de 1998, e a Lei nº 14.133, de 1º de abril de 2021, e dá outras providências.",
    "apresentacao": "2026-10-14",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647683",
    "primeiro_autor": true
   },
@@ -405,7 +405,7 @@
    "ano": 2026,
    "ementa": "Institui a Lei Nacional de Garantia Remuneratória, Integridade Contratual e Proteção do Trabalhador Terceirizado, estabelece mecanismos de prevenção ao atraso salarial em contratos de prestação de serviços contínuos com dedicação exclusiva de mão de obra, disciplina a retenção cautelar de pagamentos públicos, o pagamento direto de verbas trabalhistas inadimplidas, a proteção contra retaliações e a transparência de irregularidades trabalhistas em contratações públicas, e altera a Lei nº 14.133, de 1º de abril de 2021.",
    "apresentacao": "2026-10-07",
-   "situacao": "Aguardando Apensação",
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647321",
@@ -457,9 +457,9 @@
    "ano": 2026,
    "ementa": "Institui a Lei Rede de Proteção do Amanhã, para assegurar o planejamento antecipado e a sucessão programada do apoio às pessoas com deficiência que necessitem de assistência continuada diante do envelhecimento, adoecimento, incapacidade, ausência ou falecimento de seu cuidador principal; estabelece medidas de transição do cuidado, proteção da autonomia, continuidade de serviços e planejamento de moradia; e altera a Lei nº 13.146, de 6 de julho de 2015, e a Lei nº 15.069, de 23 de dezembro de 2024.",
    "apresentacao": "2026-10-06",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647310",
    "primeiro_autor": true
   },
@@ -1224,7 +1224,7 @@
    "ano": 2026,
    "ementa": "Institui a Política Nacional de Centros Públicos de Inclusão Digital e Formação Tecnológica Cidadã, para ampliar o acesso gratuito à internet, à capacitação tecnológica e à qualificação digital da população em espaços públicos comunitários, e altera a Lei nº 9.998, de 17 de agosto de 2000.",
    "apresentacao": "2026-04-29",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2620131",
@@ -3317,7 +3317,7 @@
    "ano": 2025,
    "ementa": "Institui o Programa Nacional de Atenção Odontológica Materno-Infantil – Pré-Natal Odontológico, no âmbito do Sistema Único de Saúde (SUS), destinado à promoção da saúde bucal de gestantes, nutrizes e crianças na primeira infância, e dá outras providências.",
    "apresentacao": "2025-10-14",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2571597",

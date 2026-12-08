@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 0,
-  "tramitacao": 99,
+  "tramitacao": 100,
   "encerrado": 6,
-  "sem_informacao": 3
+  "sem_informacao": 2
  },
  "projetos": [
   {
@@ -782,7 +782,7 @@
    "ano": 2026,
    "ementa": "Cria o Fundo Nacional de Inovação, Desenvolvimento, Massificação e Universalização em Educação Digital e Inteligência Artificial (FinEducaDigital).",
    "apresentacao": "2026-02-05",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601059",
@@ -925,9 +925,9 @@
    "ano": 2026,
    "ementa": "Altera o Código de Ética e Decoro Parlamentar da Câmara dos Deputados e o Regulamento do Conselho de Ética e Decoro Parlamentar da Câmara dos Deputados para prever o conceito de violência política de gênero e raça e outras disposições correlatas.",
    "apresentacao": "2026-12-02",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661427",
    "primeiro_autor": false
   },

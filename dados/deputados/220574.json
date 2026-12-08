@@ -3,11 +3,37 @@
  "resumo": {
   "lei": 1,
   "aprovado": 6,
-  "tramitacao": 263,
+  "tramitacao": 265,
   "encerrado": 22,
   "sem_informacao": 15
  },
  "projetos": [
+  {
+   "id": 2662575,
+   "sigla": "PL",
+   "numero": 6148,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 9.472, de 16 de julho de 1997, para vedar a exigência de prazo mínimo de permanência e a imposição de penalidades decorrentes do cancelamento antecipado de contratos de prestação de serviços de telecomunicações.",
+   "apresentacao": "2026-12-07",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662575",
+   "primeiro_autor": true
+  },
+  {
+   "id": 2662495,
+   "sigla": "PL",
+   "numero": 6135,
+   "ano": 2026,
+   "ementa": "Regulamenta o exercício das profissões de Tecnologia da Informação, assegura a liberdade de exercício profissional, estabelece direitos, prerrogativas e garantias da categoria e dá outras providências.",
+   "apresentacao": "2026-12-07",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662495",
+   "primeiro_autor": true
+  },
   {
    "id": 2660947,
    "sigla": "PL",
@@ -15,9 +41,9 @@
    "ano": 2026,
    "ementa": "Dispõe sobre o transporte de autoridades em aeronaves do Comando da Aeronáutica, estabelece vedações, regras de transparência e o dever de ressarcimento ao erário.",
    "apresentacao": "2026-12-01",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660947",
    "primeiro_autor": true
   },
@@ -119,9 +145,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, para aperfeiçoar o acompanhamento das ocorrências de desaparecimento de pessoas, os procedimentos de divulgação de alertas urgentes, a assistência às pessoas localizadas e a avaliação dos resultados das ações de busca.",
    "apresentacao": "2026-11-11",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652911",
    "primeiro_autor": true
   },
@@ -457,7 +483,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 14.751, de 12 de dezembro de 2023, para prever a instituição de Delegacia de Polícia Judiciária Militar vinculada aos órgãos correcionais das polícias militares e corpos de bombeiros militares dos Estados, do Distrito Federal e dos Territórios.",
    "apresentacao": "2026-05-12",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624023",

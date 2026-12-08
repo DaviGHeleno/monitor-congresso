@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 0,
-  "tramitacao": 38,
+  "tramitacao": 39,
   "encerrado": 3,
-  "sem_informacao": 2
+  "sem_informacao": 1
  },
  "projetos": [
   {
@@ -444,9 +444,9 @@
    "ano": 2023,
    "ementa": "Institui o Programa Emergencial para Fabricação de Amônia e Ureia, a subvenção econômica para o uso de gás natural como matéria-prima desses produtos, altera a Lei nº 8.171, de 17 de janeiro de 1991, a Lei nº 8.427, de 27 de maio de 1992, e a Lei nº 12.304, de 2 de agosto de 2010, e dá outras providências.",
    "apresentacao": "2023-09-05",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2386002",
    "primeiro_autor": true
   },

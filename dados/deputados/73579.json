@@ -5,9 +5,22 @@
   "aprovado": 10,
   "tramitacao": 234,
   "encerrado": 24,
-  "sem_informacao": 10
+  "sem_informacao": 11
  },
  "projetos": [
+  {
+   "id": 2662541,
+   "sigla": "PL",
+   "numero": 6140,
+   "ano": 2026,
+   "ementa": "Altera o art. 331 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, para estabelecer aumento de pena quando o desacato for praticado contra agentes de segurança pública, e dá outras providências.",
+   "apresentacao": "2026-12-07",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662541",
+   "primeiro_autor": true
+  },
   {
    "id": 2643230,
    "sigla": "PL",
@@ -1068,7 +1081,7 @@
    "ano": 2025,
    "ementa": "Dispõe sobre os critérios a serem adotados para diagnóstico da obesidade para fins de acesso a políticas e serviços públicos de saúde, e dá outras providências.",
    "apresentacao": "2025-02-03",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482220",
@@ -2056,7 +2069,7 @@
    "ano": 2024,
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
    "apresentacao": "2024-09-19",
-   "situacao": "Aguardando Envio ao Senado Federal",
+   "situacao": "Aguardando Autógrafos na Mesa",
    "situacao_data": null,
    "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
