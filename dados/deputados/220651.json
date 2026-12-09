@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 5,
   "aprovado": 4,
-  "tramitacao": 38,
+  "tramitacao": 37,
   "encerrado": 3,
-  "sem_informacao": 2
+  "sem_informacao": 3
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Institui medidas de segurança e acessibilidade para o embarque e desembarque de passageiros idosos e pessoas com mobilidade reduzida em aeroportos brasileiros e dá outras providências.",
    "apresentacao": "2026-06-05",
-   "situacao": "Aguardando Deliberação",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630106",
    "primeiro_autor": true
   },
@@ -457,7 +457,7 @@
    "ano": 2024,
    "ementa": "Altera o art. 198 da Constituição Federal, para promover o enquadramento dos servidores públicos federais ocupantes do cargo de auxiliar de enfermagem para a carreira dos técnicos de enfermagem.",
    "apresentacao": "2024-05-23",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Criação de Comissão Temporária",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436224",

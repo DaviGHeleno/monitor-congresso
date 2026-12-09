@@ -4,8 +4,8 @@
   "lei": 0,
   "aprovado": 3,
   "tramitacao": 133,
-  "encerrado": 11,
-  "sem_informacao": 13
+  "encerrado": 12,
+  "sem_informacao": 12
  },
  "projetos": [
   {
@@ -41,7 +41,7 @@
    "ano": 2026,
    "ementa": "Institui a Lei Manfred e Marisia von Richthofen, que proíbe e criminaliza a obtenção de vantagem econômica, direta ou indireta, por pessoa condenada pela prática de infração penal, mediante exploração comercial, promoção ou monetização do próprio delito, estabelece mecanismos de perda de valores, reparação das vítimas e responsabilização de terceiros que atuem para fraudar a proibição, e dá outras providências.",
    "apresentacao": "2026-11-16",
-   "situacao": "Aguardando Chancela e Publicação do Despacho",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654163",
@@ -80,9 +80,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 9.797, de 6 de maio de 1999, para instituir o Kit de Reabilitação Pós-Mastectomia no âmbito do Sistema Único de Saúde (SUS), com o fornecimento de sutiã adaptado, prótese mamária externa, micropigmentação do complexo aréolo-mamilar e malha de compressão",
    "apresentacao": "2026-10-27",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648940",
    "primeiro_autor": true
   },
@@ -1237,7 +1237,7 @@
    "ano": 2024,
    "ementa": "Altera a Lei nº 9.605, de fevereiro de 1998, para aumentar a pena do crime de morte de animal causada por envenenamento.",
    "apresentacao": "2024-07-12",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2449114",
@@ -1497,7 +1497,7 @@
    "ano": 2024,
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
    "apresentacao": "2024-09-19",
-   "situacao": "Aguardando Autógrafos na Mesa",
+   "situacao": "Aguardando Apreciação pelo Senado Federal",
    "situacao_data": null,
    "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
@@ -1757,9 +1757,9 @@
    "ano": 2023,
    "ementa": "Cria o Prontuário Eletrônico Único nas unidades públicas e privadas de saúde.",
    "apresentacao": "2023-06-13",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": "Arquivada",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "encerrado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2368504",
    "primeiro_autor": true
   },

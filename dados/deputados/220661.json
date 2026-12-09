@@ -5,9 +5,22 @@
   "aprovado": 1,
   "tramitacao": 12,
   "encerrado": 1,
-  "sem_informacao": 0
+  "sem_informacao": 1
  },
  "projetos": [
+  {
+   "id": 2663146,
+   "sigla": "PL",
+   "numero": 6197,
+   "ano": 2026,
+   "ementa": "Altera a denominação da Barragem Fronteiras, localizada no Município de Crateús, no Estado do Ceará.",
+   "apresentacao": "2026-12-08",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663146",
+   "primeiro_autor": true
+  },
   {
    "id": 2623604,
    "sigla": "PEC",
