@@ -5,9 +5,22 @@
   "aprovado": 3,
   "tramitacao": 44,
   "encerrado": 4,
-  "sem_informacao": 2
+  "sem_informacao": 4
  },
  "projetos": [
+  {
+   "id": 2663672,
+   "sigla": "PL",
+   "numero": 6207,
+   "ano": 2026,
+   "ementa": "Dispõe sobre a realização de campanhas promocionais e a concessão de descontos pelas plataformas digitais de intermediação de pedidos e entrega de alimentos, assegura a autonomia comercial dos estabelecimentos parceiros e veda práticas comerciais abusivas.",
+   "apresentacao": "2026-12-09",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663672",
+   "primeiro_autor": true
+  },
   {
    "id": 2616610,
    "sigla": "PL",
@@ -46,6 +59,19 @@
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603142",
    "primeiro_autor": true
+  },
+  {
+   "id": 2663719,
+   "sigla": "PLP",
+   "numero": 341,
+   "ano": 2026,
+   "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para instituir mecanismos de revisão, redução e controle das despesas administrativas da União, com estabelecimento de metas de economia fiscal e racionalização do gasto público.",
+   "apresentacao": "2026-12-09",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663719",
+   "primeiro_autor": false
   },
   {
    "id": 2600831,

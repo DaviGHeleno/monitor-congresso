@@ -2,10 +2,10 @@
  "id": 204406,
  "resumo": {
   "lei": 1,
-  "aprovado": 4,
+  "aprovado": 5,
   "tramitacao": 57,
   "encerrado": 6,
-  "sem_informacao": 3
+  "sem_informacao": 2
  },
  "projetos": [
   {
@@ -132,9 +132,9 @@
    "ano": 2025,
    "ementa": "Institui a Política Nacional de Diagnóstico Laboratorial (PNDL), estabelece diretrizes para sua implementação no Sistema Único de Saúde (SUS) e dá outras providências.",
    "apresentacao": "2025-10-29",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Envio ao Senado Federal",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578689",
    "primeiro_autor": true
   },
@@ -847,9 +847,9 @@
    "ano": 2023,
    "ementa": "Altera o art. 159 da Constituição Federal para disciplinar a distribuição de recursos pela União ao Fundo de Participação dos Municípios, criar os Fundos Constitucionais de financiamento das Regiões Sul e Sudeste, e dá outras providências.",
    "apresentacao": "2023-05-18",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363434",
    "primeiro_autor": false
   },

@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 4,
-  "tramitacao": 21,
+  "tramitacao": 20,
   "encerrado": 3,
-  "sem_informacao": 0
+  "sem_informacao": 1
  },
  "projetos": [
   {
@@ -171,9 +171,9 @@
    "ano": 2024,
    "ementa": "Altera a Lei nº 9.504, de 30 de setembro de 1997, para fixar o prazo de um ano antes do pleito para que partido político possa participar do pleito, prazo de domicílio eleitoral e prazo para a filiação partidária",
    "apresentacao": "2024-12-04",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476199",
    "primeiro_autor": true
   },

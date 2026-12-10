@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 7,
   "aprovado": 10,
-  "tramitacao": 57,
+  "tramitacao": 54,
   "encerrado": 5,
-  "sem_informacao": 10
+  "sem_informacao": 13
  },
  "projetos": [
   {
@@ -15,7 +15,7 @@
    "ano": 2026,
    "ementa": "Institui o Símbolo da Criminologia Brasileira e estabelece disposições relativas à sua representação.",
    "apresentacao": "2026-11-13",
-   "situacao": "Aguardando Chancela e Publicação do Despacho",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653814",
@@ -93,9 +93,9 @@
    "ano": 2026,
    "ementa": "Altera o art. 9º da Lei nº 9.504, de 30 de setembro de 1997, para ampliar para 1 (um) ano o prazo mínimo de filiação partidária.",
    "apresentacao": "2026-04-13",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615602",
    "primeiro_autor": true
   },
@@ -483,9 +483,9 @@
    "ano": 2024,
    "ementa": "Altera o art. 9º da Lei nº 9.504, de 30 de setembro de 1997, para exigir dos candidatos prazo de domicílio eleitoral e filiação a partido político de pelo menos um ano antes das eleições.",
    "apresentacao": "2024-05-27",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436607",
    "primeiro_autor": true
   },
@@ -587,9 +587,9 @@
    "ano": 2024,
    "ementa": "Altera a Constituição Federal para acrescentar o Capítulo IX - Da Promoção Da Igualdade Racial, que institui o Fundo Nacional de Reparação Econômica e de Promoção da Igualdade Racial (FNREPIR) com o objetivo de promover a igualdade de oportunidades e a inclusão social dos brasileiros pretos e pardos, e dá outras providências",
    "apresentacao": "2024-07-08",
-   "situacao": null,
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447265",
    "primeiro_autor": false
   },
@@ -756,9 +756,9 @@
    "ano": 2023,
    "ementa": "Altera a Lei nº 12.761, de 27 de dezembro de 2012, para dispor sobre a forma de disponibilização do vale-cultura.",
    "apresentacao": "2023-10-03",
-   "situacao": "Pronta para Pauta",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2392227",
    "primeiro_autor": true
   },
@@ -795,9 +795,9 @@
    "ano": 2023,
    "ementa": "\"Confere o título de \"Capital Nacional do Acarajé\" à cidade de Salvador, no Estado da Bahia\".",
    "apresentacao": "2023-09-15",
-   "situacao": "Aguardando Deliberação",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388126",
    "primeiro_autor": false
   },

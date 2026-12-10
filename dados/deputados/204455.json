@@ -3,11 +3,24 @@
  "resumo": {
   "lei": 2,
   "aprovado": 2,
-  "tramitacao": 142,
+  "tramitacao": 143,
   "encerrado": 15,
   "sem_informacao": 6
  },
  "projetos": [
+  {
+   "id": 2664029,
+   "sigla": "PL",
+   "numero": 6235,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 8.894, de 21 de junho de 1994, para vedar a majoração, por ato do Poder Executivo, das alíquotas do Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos ou Valores Mobiliários (IOF) incidente sobre operações cujos rendimentos ou ganhos sejam isentos do imposto sobre a renda.",
+   "apresentacao": "2026-12-09",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664029",
+   "primeiro_autor": false
+  },
   {
    "id": 2652515,
    "sigla": "PL",
@@ -2082,9 +2095,9 @@
    "ano": 2023,
    "ementa": "Altera o art. 159 da Constituição Federal para disciplinar a distribuição de recursos pela União ao Fundo de Participação dos Municípios, criar os Fundos Constitucionais de financiamento das Regiões Sul e Sudeste, e dá outras providências.",
    "apresentacao": "2023-05-18",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363434",
    "primeiro_autor": false
   },

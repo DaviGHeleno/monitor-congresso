@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 5,
-  "tramitacao": 25,
+  "tramitacao": 24,
   "encerrado": 1,
-  "sem_informacao": 3
+  "sem_informacao": 4
  },
  "projetos": [
   {
@@ -106,9 +106,9 @@
    "ano": 2025,
    "ementa": "Insere no Calendário Nacional de Eventos do Ministério do Turismo o evento denominado Exposoja, realizado anualmente no Distrito de Nova Santa Rosa, município de Uruçuí, Estado do Piauí.",
    "apresentacao": "2025-05-07",
-   "situacao": "Aguardando Deliberação",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2506570",
    "primeiro_autor": true
   },

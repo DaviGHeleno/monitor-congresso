@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 3,
   "aprovado": 5,
-  "tramitacao": 305,
+  "tramitacao": 308,
   "encerrado": 22,
-  "sem_informacao": 22
+  "sem_informacao": 19
  },
  "projetos": [
   {
@@ -158,9 +158,9 @@
    "ano": 2026,
    "ementa": "Altera o Decreto-Lei nº 2.848, de 1940 (Código Penal) para instituir como agravante de pena o uso de máscara ou adereço que impeça ou dificulte a identificação",
    "apresentacao": "2026-10-30",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649668",
    "primeiro_autor": true
   },
@@ -834,7 +834,7 @@
    "ano": 2026,
    "ementa": "Extingue a contribuição destinada ao Instituto Nacional de Colonização e Reforma Agrária – INCRA e dá outras providências.",
    "apresentacao": "2026-02-20",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603437",
@@ -2082,7 +2082,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, para excluir a exceção referente à indústria de refino de petróleo localizada na Zona Franca de Manaus.",
    "apresentacao": "2025-04-02",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494370",
@@ -3525,9 +3525,9 @@
    "ano": 2023,
    "ementa": "Altera a Lei nº 13.022, de 08 de agosto de 2014, que dispõe sobre o Estatuto Geral das Guardas Municipais; o Decreto-Lei 3.689, de 03 de outubro de 1941 – Código de Processo Penal, para dispor sobre a abordagem realizada por guardas municipais e a obtenção de provas.",
    "apresentacao": "2023-08-01",
-   "situacao": null,
+   "situacao": "Aguardando Recurso",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374956",
    "primeiro_autor": true
   },
@@ -4526,9 +4526,9 @@
    "ano": 2023,
    "ementa": "Altera o art. 159 da Constituição Federal para disciplinar a distribuição de recursos pela União ao Fundo de Participação dos Municípios, criar os Fundos Constitucionais de financiamento das Regiões Sul e Sudeste, e dá outras providências.",
    "apresentacao": "2023-05-18",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363434",
    "primeiro_autor": false
   },

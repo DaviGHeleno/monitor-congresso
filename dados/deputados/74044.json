@@ -3,11 +3,24 @@
  "resumo": {
   "lei": 1,
   "aprovado": 1,
-  "tramitacao": 24,
+  "tramitacao": 25,
   "encerrado": 2,
   "sem_informacao": 2
  },
  "projetos": [
+  {
+   "id": 2664044,
+   "sigla": "PL",
+   "numero": 6236,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para estabelecer medidas de proteção aos ocupantes de veículos removidos.",
+   "apresentacao": "2026-12-09",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664044",
+   "primeiro_autor": true
+  },
   {
    "id": 2625892,
    "sigla": "PL",
@@ -249,9 +262,9 @@
    "ano": 2024,
    "ementa": "Altera a Constituição Federal para acrescentar o Capítulo IX - Da Promoção Da Igualdade Racial, que institui o Fundo Nacional de Reparação Econômica e de Promoção da Igualdade Racial (FNREPIR) com o objetivo de promover a igualdade de oportunidades e a inclusão social dos brasileiros pretos e pardos, e dá outras providências",
    "apresentacao": "2024-07-08",
-   "situacao": null,
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447265",
    "primeiro_autor": false
   },

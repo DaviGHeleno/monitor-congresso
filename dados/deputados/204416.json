@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 3,
-  "tramitacao": 130,
+  "tramitacao": 131,
   "encerrado": 10,
-  "sem_informacao": 4
+  "sem_informacao": 3
  },
  "projetos": [
   {
@@ -80,7 +80,7 @@
    "ano": 2026,
    "ementa": "Dispõe sobre a custódia, utilização provisória e destinação de bens e valores apreendidos em decorrência de infrações penais, estabelecendo sua destinação prioritária às forças de segurança pública municipais, estaduais, distritais ou federais responsáveis pela apreensão, desde que haja interesse na custódia do bem, e dá outras providências.",
    "apresentacao": "2026-04-24",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2618439",
@@ -1861,9 +1861,9 @@
    "ano": 2023,
    "ementa": "Altera o art. 159 da Constituição Federal para disciplinar a distribuição de recursos pela União ao Fundo de Participação dos Municípios, criar os Fundos Constitucionais de financiamento das Regiões Sul e Sudeste, e dá outras providências.",
    "apresentacao": "2023-05-18",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363434",
    "primeiro_autor": false
   },

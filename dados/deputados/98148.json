@@ -2,10 +2,10 @@
  "id": 98148,
  "resumo": {
   "lei": 1,
-  "aprovado": 5,
+  "aprovado": 6,
   "tramitacao": 102,
   "encerrado": 16,
-  "sem_informacao": 3
+  "sem_informacao": 2
  },
  "projetos": [
   {
@@ -106,7 +106,7 @@
    "ano": 2026,
    "ementa": "Institui a Política Nacional de Prevenção de Atropelamento de Fauna em Rodovias, com a obrigatoriedade de instalação de cercas condutoras, passagens de fauna e sinalização adequada, e dá outras providências.",
    "apresentacao": "2026-04-09",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Vistas",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2614860",
@@ -119,7 +119,7 @@
    "ano": 2026,
    "ementa": "Acrescenta-se o §3º ao art. 5º do Decreto-Lei nº 79, de 19 de dezembro de 1966, para estabelecer critério técnico específico para definição do preço mínimo do leite.",
    "apresentacao": "2026-03-04",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606506",
@@ -847,7 +847,7 @@
    "ano": 2024,
    "ementa": "Estabelece a realização de concursos excepcionais especiais de loterias numéricas pela Caixa Econômica Federal, cujos lucros líquidos serão direcionados para os municípios que se encontram em estado de calamidade pública em decorrência de desastres naturais.",
    "apresentacao": "2024-05-27",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436538",
@@ -1198,7 +1198,7 @@
    "ano": 2023,
    "ementa": "Altera o Código de Trânsito Brasileiro, Lei nº 9.503, de 1997.",
    "apresentacao": "2023-09-26",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2390606",
@@ -1276,9 +1276,9 @@
    "ano": 2023,
    "ementa": "Dispõe sobre o controle sanitário e o comércio de produtos alimentícios coloniais ou artesanais da agricultura familiar, e dá outras providências.",
    "apresentacao": "2023-07-11",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": "Aguardando Autógrafos na Mesa",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2373663",
    "primeiro_autor": true
   },
@@ -1549,9 +1549,9 @@
    "ano": 2023,
    "ementa": "Altera o art. 159 da Constituição Federal para disciplinar a distribuição de recursos pela União ao Fundo de Participação dos Municípios, criar os Fundos Constitucionais de financiamento das Regiões Sul e Sudeste, e dá outras providências.",
    "apresentacao": "2023-05-18",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363434",
    "primeiro_autor": false
   },

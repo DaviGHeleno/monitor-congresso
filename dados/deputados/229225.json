@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 1,
-  "tramitacao": 47,
+  "tramitacao": 46,
   "encerrado": 2,
-  "sem_informacao": 2
+  "sem_informacao": 3
  },
  "projetos": [
   {
@@ -496,9 +496,9 @@
    "ano": 2024,
    "ementa": "Acrescenta o artigo 24-A na Lei nº 13.146, de 6 de julho de 2015, que institui a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência),para incluir o prazo de validade indeterminado para os laudos e perícias médicas que diagnostiquem deficiências irreversíveis.",
    "apresentacao": "2024-07-16",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2449571",
    "primeiro_autor": true
   },

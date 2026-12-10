@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 7,
   "aprovado": 8,
-  "tramitacao": 47,
+  "tramitacao": 46,
   "encerrado": 7,
-  "sem_informacao": 5
+  "sem_informacao": 6
  },
  "projetos": [
   {
@@ -431,9 +431,9 @@
    "ano": 2024,
    "ementa": "Altera a Lei no 12.764, de 27 de dezembro de 2012, que institui a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista, e a Lei no 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), para dispor sobre o laudo médico que atestar transtorno do espectro autista ou caracterizar deficiência e sobre a Carteira de Identificação da Pessoa com Transtorno do Espectro Autista (Ciptea).",
    "apresentacao": "2024-04-03",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424533",
    "primeiro_autor": true
   },

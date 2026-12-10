@@ -2,12 +2,25 @@
  "id": 204494,
  "resumo": {
   "lei": 1,
-  "aprovado": 1,
+  "aprovado": 2,
   "tramitacao": 71,
   "encerrado": 5,
   "sem_informacao": 6
  },
  "projetos": [
+  {
+   "id": 2663409,
+   "sigla": "PL",
+   "numero": 6204,
+   "ano": 2026,
+   "ementa": "Proíbe a utilização de animais vivos na produção de programas audiovisuais do gênero reality show.",
+   "apresentacao": "2026-12-09",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663409",
+   "primeiro_autor": false
+  },
   {
    "id": 2648645,
    "sigla": "PL",
@@ -366,7 +379,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei Complementar nº 187, de 16 de dezembro de 2021, para incluir a proteção e o bem-estar animal entre as áreas de atuação das entidades beneficentes certificáveis, e dá outras providências.",
    "apresentacao": "2025-12-02",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2591104",
@@ -613,9 +626,9 @@
    "ano": 2023,
    "ementa": "Dispõe sobre a proibição de reuso e o correto descarte de embalagens de tintas imobiliárias e produtos correlatos em todo o território nacional afim de proteger a saúde humana e animal.",
    "apresentacao": "2023-10-24",
-   "situacao": "Aguardando Recurso",
+   "situacao": "Aguardando Envio à Redação Final",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2398549",
    "primeiro_autor": true
   },
@@ -730,7 +743,7 @@
    "ano": 2023,
    "ementa": "Cria o Conselho Nacional do Artesanato Brasileiro - CNAB e institui o Programa Nacional de Fomento às Atividades Artesanais.",
    "apresentacao": "2023-03-13",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351211",
@@ -1094,9 +1107,9 @@
    "ano": 2023,
    "ementa": "Altera o art. 159 da Constituição Federal para disciplinar a distribuição de recursos pela União ao Fundo de Participação dos Municípios, criar os Fundos Constitucionais de financiamento das Regiões Sul e Sudeste, e dá outras providências.",
    "apresentacao": "2023-05-18",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363434",
    "primeiro_autor": false
   }

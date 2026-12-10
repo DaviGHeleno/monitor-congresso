@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 12,
-  "tramitacao": 166,
+  "tramitacao": 168,
   "encerrado": 16,
-  "sem_informacao": 15
+  "sem_informacao": 13
  },
  "projetos": [
   {
@@ -54,7 +54,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro) para permitir que pessoa não alfabetizada obtenha a Carteira Nacional de Habilitação, e dá outras providências.",
    "apresentacao": "2026-02-02",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600076",
@@ -847,7 +847,7 @@
    "ano": 2025,
    "ementa": "Institui o Programa de Assistência Terapêutica com Animais (PATA) para pessoas com deficiência, visando promover a saúde mental, a saúde física, a integração social e a qualidade de vida das pessoas com deficiência.",
    "apresentacao": "2025-02-04",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482656",
@@ -1835,9 +1835,9 @@
    "ano": 2024,
    "ementa": "Altera a Constituição Federal para acrescentar o Capítulo IX - Da Promoção Da Igualdade Racial, que institui o Fundo Nacional de Reparação Econômica e de Promoção da Igualdade Racial (FNREPIR) com o objetivo de promover a igualdade de oportunidades e a inclusão social dos brasileiros pretos e pardos, e dá outras providências",
    "apresentacao": "2024-07-08",
-   "situacao": null,
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447265",
    "primeiro_autor": false
   },
@@ -2381,7 +2381,7 @@
    "ano": 2023,
    "ementa": "Altera a Lei nº 13.022, de 8 de agosto de 2014 - Estatuto Geral das Guardas Municipais, para dispor sobre a atuação dos guardas municipais na segurança escolar, e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para aumentar a pena de crimes cometidos em contexto escolar.",
    "apresentacao": "2023-04-05",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355116",
@@ -2615,9 +2615,9 @@
    "ano": 2023,
    "ementa": "Altera o art. 159 da Constituição Federal para disciplinar a distribuição de recursos pela União ao Fundo de Participação dos Municípios, criar os Fundos Constitucionais de financiamento das Regiões Sul e Sudeste, e dá outras providências.",
    "apresentacao": "2023-05-18",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363434",
    "primeiro_autor": false
   },

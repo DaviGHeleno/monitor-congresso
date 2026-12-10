@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 5,
   "aprovado": 5,
-  "tramitacao": 165,
+  "tramitacao": 164,
   "encerrado": 13,
-  "sem_informacao": 7
+  "sem_informacao": 8
  },
  "projetos": [
   {
@@ -1393,9 +1393,9 @@
    "ano": 2024,
    "ementa": "Reconhece como manifestação da cultura nacional, nos termos do art. 215, § 1º da Constituição Federal, o evento denominado “Impacto Humanitário no Marajó”, realizado anualmente na região marajoara pela Assembleia de Deus em Belém do Pará, considerada a Igreja-Mãe do movimento pentecostal brasileiro.",
    "apresentacao": "2024-08-23",
-   "situacao": "Aguardando Deliberação",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454872",
    "primeiro_autor": true
   },

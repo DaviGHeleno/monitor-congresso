@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 4,
-  "tramitacao": 224,
+  "tramitacao": 225,
   "encerrado": 16,
-  "sem_informacao": 14
+  "sem_informacao": 13
  },
  "projetos": [
   {
@@ -67,7 +67,7 @@
    "ano": 2026,
    "ementa": "Institui, nos termos do art. 24, XIX da CF,  normas gerais de organização, formação e treinamento continuado, acreditação, das policiais municipais, e dá outras providências.",
    "apresentacao": "2026-12-04",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662227",
@@ -132,7 +132,7 @@
    "ano": 2026,
    "ementa": "Estabelece normas gerais de padronização tecnológica, interoperabilidade, comunicação operacional, registro digital de ocorrências, utilização de câmeras corporais, segurança da informação e proteção de dados aplicáveis às polícias municipais, e dá outras providências.",
    "apresentacao": "2026-12-04",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662194",
@@ -249,7 +249,7 @@
    "ano": 2026,
    "ementa": "Estabelece normas gerais para a acreditação inicial, necessária para a criação da polícia municipal; e a periódica para a manutenção da sua existência; institui requisitos de avaliação institucional, certificação, fiscalização e controle de conformidade, e dá outras providências.",
    "apresentacao": "2026-12-04",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662183",
@@ -3291,9 +3291,9 @@
    "ano": 2023,
    "ementa": "Altera o art. 159 da Constituição Federal para disciplinar a distribuição de recursos pela União ao Fundo de Participação dos Municípios, criar os Fundos Constitucionais de financiamento das Regiões Sul e Sudeste, e dá outras providências.",
    "apresentacao": "2023-05-18",
-   "situacao": null,
+   "situacao": "Tramitando em Conjunto",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363434",
    "primeiro_autor": false
   },
