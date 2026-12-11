@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 10,
-  "tramitacao": 203,
+  "tramitacao": 202,
   "encerrado": 24,
-  "sem_informacao": 13
+  "sem_informacao": 14
  },
  "projetos": [
   {
@@ -80,9 +80,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 14.705, de 25 de outubro de 2023, para instituir a Carteira Nacional de Identificação das pessoas acometidas por Síndrome de Fibromialgia, Síndrome da Fadiga Crônica, Síndrome Complexa de Dor Regional e demais condições abrangidas por essa Lei.",
    "apresentacao": "2026-06-23",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2634701",
    "primeiro_autor": true
   },
@@ -197,7 +197,7 @@
    "ano": 2026,
    "ementa": "Institui a Política Nacional de Transparência, Rastreabilidade e Lealdade Concorrencial na Cadeia do Leite; dispõe sobre denominação de venda, rotulagem e rastreabilidade de leite reconstituído e de produtos lácteos reconstituídos; proíbe a reconstituição de insumos lácteos em pó de origem importada para a elaboração de produtos destinados ao consumo alimentar, nas condições que especifica; estabelece regras para a utilização de insumos lácteos em pó na indústria de alimentos; e dá outras providências.",
    "apresentacao": "2026-03-23",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611184",

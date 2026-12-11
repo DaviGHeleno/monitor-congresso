@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 0,
-  "tramitacao": 75,
+  "tramitacao": 76,
   "encerrado": 3,
-  "sem_informacao": 7
+  "sem_informacao": 6
  },
  "projetos": [
   {
@@ -28,9 +28,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro.",
    "apresentacao": "2026-12-04",
-   "situacao": null,
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662395",
    "primeiro_autor": true
   },
@@ -483,7 +483,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 6.538, de 22 de julho de 1978, para dispor sobre a redução da tarifa de postagem para áreas não atendidas pelo serviço de entrega domiciliar da Empresa de Correios e Telégrafos - ECT, e dá outras providências.",
    "apresentacao": "2025-04-02",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2493602",

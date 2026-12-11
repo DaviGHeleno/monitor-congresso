@@ -5,7 +5,7 @@
   "aprovado": 2,
   "tramitacao": 54,
   "encerrado": 11,
-  "sem_informacao": 0
+  "sem_informacao": 1
  },
  "projetos": [
   {
@@ -178,6 +178,19 @@
    "primeiro_autor": false
   },
   {
+   "id": 2664568,
+   "sigla": "PRC",
+   "numero": 59,
+   "ano": 2026,
+   "ementa": "Altera o Regimento Interno da Câmara dos Deputados, aprovado pela Resolução nº 17, de 21 de setembro de 1989, para criar a Comissão de Defesa dos Direitos da Criança e do Adolescente.",
+   "apresentacao": "2026-12-10",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664568",
+   "primeiro_autor": true
+  },
+  {
    "id": 2604173,
    "sigla": "PEC",
    "numero": 3,
@@ -301,7 +314,7 @@
    "ano": 2025,
    "ementa": "Institui o Programa Nacional de Proteção Integral a Crianças e Adolescentes contra Crimes de Violencia Sexual e endurece pens para crimes de estupro de vulnerável, exploração sexual e escravidão sexual infantil.",
    "apresentacao": "2025-06-09",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2521194",

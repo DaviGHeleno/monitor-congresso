@@ -1,11 +1,11 @@
 {
  "id": 220639,
  "resumo": {
-  "lei": 0,
+  "lei": 1,
   "aprovado": 1,
   "tramitacao": 59,
   "encerrado": 4,
-  "sem_informacao": 6
+  "sem_informacao": 5
  },
  "projetos": [
   {
@@ -613,9 +613,9 @@
    "ano": 2023,
    "ementa": "Institui Agosto como mês de combate às desigualdades.",
    "apresentacao": "2023-08-21",
-   "situacao": null,
+   "situacao": "Transformado em Norma Jurídica",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "lei",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2381043",
    "primeiro_autor": true
   },

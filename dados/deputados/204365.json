@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 3,
-  "tramitacao": 141,
+  "tramitacao": 142,
   "encerrado": 13,
-  "sem_informacao": 5
+  "sem_informacao": 4
  },
  "projetos": [
   {
@@ -288,9 +288,9 @@
    "ano": 2026,
    "ementa": "Susta o § 3º do art. 2º e os arts. 2º-A e 2º-B da Resolução CMN nº 5.004, de 24 de março de 2022, com a redação dada e incluídos pelo art. 1º da Resolução CMN nº 5.350, de 25 de novembro de 2026, do Conselho Monetário Nacional, que restringem os meios de contratação de operações de crédito e vedam a concessão de novo crédito a clientes inadimplentes.",
    "apresentacao": "2026-12-07",
-   "situacao": null,
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662428",
    "primeiro_autor": true
   },

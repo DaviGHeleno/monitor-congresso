@@ -2,10 +2,10 @@
  "id": 220574,
  "resumo": {
   "lei": 1,
-  "aprovado": 7,
-  "tramitacao": 267,
+  "aprovado": 6,
+  "tramitacao": 269,
   "encerrado": 22,
-  "sem_informacao": 17
+  "sem_informacao": 16
  },
  "projetos": [
   {
@@ -93,9 +93,9 @@
    "ano": 2026,
    "ementa": "Regulamenta o exercício das profissões de Tecnologia da Informação, assegura a liberdade de exercício profissional, estabelece direitos, prerrogativas e garantias da categoria e dá outras providências.",
    "apresentacao": "2026-12-07",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662495",
    "primeiro_autor": true
   },
@@ -2030,9 +2030,9 @@
    "ano": 2024,
    "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável.",
    "apresentacao": "2024-12-09",
-   "situacao": "Aguardando Envio ao Senado Federal",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
-   "categoria": "aprovado",
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476909",
    "primeiro_autor": true
   },

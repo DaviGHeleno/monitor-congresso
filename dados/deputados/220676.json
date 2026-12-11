@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 1,
-  "tramitacao": 32,
+  "tramitacao": 31,
   "encerrado": 8,
-  "sem_informacao": 2
+  "sem_informacao": 3
  },
  "projetos": [
   {
@@ -444,9 +444,9 @@
    "ano": 2023,
    "ementa": "Altera a Lei nº 6.965, de 9 de dezembro de 1981, que “Dispõe sobre a regulamentação da profissão de Fonoaudiólogo, e determina outras providências”, para fixar o piso salarial e a jornada de trabalho da categoria.",
    "apresentacao": "2023-04-20",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2357731",
    "primeiro_autor": true
   },

@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 5,
   "aprovado": 5,
-  "tramitacao": 77,
+  "tramitacao": 76,
   "encerrado": 9,
-  "sem_informacao": 8
+  "sem_informacao": 9
  },
  "projetos": [
   {
@@ -93,9 +93,9 @@
    "ano": 2026,
    "ementa": "Institui o Programa Nacional de Atenção Integral à Primeira Infância e à Saúde Materno-Infantil - Mãe Coruja Brasil, e altera a Lei nº 13.257, de 8 de março de 2016, para fortalecer a integração das políticas públicas voltadas à gestação e à primeira infância.",
    "apresentacao": "2026-05-05",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2621650",
    "primeiro_autor": true
   },

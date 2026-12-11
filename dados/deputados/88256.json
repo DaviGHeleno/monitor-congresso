@@ -5,9 +5,22 @@
   "aprovado": 2,
   "tramitacao": 115,
   "encerrado": 6,
-  "sem_informacao": 8
+  "sem_informacao": 9
  },
  "projetos": [
+  {
+   "id": 2664370,
+   "sigla": "PL",
+   "numero": 6245,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 13.019, de 31 de julho de 2014, para delimitar sua aplicação às parcerias com organizações da sociedade civil no âmbito da saúde pública, preservados os instrumentos de participação complementar no Sistema Único de Saúde (SUS).",
+   "apresentacao": "2026-12-10",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664370",
+   "primeiro_autor": true
+  },
   {
    "id": 2653947,
    "sigla": "PL",
@@ -522,7 +535,7 @@
    "ano": 2025,
    "ementa": "Dispõe sobre a obrigatoriedade de realização de visitas regulares ao dentista como requisito para a manutenção e concessão de benefícios sociais, cria a Caderneta Odontológica, estabelece exigência para matrícula escolar e dá outras providências.",
    "apresentacao": "2025-08-12",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543090",

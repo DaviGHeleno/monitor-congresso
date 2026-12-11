@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 6,
-  "tramitacao": 183,
+  "tramitacao": 184,
   "encerrado": 14,
-  "sem_informacao": 9
+  "sem_informacao": 8
  },
  "projetos": [
   {
@@ -2316,9 +2316,9 @@
    "ano": 2023,
    "ementa": "Institui o Dia Nacional de Combate à Mutilação Genital Infantil.",
    "apresentacao": "2023-11-23",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406374",
    "primeiro_autor": true
   },
