@@ -1,5 +1,49 @@
 [
  {
+  "id": "2119881-412",
+  "data": "2026-12-10",
+  "data_hora": "2026-12-10T23:29:11",
+  "descricao": "Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475.",
+  "resultado": "aprovada",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PEC",
+   "numero": 287,
+   "ano": 2016,
+   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+  },
+  "totais": {
+   "Abstenção": 3,
+   "Artigo 17": 1,
+   "Não": 116,
+   "Sim": 356
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2119881-410",
+  "data": "2026-12-10",
+  "data_hora": "2026-12-10T23:06:37",
+  "descricao": "Aprovada a Preferência. Sim: 339; Não: 102; Total: 441.",
+  "resultado": "aprovada",
+  "tipo": "procedimental",
+  "proposicao": {
+   "sigla": "PEC",
+   "numero": 287,
+   "ano": 2016,
+   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+  },
+  "totais": {
+   "Artigo 17": 1,
+   "Não": 102,
+   "Obstrução": 13,
+   "Sim": 339
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
   "id": "2662639-49",
   "data": "2026-12-09",
   "data_hora": "2026-12-09T22:20:37",
