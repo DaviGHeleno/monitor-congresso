@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 2,
-  "tramitacao": 40,
+  "tramitacao": 39,
   "encerrado": 3,
-  "sem_informacao": 2
+  "sem_informacao": 3
  },
  "projetos": [
   {
@@ -93,9 +93,9 @@
    "ano": 2025,
    "ementa": "Institui a Ocupação Nacional de Extensionista Rural, estabelece diretrizes gerais para sua definição profissional e multidisciplinar, reconhece as atividades específicas da Assistência Técnica e Extensão Rural (ATER) e dá outras providências.",
    "apresentacao": "2025-12-04",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2592973",
    "primeiro_autor": true
   },

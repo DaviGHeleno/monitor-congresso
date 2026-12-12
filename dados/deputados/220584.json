@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 4,
-  "tramitacao": 58,
+  "tramitacao": 61,
   "encerrado": 7,
-  "sem_informacao": 7
+  "sem_informacao": 4
  },
  "projetos": [
   {
@@ -93,9 +93,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, para dispor sobre o controle de frequência e a verificação do rendimento dos educandos incluídos no regime escolar especial.",
    "apresentacao": "2026-03-04",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606862",
    "primeiro_autor": true
   },
@@ -158,9 +158,9 @@
    "ano": 2026,
    "ementa": "Institui o Protocolo de Transição Segura para a Vida Adulta e dispõe sobre a garantia de continuidade da atenção psicossocial e assistência a jovens com transtorno mental ou deficiência egressos de acolhimento institucional ou familiar.",
    "apresentacao": "2026-02-02",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600083",
    "primeiro_autor": true
   },
@@ -379,9 +379,9 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 9.503, de 1997, que Institui o Código de Trânsito Brasileiro, para dispor sobre o exame de direção veicular dos candidatos com Transtorno do Espectro Autista ou com Síndrome de Down.",
    "apresentacao": "2025-03-26",
-   "situacao": null,
+   "situacao": "Aguardando Recurso",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490194",
    "primeiro_autor": true
   },
@@ -405,7 +405,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei no 9.472, de 16 de julho de 1997 (Lei Geral de Telecomunicações), para considerar como uso indevido de serviço de telecomunicações o disparo massivo de chamadas, nos termos em que especifica",
    "apresentacao": "2025-03-14",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487145",

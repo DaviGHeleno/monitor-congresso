@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 5,
-  "tramitacao": 99,
+  "tramitacao": 98,
   "encerrado": 11,
-  "sem_informacao": 1
+  "sem_informacao": 2
  },
  "projetos": [
   {
@@ -522,9 +522,9 @@
    "ano": 2024,
    "ementa": "Destina 3% (três por cento) dos recursos do Fundo Amazônico para os Conselhos Tutelares, visando à proteção das crianças nas áreas de vulnerabilidade social da Amazônia.",
    "apresentacao": "2024-10-31",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466431",
    "primeiro_autor": true
   },

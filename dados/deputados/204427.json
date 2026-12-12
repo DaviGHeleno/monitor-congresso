@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 2,
-  "tramitacao": 54,
+  "tramitacao": 53,
   "encerrado": 11,
-  "sem_informacao": 1
+  "sem_informacao": 2
  },
  "projetos": [
   {
@@ -314,7 +314,7 @@
    "ano": 2025,
    "ementa": "Institui o Programa Nacional de Proteção Integral a Crianças e Adolescentes contra Crimes de Violencia Sexual e endurece pens para crimes de estupro de vulnerável, exploração sexual e escravidão sexual infantil.",
    "apresentacao": "2025-06-09",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2521194",
@@ -509,9 +509,9 @@
    "ano": 2024,
    "ementa": "Altera os artigos 230 e 269 da Lei nº 9.503, de  23 de setembro de 1997 (Código de Trânsito Brasileiro), para proibir a retenção e a remoção do veículo que não tenha Certificado de Registro e Licenciamento de Veículos, em razão de débitos tributários, administrativos ou de multas.",
    "apresentacao": "2024-08-30",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456240",
    "primeiro_autor": true
   },

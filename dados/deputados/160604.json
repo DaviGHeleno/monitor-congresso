@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 3,
-  "tramitacao": 86,
+  "tramitacao": 87,
   "encerrado": 5,
-  "sem_informacao": 9
+  "sem_informacao": 8
  },
  "projetos": [
   {
@@ -275,9 +275,9 @@
    "ano": 2026,
    "ementa": "Institui a Campanha Nacional de Conscientização para a Inclusão das Pessoas com Deficiência nas instituições de ensino da educação básica.",
    "apresentacao": "2026-04-09",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615043",
    "primeiro_autor": true
   },
@@ -613,7 +613,7 @@
    "ano": 2025,
    "ementa": "Dispõe sobre a obrigatoriedade de inclusão de mensagem informativa sobre Educação de Jovens e Adultos (EJA) nas faturas de consumo de energia elétrica e dá outras providências.",
    "apresentacao": "2025-03-24",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2488566",
