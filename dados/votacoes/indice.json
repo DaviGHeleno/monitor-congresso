@@ -1,5 +1,219 @@
 [
  {
+  "id": "2119881-463",
+  "data": "2026-12-11",
+  "data_hora": "2026-12-11T13:45:55",
+  "descricao": "Mantido o texto. Sim: 342; Não: 145; Abstenção: 3; Total: 490.",
+  "resultado": "mantido",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PEC",
+   "numero": 287,
+   "ano": 2016,
+   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+  },
+  "totais": {
+   "Abstenção": 3,
+   "Artigo 17": 1,
+   "Não": 145,
+   "Sim": 342
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2119881-459",
+  "data": "2026-12-11",
+  "data_hora": "2026-12-11T13:14:26",
+  "descricao": "Mantido o texto. Sim: 360; Não: 104; Total: 464.",
+  "resultado": "mantido",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PEC",
+   "numero": 287,
+   "ano": 2016,
+   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+  },
+  "totais": {
+   "Artigo 17": 1,
+   "Não": 104,
+   "Sim": 360
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2119881-457",
+  "data": "2026-12-11",
+  "data_hora": "2026-12-11T13:04:09",
+  "descricao": "Suprimido o texto. Sim: 14; Não: 418; Abstenção: 1; Total: 433.",
+  "resultado": "suprimido",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PEC",
+   "numero": 287,
+   "ano": 2016,
+   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+  },
+  "totais": {
+   "Abstenção": 1,
+   "Artigo 17": 1,
+   "Não": 418,
+   "Sim": 14
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2119881-454",
+  "data": "2026-12-11",
+  "data_hora": "2026-12-11T12:55:30",
+  "descricao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. Sim: 362; Não: 121; Abstenção: 2; Total: 485.",
+  "resultado": "aprovada",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PEC",
+   "numero": 287,
+   "ano": 2016,
+   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+  },
+  "totais": {
+   "Abstenção": 2,
+   "Artigo 17": 1,
+   "Não": 121,
+   "Sim": 362
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2119881-433",
+  "data": "2026-12-11",
+  "data_hora": "2026-12-11T12:18:48",
+  "descricao": "Suprimido o texto. Sim: 10; Não: 446; Total: 456.",
+  "resultado": "suprimido",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PEC",
+   "numero": 287,
+   "ano": 2016,
+   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+  },
+  "totais": {
+   "Artigo 17": 1,
+   "Não": 446,
+   "Sim": 10
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2119881-431",
+  "data": "2026-12-11",
+  "data_hora": "2026-12-11T12:09:45",
+  "descricao": "Mantido o texto. Sim: 421; Não: 38; Total: 459.",
+  "resultado": "mantido",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PEC",
+   "numero": 287,
+   "ano": 2016,
+   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+  },
+  "totais": {
+   "Artigo 17": 1,
+   "Não": 38,
+   "Sim": 421
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2119881-428",
+  "data": "2026-12-11",
+  "data_hora": "2026-12-11T11:58:39",
+  "descricao": "Mantido o texto. Sim: 367; Não: 120; Total: 487.",
+  "resultado": "mantido",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PEC",
+   "numero": 287,
+   "ano": 2016,
+   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+  },
+  "totais": {
+   "Artigo 17": 1,
+   "Não": 120,
+   "Sim": 367
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2119881-425",
+  "data": "2026-12-11",
+  "data_hora": "2026-12-11T11:31:05",
+  "descricao": "Suprimido o texto. Sim: 212; Não: 174; Abstenção: 1; Total: 387.",
+  "resultado": "suprimido",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PEC",
+   "numero": 287,
+   "ano": 2016,
+   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+  },
+  "totais": {
+   "Abstenção": 1,
+   "Artigo 17": 1,
+   "Não": 174,
+   "Sim": 212
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2119881-422",
+  "data": "2026-12-11",
+  "data_hora": "2026-12-11T11:20:29",
+  "descricao": "Mantido o texto. Sim: 358; Não: 122; Total: 480.",
+  "resultado": "mantido",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PEC",
+   "numero": 287,
+   "ano": 2016,
+   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+  },
+  "totais": {
+   "Artigo 17": 1,
+   "Não": 122,
+   "Sim": 358
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2119881-419",
+  "data": "2026-12-11",
+  "data_hora": "2026-12-11T10:52:11",
+  "descricao": "Rejeitado o Requerimento. Sim: 107; Não: 285; Total: 392.",
+  "resultado": "rejeitada",
+  "tipo": "procedimental",
+  "proposicao": {
+   "sigla": "PEC",
+   "numero": 287,
+   "ano": 2016,
+   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+  },
+  "totais": {
+   "Artigo 17": 1,
+   "Não": 285,
+   "Sim": 107
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
   "id": "2119881-412",
   "data": "2026-12-10",
   "data_hora": "2026-12-10T23:29:11",
