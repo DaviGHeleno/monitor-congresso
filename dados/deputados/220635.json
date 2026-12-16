@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 3,
-  "tramitacao": 122,
+  "tramitacao": 121,
   "encerrado": 10,
-  "sem_informacao": 6
+  "sem_informacao": 8
  },
  "projetos": [
   {
@@ -384,6 +384,19 @@
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601141",
    "primeiro_autor": true
+  },
+  {
+   "id": 2665442,
+   "sigla": "PEC",
+   "numero": 28,
+   "ano": 2026,
+   "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442",
+   "primeiro_autor": false
   },
   {
    "id": 2600021,
@@ -1185,9 +1198,9 @@
    "ano": 2023,
    "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, que institui a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista, visando estabelecer a gratuidade na emissão da 2ª via do Registro Geral (RG) ou, se estrangeiro, na Carteira de Registro Nacional Migratório (CRNM) ou na Cédula de Identidade de Estrangeiro (CIE) para inclusão de informações sobre o transtorno do espectro autista (TEA).",
    "apresentacao": "2023-11-22",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406061",
    "primeiro_autor": true
   },

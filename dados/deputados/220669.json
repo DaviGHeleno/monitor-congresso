@@ -4,7 +4,7 @@
   "lei": 1,
   "aprovado": 1,
   "tramitacao": 89,
-  "encerrado": 3,
+  "encerrado": 4,
   "sem_informacao": 5
  },
  "projetos": [
@@ -67,9 +67,9 @@
    "ano": 2026,
    "ementa": "Institui o Dia Internacional de Conscientização e Combate ao Câncer Infantojuvenil, a ser celebrado anualmente no dia 22 de setembro, juntamente com a campanha do Setembro Dourado.",
    "apresentacao": "2026-09-09",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": "Arquivada",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "encerrado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646298",
    "primeiro_autor": false
   },
@@ -210,7 +210,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei dos Planos de Saúde para estabelecer prazos máximos de resposta às solicitações de autorização de cobertura assistencial, disciplinar deveres de transparência e fundamentação das negativas de cobertura e prever mecanismos de responsabilização administrativa das operadoras e de seus controladores, bem como altera o Código Penal, para tipificar o descumprimento injustificado de ordem judicial relacionada à saúde.",
    "apresentacao": "2026-06-02",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629593",
@@ -249,9 +249,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei Brasileira de Inclusão da Pessoa com Deficiência para dispor sobre a garantia de regime escolar especial, atividades pedagógicas domiciliares, proteção da frequência escolar e continuidade do processo de aprendizagem de estudantes com deficiência em situações excepcionais que comprometam a acessibilidade, a segurança, a salubridade ou a permanência nas instituições de ensino.",
    "apresentacao": "2026-05-13",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624579",
    "primeiro_autor": false
   },
@@ -457,7 +457,7 @@
    "ano": 2026,
    "ementa": "Dispõe sobre padrões mínimos de atendimento especializado às mulheres em situação de violência doméstica e familiar, bem como diretrizes para o funcionamento e a expansão das Delegacias Especializadas de Atendimento à Mulher - DEAM",
    "apresentacao": "2026-03-23",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611232",
@@ -657,6 +657,19 @@
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635881",
    "primeiro_autor": true
+  },
+  {
+   "id": 2665442,
+   "sigla": "PEC",
+   "numero": 28,
+   "ano": 2026,
+   "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442",
+   "primeiro_autor": false
   },
   {
    "id": 2644800,

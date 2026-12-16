@@ -5,7 +5,7 @@
   "aprovado": 5,
   "tramitacao": 73,
   "encerrado": 5,
-  "sem_informacao": 5
+  "sem_informacao": 6
  },
  "projetos": [
   {
@@ -137,6 +137,19 @@
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613477",
    "primeiro_autor": true
+  },
+  {
+   "id": 2665442,
+   "sigla": "PEC",
+   "numero": 28,
+   "ano": 2026,
+   "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442",
+   "primeiro_autor": false
   },
   {
    "id": 2555994,
@@ -275,7 +288,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei 8.069 de 13 de julho de 1990, dispondo sobre a possibilidade de utilização do fundo da Criança e Adolescente para custeio de projetos para pessoas com espectro autista e com doenças raras.",
    "apresentacao": "2025-03-24",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2488609",
@@ -613,7 +626,7 @@
    "ano": 2024,
    "ementa": "Dispõe sobre o aumento de pena para os casos de exposição sexual de que saiba ou que deve saber estar contaminado, em eventos festivos, carnavalescos, ou assemelhado.",
    "apresentacao": "2024-02-21",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418339",

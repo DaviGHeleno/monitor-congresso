@@ -5,7 +5,7 @@
   "aprovado": 4,
   "tramitacao": 36,
   "encerrado": 2,
-  "sem_informacao": 3
+  "sem_informacao": 4
  },
  "projetos": [
   {
@@ -149,6 +149,19 @@
    "situacao_data": null,
    "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616663",
+   "primeiro_autor": false
+  },
+  {
+   "id": 2665588,
+   "sigla": "PDL",
+   "numero": 1370,
+   "ano": 2026,
+   "ementa": "Susta dispositivos da Resolução nº 6.074/2025 e da Instrução Normativa nº 41/2025 da Agência Nacional de Transportes Terrestres (ANTT), relativos à aplicação de penas de perdimento de veículos, restrições a plataformas tecnológicas de intermediação e sanções por terceirização operacional no Transporte Rodoviário Interestadual de Passageiros (Trip).",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665588",
    "primeiro_autor": false
   },
   {

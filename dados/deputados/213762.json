@@ -5,7 +5,7 @@
   "aprovado": 1,
   "tramitacao": 74,
   "encerrado": 6,
-  "sem_informacao": 6
+  "sem_informacao": 7
  },
  "projetos": [
   {
@@ -171,7 +171,7 @@
    "ano": 2026,
    "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal); o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal) e a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos) para recrudescer o tratamento penal ao tráfico internacional e interno de pessoas.",
    "apresentacao": "2026-07-14",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639518",
@@ -301,7 +301,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 10.779, de 25 de novembro de 2003, para dispor sobre a correspondência entre o período de paralisação obrigatória da atividade pesqueira e a duração do Seguro-Desemprego do Pescador Artesanal, instituir o Cadastro Nacional de Pescadores e Marisqueiras e estabelecer sanções por fraude contra programas governamentais",
    "apresentacao": "2026-02-27",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605323",
@@ -488,6 +488,19 @@
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600447",
    "primeiro_autor": true
+  },
+  {
+   "id": 2665442,
+   "sigla": "PEC",
+   "numero": 28,
+   "ano": 2026,
+   "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442",
+   "primeiro_autor": false
   },
   {
    "id": 2623604,

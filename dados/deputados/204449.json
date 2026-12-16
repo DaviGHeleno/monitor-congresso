@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 1,
-  "tramitacao": 63,
+  "tramitacao": 64,
   "encerrado": 10,
-  "sem_informacao": 4
+  "sem_informacao": 3
  },
  "projetos": [
   {
@@ -821,9 +821,9 @@
    "ano": 2024,
    "ementa": "Altera a Lei nº 5.540 de 28 de novembro de 1968 para tornar obrigatória a existência de laboratórios de prática das especialidades em todos os cursos de ensino superior público ou privado.",
    "apresentacao": "2024-10-07",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461135",
    "primeiro_autor": true
   },

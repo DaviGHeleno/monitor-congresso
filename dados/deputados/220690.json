@@ -2,10 +2,10 @@
  "id": 220690,
  "resumo": {
   "lei": 1,
-  "aprovado": 9,
-  "tramitacao": 198,
+  "aprovado": 10,
+  "tramitacao": 196,
   "encerrado": 14,
-  "sem_informacao": 10
+  "sem_informacao": 12
  },
  "projetos": [
   {
@@ -93,7 +93,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 9.478, de 6 de agosto de 1997, para fortalecer a segurança do abastecimento de Gás Liquefeito de Petróleo (GLP) destinado ao consumo residencial, ampliar a transparência do setor e aperfeiçoar os mecanismos de fiscalização e rastreabilidade.",
    "apresentacao": "2026-08-25",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644537",
@@ -815,6 +815,19 @@
    "primeiro_autor": true
   },
   {
+   "id": 2665442,
+   "sigla": "PEC",
+   "numero": 28,
+   "ano": 2026,
+   "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442",
+   "primeiro_autor": false
+  },
+  {
    "id": 2603175,
    "sigla": "PLP",
    "numero": 28,
@@ -1081,7 +1094,7 @@
    "ano": 2025,
    "ementa": "Altera os arts. 1º, 5º e 7º da Lei nº 11.473, de 10 de maio de 2007, para incluir as Guardas ou Policias Municipais entre as instituições com possibilidade de compor a Força Nacional de Segurança Pública.",
    "apresentacao": "2025-11-17",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2585360",
@@ -1172,7 +1185,7 @@
    "ano": 2025,
    "ementa": "Tipifica como crime a associação de tipo mafioso e reforça mecanismos de combate ao crime organizado.",
    "apresentacao": "2025-10-14",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2571635",
@@ -1575,9 +1588,9 @@
    "ano": 2025,
    "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa.",
    "apresentacao": "2025-05-22",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Envio ao Senado Federal",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515664",
    "primeiro_autor": true
   },
@@ -1978,9 +1991,9 @@
    "ano": 2024,
    "ementa": "Altera o artigo 261 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal Brasileiro, para dispor sobre aquisição, preparação ou utilização de embarcação ou aeronave para ato de violência, inclui o art. 261-A à referida lei, para estabelecer como crime a direção de aeronave sem o devido licenciamento,  revoga os artigos 33 e 35 da Lei nº 3.688, de 3 de outubro de  1941,e dá outras providências.",
    "apresentacao": "2024-07-10",
-   "situacao": "Aguardando Deliberação",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448532",
    "primeiro_autor": false
   },

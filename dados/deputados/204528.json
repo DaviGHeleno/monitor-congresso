@@ -5,7 +5,7 @@
   "aprovado": 7,
   "tramitacao": 204,
   "encerrado": 21,
-  "sem_informacao": 4
+  "sem_informacao": 6
  },
  "projetos": [
   {
@@ -347,6 +347,19 @@
    "primeiro_autor": false
   },
   {
+   "id": 2665588,
+   "sigla": "PDL",
+   "numero": 1370,
+   "ano": 2026,
+   "ementa": "Susta dispositivos da Resolução nº 6.074/2025 e da Instrução Normativa nº 41/2025 da Agência Nacional de Transportes Terrestres (ANTT), relativos à aplicação de penas de perdimento de veículos, restrições a plataformas tecnológicas de intermediação e sanções por terceirização operacional no Transporte Rodoviário Interestadual de Passageiros (Trip).",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665588",
+   "primeiro_autor": false
+  },
+  {
    "id": 2656712,
    "sigla": "PDL",
    "numero": 1245,
@@ -539,6 +552,19 @@
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604014",
+   "primeiro_autor": false
+  },
+  {
+   "id": 2665442,
+   "sigla": "PEC",
+   "numero": 28,
+   "ano": 2026,
+   "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442",
    "primeiro_autor": false
   },
   {
@@ -1575,7 +1601,7 @@
    "ano": 2024,
    "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.",
    "apresentacao": "2024-12-06",
-   "situacao": "Aguardando Autógrafos na Mesa",
+   "situacao": "Aguardando Apreciação pelo Senado Federal",
    "situacao_data": null,
    "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476625",
@@ -1887,7 +1913,7 @@
    "ano": 2024,
    "ementa": "Altera a Lei nº 14.611, de 3 de julho de 2023, que dispõe sobre a igualdade salarial e critérios remuneratórios entre mulheres e homens; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para adiar a obrigatoriedade de publicação semestral de relatórios de transparência salarial e de critérios remuneratórios pelas pessoas jurídicas.",
    "apresentacao": "2024-02-28",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418976",
@@ -2329,7 +2355,7 @@
    "ano": 2023,
    "ementa": "Altera a Lei nº 10.826/2003, que dispõe sobre registro, posse e comercialização de armas de fogo e munição e sobre o Sistema Nacional de Armas - Sinarm, para definir a competência para regulamentação da matéria e dá outras providências.",
    "apresentacao": "2023-09-06",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2386408",

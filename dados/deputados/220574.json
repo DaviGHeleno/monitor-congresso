@@ -5,9 +5,22 @@
   "aprovado": 8,
   "tramitacao": 273,
   "encerrado": 22,
-  "sem_informacao": 11
+  "sem_informacao": 13
  },
  "projetos": [
+  {
+   "id": 2665854,
+   "sigla": "PL",
+   "numero": 6321,
+   "ano": 2026,
+   "ementa": "Estabelece normas gerais de proteção à maternidade no ingresso e na carreira das integrantes das polícias militares, dos corpos de bombeiros militares, das polícias civis, das polícias penais estaduais e distrital e das guardas municipais, para assegurar que a gestação, o parto e a licença-maternidade não causem prejuízo ao ingresso, à antiguidade, à classificação e à promoção.",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665854",
+   "primeiro_autor": true
+  },
   {
    "id": 2665154,
    "sigla": "PL",
@@ -28,7 +41,7 @@
    "ano": 2026,
    "ementa": "Institui medidas de amparo às famílias de profissionais de segurança privada mortos ou incapacitados permanentemente em decorrência do exercício da atividade.",
    "apresentacao": "2026-12-08",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662982",
@@ -41,7 +54,7 @@
    "ano": 2026,
    "ementa": "Obriga as empresas de segurança privada a custear a defesa técnica do profissional de segurança privada investigado ou processado por ato praticado no exercício da atividade",
    "apresentacao": "2026-12-08",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662981",
@@ -995,6 +1008,19 @@
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604727",
    "primeiro_autor": true
+  },
+  {
+   "id": 2665442,
+   "sigla": "PEC",
+   "numero": 28,
+   "ano": 2026,
+   "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442",
+   "primeiro_autor": false
   },
   {
    "id": 2644800,
@@ -2134,7 +2160,7 @@
    "ano": 2024,
    "ementa": "Acrescenta o § 1º ao artigo 299 da Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para prever causa de aumento de pena quando o crime for cometido por meio de associações ou organizações criminosas.",
    "apresentacao": "2024-12-05",
-   "situacao": "Aguardando Envio ao Senado Federal",
+   "situacao": "Aguardando Apreciação pelo Senado Federal",
    "situacao_data": null,
    "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476576",

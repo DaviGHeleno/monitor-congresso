@@ -5,7 +5,7 @@
   "aprovado": 5,
   "tramitacao": 379,
   "encerrado": 26,
-  "sem_informacao": 10
+  "sem_informacao": 11
  },
  "projetos": [
   {
@@ -54,7 +54,7 @@
    "ano": 2026,
    "ementa": "Estabelece garantias de transparência, informação, rastreabilidade e contestação na emissão, no registro e na apresentação eletrônica de boletos de pagamento; altera a Lei nº 12.865, de 9 de outubro de 2013, e a Lei nº 8.078, de 11 de setembro de 1990.",
    "apresentacao": "2026-12-09",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663696",
@@ -743,7 +743,7 @@
    "ano": 2026,
    "ementa": "Institui a Lei Nacional de Proteção Financeira da Pessoa Idosa, estabelece mecanismos de prevenção a fraudes financeiras, combate ao superendividamento, proteção contra assédio comercial e contratação indevida de operações de crédito, e dá outras providências.",
    "apresentacao": "2026-06-10",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631295",
@@ -1348,13 +1348,26 @@
    "primeiro_autor": true
   },
   {
+   "id": 2665588,
+   "sigla": "PDL",
+   "numero": 1370,
+   "ano": 2026,
+   "ementa": "Susta dispositivos da Resolução nº 6.074/2025 e da Instrução Normativa nº 41/2025 da Agência Nacional de Transportes Terrestres (ANTT), relativos à aplicação de penas de perdimento de veículos, restrições a plataformas tecnológicas de intermediação e sanções por terceirização operacional no Transporte Rodoviário Interestadual de Passageiros (Trip).",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665588",
+   "primeiro_autor": false
+  },
+  {
    "id": 2664161,
    "sigla": "PDL",
    "numero": 1358,
    "ano": 2026,
    "ementa": "Susta a aplicação de dispositivo da Resolução Normativa nº 1.176, de 17 de novembro de 2026, da Agência Nacional de Energia Elétrica (ANEEL), na parte em que altera o critério legal de compensação de energia elétrica no Sistema de Compensação de Energia Elétrica (SCEE).",
    "apresentacao": "2026-12-10",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664161",

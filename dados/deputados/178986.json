@@ -2,10 +2,10 @@
  "id": 178986,
  "resumo": {
   "lei": 1,
-  "aprovado": 0,
-  "tramitacao": 96,
+  "aprovado": 1,
+  "tramitacao": 95,
   "encerrado": 3,
-  "sem_informacao": 7
+  "sem_informacao": 8
  },
  "projetos": [
   {
@@ -282,6 +282,19 @@
    "primeiro_autor": true
   },
   {
+   "id": 2665588,
+   "sigla": "PDL",
+   "numero": 1370,
+   "ano": 2026,
+   "ementa": "Susta dispositivos da Resolução nº 6.074/2025 e da Instrução Normativa nº 41/2025 da Agência Nacional de Transportes Terrestres (ANTT), relativos à aplicação de penas de perdimento de veículos, restrições a plataformas tecnológicas de intermediação e sanções por terceirização operacional no Transporte Rodoviário Interestadual de Passageiros (Trip).",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665588",
+   "primeiro_autor": false
+  },
+  {
    "id": 2608871,
    "sigla": "PL",
    "numero": 1157,
@@ -418,9 +431,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular.",
    "apresentacao": "2026-11-25",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Envio ao Senado Federal",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660024",
    "primeiro_autor": true
   },

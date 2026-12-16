@@ -5,9 +5,22 @@
   "aprovado": 10,
   "tramitacao": 205,
   "encerrado": 24,
-  "sem_informacao": 11
+  "sem_informacao": 14
  },
  "projetos": [
+  {
+   "id": 2665711,
+   "sigla": "PL",
+   "numero": 6309,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para estabelecer critérios de avaliação individualizada na convocação nacional dos postulantes à adoção residentes no País e disciplinar o estágio de convivência em comarca diversa da residência da criança ou do adolescente.",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665711",
+   "primeiro_autor": true
+  },
   {
    "id": 2642179,
    "sigla": "PL",
@@ -321,6 +334,19 @@
    "primeiro_autor": true
   },
   {
+   "id": 2665704,
+   "sigla": "PLP",
+   "numero": 352,
+   "ano": 2026,
+   "ementa": "Altera a Lei Complementar nº 64, de 18 de maio de 1990, e a Lei nº 9.504, de 30 de setembro de 1997, para disciplinar as consequências da fraude à cota de gênero nas eleições proporcionais e assegurar a preservação dos mandatos e das posições de suplência das candidatas que não tenham participado da irregularidade.",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665704",
+   "primeiro_autor": true
+  },
+  {
    "id": 2600551,
    "sigla": "PL",
    "numero": 200,
@@ -345,6 +371,19 @@
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612976",
    "primeiro_autor": true
+  },
+  {
+   "id": 2665442,
+   "sigla": "PEC",
+   "numero": 28,
+   "ano": 2026,
+   "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442",
+   "primeiro_autor": false
   },
   {
    "id": 2644800,

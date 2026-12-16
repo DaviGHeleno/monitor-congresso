@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 4,
-  "tramitacao": 72,
+  "tramitacao": 73,
   "encerrado": 2,
-  "sem_informacao": 2
+  "sem_informacao": 1
  },
  "projetos": [
   {
@@ -158,9 +158,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), para instituir medidas protetivas de urgência em favor da pessoa idosa em situação de violência, e dá outras providências.",
    "apresentacao": "2026-02-03",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600561",
    "primeiro_autor": true
   },

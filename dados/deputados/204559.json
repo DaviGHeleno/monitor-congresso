@@ -5,7 +5,7 @@
   "aprovado": 1,
   "tramitacao": 60,
   "encerrado": 2,
-  "sem_informacao": 6
+  "sem_informacao": 7
  },
  "projetos": [
   {
@@ -334,6 +334,19 @@
    "primeiro_autor": true
   },
   {
+   "id": 2665442,
+   "sigla": "PEC",
+   "numero": 28,
+   "ano": 2026,
+   "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442",
+   "primeiro_autor": false
+  },
+  {
    "id": 2631190,
    "sigla": "PEC",
    "numero": 13,
@@ -496,7 +509,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 14.533, de 11 de janeiro de 2023, para dispor sobre a inclusão de aspectos relacionados à inteligência artificial, à segurança na rede e à proteção de dados pessoais na formação continuada dos profissionais da educação.",
    "apresentacao": "2025-04-09",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2496418",
@@ -509,7 +522,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei  nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro (CTB), para dispor sobre a liberação do uso dos veículos de câmbio automático no processo de habilitação, bem como reconhecimento dos CFCs – CENTROS DE FORMAÇÃO DE CONDUTORES como empresas credenciadas pelo órgão de trânsito dos  Estados ou Distrito Federal para exercerem a atividade exclusiva na Formação de condutores.",
    "apresentacao": "2025-04-02",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494375",

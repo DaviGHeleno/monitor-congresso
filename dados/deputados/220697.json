@@ -5,9 +5,22 @@
   "aprovado": 3,
   "tramitacao": 46,
   "encerrado": 2,
-  "sem_informacao": 3
+  "sem_informacao": 5
  },
  "projetos": [
+  {
+   "id": 2665807,
+   "sigla": "PL",
+   "numero": 6318,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990, para estabelecer garantias ao consumidor na suspensão ou no encerramento de conta e na retirada do acesso a conteúdo digital pago",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665807",
+   "primeiro_autor": true
+  },
   {
    "id": 2646879,
    "sigla": "PL",
@@ -85,6 +98,19 @@
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601495",
    "primeiro_autor": true
+  },
+  {
+   "id": 2665442,
+   "sigla": "PEC",
+   "numero": 28,
+   "ano": 2026,
+   "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442",
+   "primeiro_autor": false
   },
   {
    "id": 2631190,

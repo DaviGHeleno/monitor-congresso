@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 8,
-  "tramitacao": 120,
+  "tramitacao": 118,
   "encerrado": 12,
-  "sem_informacao": 7
+  "sem_informacao": 10
  },
  "projetos": [
   {
@@ -241,6 +241,19 @@
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654038",
    "primeiro_autor": true
+  },
+  {
+   "id": 2665442,
+   "sigla": "PEC",
+   "numero": 28,
+   "ano": 2026,
+   "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+   "apresentacao": "2026-12-15",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442",
+   "primeiro_autor": false
   },
   {
    "id": 2631190,
@@ -639,9 +652,9 @@
    "ano": 2025,
    "ementa": "Institui a Carteira Nacional de Pacientes com Doenças Crônicas, Raras e Transplantados.",
    "apresentacao": "2025-03-21",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2488444",
    "primeiro_autor": true
   },
@@ -899,9 +912,9 @@
    "ano": 2024,
    "ementa": "Altera a Lei n.º 10.741, de 1º de outubro de 2003 – Estatuto da Pessoa Idosa para dispor sobre a oferta de acolhimento institucional para pessoas idosas vítimas de violência.",
    "apresentacao": "2024-10-16",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462771",
    "primeiro_autor": true
   },
@@ -938,9 +951,9 @@
    "ano": 2024,
    "ementa": "Institui o Programa ILPIs - Acolher, Cuidar e Humanizar.",
    "apresentacao": "2024-09-05",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456633",
    "primeiro_autor": true
   },
@@ -1003,9 +1016,9 @@
    "ano": 2024,
    "ementa": "Altera a Lei nº 13.146, de 06 de julho de 2015, que institui a Lei Brasileira de Inclusão da Pessoa com Deficiência - Estatuto da Pessoa com Deficiência.",
    "apresentacao": "2024-08-23",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454684",
    "primeiro_autor": true
   },
