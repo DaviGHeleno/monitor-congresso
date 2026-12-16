@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 5,
   "aprovado": 5,
-  "tramitacao": 163,
+  "tramitacao": 162,
   "encerrado": 13,
-  "sem_informacao": 9
+  "sem_informacao": 10
  },
  "projetos": [
   {
@@ -158,9 +158,9 @@
    "ano": 2026,
    "ementa": "Institui a Semana Nacional de Combate ao Abandono de Idosos e dá outras providências.",
    "apresentacao": "2026-07-06",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637466",
    "primeiro_autor": true
   },
@@ -548,7 +548,7 @@
    "ano": 2026,
    "ementa": "Institui o Programa Nacional de Apoio e Assistência às Mulheres em Situação de Rua.",
    "apresentacao": "2026-02-25",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604944",
@@ -574,9 +574,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para explicitar a aplicação do regime de autorização judicial às atividades de criação de conteúdo digital com finalidade econômica realizadas por crianças e adolescentes.",
    "apresentacao": "2026-02-10",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602306",
    "primeiro_autor": true
   },
@@ -1393,9 +1393,9 @@
    "ano": 2024,
    "ementa": "Reconhece como manifestação da cultura nacional, nos termos do art. 215, § 1º da Constituição Federal, o evento denominado “Impacto Humanitário no Marajó”, realizado anualmente na região marajoara pela Assembleia de Deus em Belém do Pará, considerada a Igreja-Mãe do movimento pentecostal brasileiro.",
    "apresentacao": "2024-08-23",
-   "situacao": null,
+   "situacao": "Aguardando Recurso",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454872",
    "primeiro_autor": true
   },

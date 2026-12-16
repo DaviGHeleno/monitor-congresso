@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 0,
-  "tramitacao": 91,
+  "tramitacao": 89,
   "encerrado": 2,
-  "sem_informacao": 2
+  "sem_informacao": 4
  },
  "projetos": [
   {
@@ -444,9 +444,9 @@
    "ano": 2026,
    "ementa": "Institui a Rede Nacional de Visitação Solidária à Pessoa Idosa e dá outras providências.",
    "apresentacao": "2026-05-28",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2628772",
    "primeiro_autor": true
   },
@@ -756,9 +756,9 @@
    "ano": 2026,
    "ementa": "Institui o Cadastro Nacional de Instituições de Longa Permanência para Pessoas Idosas e dá outras providências.",
    "apresentacao": "2026-03-26",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612362",
    "primeiro_autor": true
   },
@@ -1211,7 +1211,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei Brasileira de Inclusão da Pessoa com Deficiência, Lei nº 13.146, de 6 de julho de 2015, para incluir prioridade reforçada em caso de violência contra mulher com deficiência.",
    "apresentacao": "2026-02-09",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601683",

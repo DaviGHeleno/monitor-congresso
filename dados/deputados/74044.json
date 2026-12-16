@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 1,
-  "tramitacao": 25,
+  "tramitacao": 26,
   "encerrado": 2,
-  "sem_informacao": 2
+  "sem_informacao": 1
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para estabelecer medidas de proteção aos ocupantes de veículos removidos.",
    "apresentacao": "2026-12-09",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664044",
    "primeiro_autor": true
   },
@@ -54,7 +54,7 @@
    "ano": 2026,
    "ementa": "Veda à manutenção de registros internos restritivos de clientes com base exclusiva em débitos quitados ou prescritos, assegura transparência na negativa de crédito e dá outras providências.",
    "apresentacao": "2026-03-03",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606353",

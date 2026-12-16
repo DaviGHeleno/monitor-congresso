@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 1,
-  "tramitacao": 59,
+  "tramitacao": 60,
   "encerrado": 5,
-  "sem_informacao": 5
+  "sem_informacao": 4
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Dispõe sobre a destinação de parcela das receitas provenientes da exploração comercial e do compartilhamento de postes das redes de distribuição de energia elétrica aos Municípios, para o custeio de ações de limpeza, fiscalização, manutenção e ordenamento da fiação aérea urbana.",
    "apresentacao": "2026-12-08",
-   "situacao": null,
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662966",
    "primeiro_autor": true
   },

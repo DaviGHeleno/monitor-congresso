@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 4,
   "aprovado": 10,
-  "tramitacao": 131,
+  "tramitacao": 130,
   "encerrado": 14,
-  "sem_informacao": 5
+  "sem_informacao": 6
  },
  "projetos": [
   {
@@ -15,7 +15,7 @@
    "ano": 2026,
    "ementa": "Institui o Marco Legal da Integridade Assistencial, da Governança e da Sustentabilidade da Saúde Suplementar.",
    "apresentacao": "2026-06-09",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630784",
@@ -54,7 +54,7 @@
    "ano": 2026,
    "ementa": "Institui, no âmbito do Programa Minha Casa, Minha Vida e do Sistema Nacional de Habitação de Interesse Social – SNHIS, a modalidade prioritária Habitação de Interesse Social Raiz – HIS Raiz, destinada ao atendimento habitacional de famílias da Faixa Urbano 1 em situação de maior vulnerabilidade; altera a Lei nº 14.620, de 13 de julho de 2023, e a Lei nº 11.124, de 16 de junho de 2005; e dá outras providências.",
    "apresentacao": "2026-05-20",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626466",
@@ -535,9 +535,9 @@
    "ano": 2024,
    "ementa": "Regulamenta o transporte aéreo de animais domésticos em território nacional e altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais).",
    "apresentacao": "2024-10-30",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2465777",
    "primeiro_autor": true
   },

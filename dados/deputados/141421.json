@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 0,
-  "tramitacao": 114,
+  "tramitacao": 115,
   "encerrado": 7,
-  "sem_informacao": 11
+  "sem_informacao": 10
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Prevê que a capacidade laboral da pessoa com transtorno do espectro autista não impede a concessão do Benefício de Prestação Continuada.",
    "apresentacao": "2026-12-08",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663180",
    "primeiro_autor": true
   },
@@ -28,9 +28,9 @@
    "ano": 2026,
    "ementa": "Torna obrigatório o uso de receitas médicas com imagens e símbolos para facilitar a compreensão de administração dos medicamentos por pacientes com dificuldades de leitura ou de entendimento das orientações escritas, especialmente os atendidos pelo SUS.",
    "apresentacao": "2026-12-08",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662989",
    "primeiro_autor": true
   },
@@ -236,9 +236,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei Brasileira de Inclusão da Pessoa com Deficiência para dispor sobre a garantia de regime escolar especial, atividades pedagógicas domiciliares, proteção da frequência escolar e continuidade do processo de aprendizagem de estudantes com deficiência em situações excepcionais que comprometam a acessibilidade, a segurança, a salubridade ou a permanência nas instituições de ensino.",
    "apresentacao": "2026-05-13",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624579",
    "primeiro_autor": true
   },
@@ -444,7 +444,7 @@
    "ano": 2026,
    "ementa": "Dispõe sobre padrões mínimos de atendimento especializado às mulheres em situação de violência doméstica e familiar, bem como diretrizes para o funcionamento e a expansão das Delegacias Especializadas de Atendimento à Mulher - DEAM",
    "apresentacao": "2026-03-23",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611232",

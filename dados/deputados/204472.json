@@ -3,11 +3,37 @@
  "resumo": {
   "lei": 0,
   "aprovado": 5,
-  "tramitacao": 375,
+  "tramitacao": 379,
   "encerrado": 26,
-  "sem_informacao": 12
+  "sem_informacao": 10
  },
  "projetos": [
+  {
+   "id": 2665156,
+   "sigla": "PL",
+   "numero": 6272,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 6.496, de 7 de dezembro de 1977, e a Lei nº 5.194, de 24 de dezembro de 1966, para adequar a destinação da parcela da arrecadação da Anotação de Responsabilidade Técnica (ART) destinada à Mútua à condição associativa voluntária do profissional responsável e estabelecer regras de distribuição da receita correspondente.",
+   "apresentacao": "2026-12-14",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665156",
+   "primeiro_autor": true
+  },
+  {
+   "id": 2665059,
+   "sigla": "PL",
+   "numero": 6267,
+   "ano": 2026,
+   "ementa": "Altera o Decreto nº 21.981, de 19 de outubro de 1932, para ampliar e conferir segurança jurídica à realização de leilões exclusivamente beneficentes, dispensando seus organizadores de matrícula, registro, credenciamento ou autorização prévia específica.",
+   "apresentacao": "2026-12-14",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665059",
+   "primeiro_autor": true
+  },
   {
    "id": 2663701,
    "sigla": "PL",
@@ -15,9 +41,9 @@
    "ano": 2026,
    "ementa": "Requer informações ao Ministro de Estado do Desenvolvimento e Assistência Social, Família e Combate à Fome sobre a governança, o planejamento, a execução orçamentária e financeira, os critérios de seleção, a aquisição e a distribuição de alimentos, os controles administrativos e os resultados do Programa de Aquisição de Alimentos (PAA), no período de 2023 a 2026, com discriminação específica dos dados relativos ao Estado de Mato Grosso.",
    "apresentacao": "2026-12-09",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663701",
    "primeiro_autor": true
   },
@@ -28,9 +54,9 @@
    "ano": 2026,
    "ementa": "Estabelece garantias de transparência, informação, rastreabilidade e contestação na emissão, no registro e na apresentação eletrônica de boletos de pagamento; altera a Lei nº 12.865, de 9 de outubro de 2013, e a Lei nº 8.078, de 11 de setembro de 1990.",
    "apresentacao": "2026-12-09",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663696",
    "primeiro_autor": true
   },
@@ -1328,9 +1354,9 @@
    "ano": 2026,
    "ementa": "Susta a aplicação de dispositivo da Resolução Normativa nº 1.176, de 17 de novembro de 2026, da Agência Nacional de Energia Elétrica (ANEEL), na parte em que altera o critério legal de compensação de energia elétrica no Sistema de Compensação de Energia Elétrica (SCEE).",
    "apresentacao": "2026-12-10",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664161",
    "primeiro_autor": true
   },
@@ -1822,9 +1848,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, a Lei Complementar nº 176, de 29 de dezembro de 2020, a Lei Complementar nº 235, de 27 de agosto de 2026, a Lei Complementar nº 224, de 26 de dezembro de 2025, e as Leis nº 11.540, de 12 de novembro de 2007, e nº 10.184, de 12 de fevereiro de 2001, para aperfeiçoar medidas de gestão fiscal, preservar a utilização de créditos tributários legítimos, assegurar previsibilidade às transferências federativas, proteger o financiamento da ciência, tecnologia e inovação e resguardar a competitividade das exportações brasileiras",
    "apresentacao": "2026-12-09",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663695",
    "primeiro_autor": true
   },
@@ -2160,7 +2186,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei n.º 9.472, de 16 de julho de 1997, para dispor sobre a identificação, bloqueio e responsabilização de chamadas de telemarketing ativo, de cobrança e de chamadas repetitivas automatizadas.",
    "apresentacao": "2025-10-21",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2574148",

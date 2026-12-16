@@ -3,11 +3,24 @@
  "resumo": {
   "lei": 0,
   "aprovado": 4,
-  "tramitacao": 225,
+  "tramitacao": 228,
   "encerrado": 16,
-  "sem_informacao": 13
+  "sem_informacao": 11
  },
  "projetos": [
+  {
+   "id": 2664912,
+   "sigla": "PL",
+   "numero": 6261,
+   "ano": 2026,
+   "ementa": "Concede ao Município de Santa Cruz do Rio Pardo, no Estado de São Paulo, o título de Capital Nacional do Beneficiamento de Arroz.",
+   "apresentacao": "2026-12-14",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664912",
+   "primeiro_autor": true
+  },
   {
    "id": 2662696,
    "sigla": "PL",
@@ -15,9 +28,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 8.245, de 18 de outubro de 1991 (Lei do Inquilinato), e a Lei nº 8.009, de 29 de março de 1990, para extinguir a fiança como modalidade de garantia nos contratos de locação de imóvel urbano.",
    "apresentacao": "2026-12-08",
-   "situacao": null,
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662696",
    "primeiro_autor": true
   },
@@ -28,9 +41,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 8.245, de 18 de outubro de 1991 (Lei do Inquilinato), para assegurar ao fiador o direito de ser informado da inadimplência do locatário e de propor a ação de despejo por falta de pagamento quando o locador permanecer inerte.",
    "apresentacao": "2026-12-08",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662692",
    "primeiro_autor": true
   },
@@ -41,9 +54,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para proibir a venda, a locação, a cessão e a disponibilização a crianças e adolescentes de jogos eletrônicos classificados como não recomendados para menores de 18 (dezoito) anos.",
    "apresentacao": "2026-12-08",
-   "situacao": null,
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662686",
    "primeiro_autor": true
   },
