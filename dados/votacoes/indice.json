@@ -1,5 +1,112 @@
 [
  {
+  "id": "2617268-38",
+  "data": "2026-12-15",
+  "data_hora": "2026-12-15T21:29:43",
+  "descricao": "Aprovado o Requerimento. Sim: 252; Não: 167; Abstenção: 2; Total: 421.",
+  "resultado": "aprovada",
+  "tipo": "procedimental",
+  "proposicao": {
+   "sigla": "PL",
+   "numero": 1893,
+   "ano": 2026,
+   "ementa": "Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990."
+  },
+  "totais": {
+   "Abstenção": 2,
+   "Artigo 17": 1,
+   "Não": 167,
+   "Sim": 252
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2647154-30",
+  "data": "2026-12-15",
+  "data_hora": "2026-12-15T20:42:24",
+  "descricao": "Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471.",
+  "resultado": "aprovada",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "MPV",
+   "numero": 1393,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências."
+  },
+  "totais": {
+   "Abstenção": 1,
+   "Artigo 17": 1,
+   "Não": 105,
+   "Sim": 365
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2660024-36",
+  "data": "2026-12-15",
+  "data_hora": "2026-12-15T20:19:58",
+  "descricao": "Rejeitada a Emenda de Plenário n. 8. Sim: 115; Não: 161; Total: 276.",
+  "resultado": "rejeitada",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PLP",
+   "numero": 321,
+   "ano": 2026,
+   "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular."
+  },
+  "totais": {
+   "Artigo 17": 1,
+   "Não": 161,
+   "Sim": 115
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2660024-29",
+  "data": "2026-12-15",
+  "data_hora": "2026-12-15T20:12:57",
+  "descricao": "Rejeitadas as Emendas de Plenário ao Substitutivo. Sim: 102; Não: 326; Total: 428.",
+  "resultado": "rejeitada",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PLP",
+   "numero": 321,
+   "ano": 2026,
+   "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular."
+  },
+  "totais": {
+   "Artigo 17": 1,
+   "Não": 326,
+   "Sim": 102
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2660024-26",
+  "data": "2026-12-15",
+  "data_hora": "2026-12-15T20:04:01",
+  "descricao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 321, de 2026, adotado pelo relator da Comissão de Finanças e Tributação. Sim: 361; Não: 105; Total: 466.",
+  "resultado": "aprovada",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PLP",
+   "numero": 321,
+   "ano": 2026,
+   "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular."
+  },
+  "totais": {
+   "Artigo 17": 1,
+   "Não": 105,
+   "Sim": 361
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
   "id": "2119881-463",
   "data": "2026-12-11",
   "data_hora": "2026-12-11T13:45:55",
