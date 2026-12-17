@@ -1,5 +1,136 @@
 [
  {
+  "id": "749470-479",
+  "data": "2026-12-16",
+  "data_hora": "2026-12-17T00:07:08",
+  "descricao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+  "resultado": "mantido",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PL",
+   "numero": 8085,
+   "ano": 2014,
+   "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores."
+  },
+  "totais": {
+   "Abstenção": 3,
+   "Artigo 17": 1,
+   "Não": 129,
+   "Sim": 221
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2639692-58",
+  "data": "2026-12-16",
+  "data_hora": "2026-12-16T22:06:14",
+  "descricao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+  "resultado": "aprovada",
+  "tipo": "procedimental",
+  "proposicao": {
+   "sigla": "PL",
+   "numero": 3716,
+   "ano": 2026,
+   "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004."
+  },
+  "totais": {
+   "Abstenção": 2,
+   "Artigo 17": 1,
+   "Não": 206,
+   "Sim": 245
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2364109-60",
+  "data": "2026-12-16",
+  "data_hora": "2026-12-16T18:38:11",
+  "descricao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+  "resultado": "aprovada",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PL",
+   "numero": 2720,
+   "ano": 2023,
+   "ementa": "Esta Lei tipifica os crimes de discriminação contra pessoas politicamente expostas e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta.\n\n NOVA EMENTA: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para  prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências."
+  },
+  "totais": {
+   "Abstenção": 7,
+   "Artigo 17": 1,
+   "Não": 19,
+   "Obstrução": 16,
+   "Sim": 410
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2234260-208",
+  "data": "2026-12-16",
+  "data_hora": "2026-12-16T14:45:54",
+  "descricao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+  "resultado": "aprovada",
+  "tipo": "merito",
+  "proposicao": {
+   "sigla": "PL",
+   "numero": 6461,
+   "ano": 2019,
+   "ementa": "Institui o Estatuto do Aprendiz e dá outras providências."
+  },
+  "totais": {
+   "Artigo 17": 1,
+   "Não": 155,
+   "Sim": 243
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2234260-206",
+  "data": "2026-12-16",
+  "data_hora": "2026-12-16T14:32:34",
+  "descricao": "Rejeitado o Requerimento. Sim: 79; Não: 240; Total: 319.",
+  "resultado": "rejeitada",
+  "tipo": "procedimental",
+  "proposicao": {
+   "sigla": "PL",
+   "numero": 6461,
+   "ano": 2019,
+   "ementa": "Institui o Estatuto do Aprendiz e dá outras providências."
+  },
+  "totais": {
+   "Artigo 17": 1,
+   "Não": 240,
+   "Sim": 79
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
+  "id": "2665839-7",
+  "data": "2026-12-16",
+  "data_hora": "2026-12-16T14:16:11",
+  "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 298; Não: 154; Abstenção: 2; Total: 454.",
+  "resultado": "aprovada",
+  "tipo": "procedimental",
+  "proposicao": {
+   "sigla": "PL",
+   "numero": 2338,
+   "ano": 2023,
+   "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana."
+  },
+  "totais": {
+   "Abstenção": 2,
+   "Artigo 17": 1,
+   "Não": 154,
+   "Sim": 298
+  },
+  "votos_disponiveis": true,
+  "secreta": false
+ },
+ {
   "id": "2617268-38",
   "data": "2026-12-15",
   "data_hora": "2026-12-15T21:29:43",
