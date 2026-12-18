@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 4,
-  "tramitacao": 128,
+  "tramitacao": 129,
   "encerrado": 16,
-  "sem_informacao": 10
+  "sem_informacao": 9
  },
  "projetos": [
   {
@@ -28,7 +28,7 @@
    "ano": 2026,
    "ementa": "Institui o Marco Legal da Integridade Assistencial, da Governança e da Sustentabilidade da Saúde Suplementar.",
    "apresentacao": "2026-06-09",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630784",
@@ -288,7 +288,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, para dispor sobre a continuidade delitiva no âmbito de organizações criminosas, inclusive durante o cumprimento de pena, e estabelecer medidas de agravamento e suspensão de benefícios penais ao condenado que permanecer em atividade criminosa.",
    "apresentacao": "2025-11-04",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2581122",
@@ -1068,9 +1068,9 @@
    "ano": 2024,
    "ementa": "Estabelece a realização de concursos excepcionais especiais de loterias numéricas pela Caixa Econômica Federal, cujos lucros líquidos serão direcionados para os municípios que se encontram em estado de calamidade pública em decorrência de desastres naturais.",
    "apresentacao": "2024-05-27",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436538",
    "primeiro_autor": false
   },

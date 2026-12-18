@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 6,
-  "tramitacao": 184,
-  "encerrado": 14,
-  "sem_informacao": 8
+  "tramitacao": 180,
+  "encerrado": 15,
+  "sem_informacao": 11
  },
  "projetos": [
   {
@@ -691,7 +691,7 @@
    "ano": 2026,
    "ementa": "Obriga maternidade, casa de parto e estabelecimento hospitalar das redes pública e privada a permitir a presença de tradutor e intérprete de Libras.",
    "apresentacao": "2026-03-06",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607395",
@@ -769,7 +769,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para vedar a apresentação e a aprovação de emendas parlamentares por comissões permanentes da Câmara dos Deputados, do Senado Federal e do Congresso Nacional, e para estabelecer novos critérios de atualização dos limites das emendas parlamentares individuais e de bancada estadual.",
    "apresentacao": "2026-12-08",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662695",
@@ -1016,9 +1016,9 @@
    "ano": 2025,
    "ementa": "Institui a Política Nacional de Combate ao Racismo Ambiental e dá outras providências.",
    "apresentacao": "2025-10-21",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573501",
    "primeiro_autor": false
   },
@@ -1198,7 +1198,7 @@
    "ano": 2025,
    "ementa": "Institui a obrigatoriedade de previsão de espaço para bicicletas nos trens operados por ente público, concessionária ou permissionária, visando à promoção da intermodalidade.",
    "apresentacao": "2025-08-05",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2539835",
@@ -1640,9 +1640,9 @@
    "ano": 2024,
    "ementa": "Altera a Lei nº 7.210, de 11 de julho de 1984, e a Lei nº 14.133, de 1º de abril de 2021, para dispor sobre a segurança alimentar e nutricional para pessoas privadas de liberdade, além de estimular a produção agroecológica nas unidades prisionais.",
    "apresentacao": "2024-11-11",
-   "situacao": "Aguardando Deliberação",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467875",
    "primeiro_autor": true
   },
@@ -2134,9 +2134,9 @@
    "ano": 2024,
    "ementa": "Institui a Visão Zero, como parte da estratégia da elaboração de políticas, planos, programas e ações relacionadas à mobilidade urbana, trânsito e transporte no país.",
    "apresentacao": "2024-03-12",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2420615",
    "primeiro_autor": true
   },
@@ -2537,9 +2537,9 @@
    "ano": 2023,
    "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que instituiu o Código de Trânsito Brasileiro (CTB), modificando o Artigo 61, que determina as velocidades em vias urbanas e rurais, o Artigo 218, que estabelece a fiscalização de velocidades e o Artigo 280, que prevê as autuações por excesso de velocidade.",
    "apresentacao": "2023-05-24",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": "Arquivada",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "encerrado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2365133",
    "primeiro_autor": false
   },

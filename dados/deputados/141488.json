@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 0,
-  "tramitacao": 25,
-  "encerrado": 3,
-  "sem_informacao": 8
+  "tramitacao": 23,
+  "encerrado": 4,
+  "sem_informacao": 9
  },
  "projetos": [
   {
@@ -28,9 +28,9 @@
    "ano": 2026,
    "ementa": "Institui a Política Nacional de Combate à Discriminação e à Estigmatização de Povos e Comunidades em Contextos Internacionais e dá outras providências.",
    "apresentacao": "2026-11-27",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660404",
    "primeiro_autor": false
   },
@@ -171,9 +171,9 @@
    "ano": 2026,
    "ementa": "Institui a Política Nacional de Bebedouros Públicos e Fontes de Água Potável em Espaços Públicos, destinada a assegurar o acesso gratuito à água potável, promover a saúde e o bem-estar da população, fortalecer a adaptação das cidades às mudanças climáticas e reduzir o uso de embalagens plásticas descartáveis.",
    "apresentacao": "2026-08-10",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": "Arquivada",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "encerrado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642433",
    "primeiro_autor": true
   },

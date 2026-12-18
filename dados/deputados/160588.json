@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 2,
-  "tramitacao": 28,
-  "encerrado": 1,
-  "sem_informacao": 0
+  "tramitacao": 26,
+  "encerrado": 2,
+  "sem_informacao": 1
  },
  "projetos": [
   {
@@ -28,9 +28,9 @@
    "ano": 2026,
    "ementa": "Dispõe sobre regime especial de organização e distribuição dos períodos de repouso dos empregados do setor de transporte, em todos os modais, mediante negociação coletiva, com vistas a favorecer o retorno ao domicílio e a convivência familiar, e dá outras providências.",
    "apresentacao": "2026-11-23",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2656717",
    "primeiro_autor": true
   },
@@ -301,9 +301,9 @@
    "ano": 2023,
    "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, a fim de disciplinar a atuação dos despachantes documentalistas junto aos órgãos e entidades integrantes do Sistema Nacional de Trânsito - SNT.",
    "apresentacao": "2023-04-12",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": "Arquivada",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "encerrado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355894",
    "primeiro_autor": true
   },

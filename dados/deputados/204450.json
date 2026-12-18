@@ -5,9 +5,22 @@
   "aprovado": 1,
   "tramitacao": 44,
   "encerrado": 2,
-  "sem_informacao": 1
+  "sem_informacao": 2
  },
  "projetos": [
+  {
+   "id": 2667386,
+   "sigla": "PL",
+   "numero": 6462,
+   "ano": 2026,
+   "ementa": "Define, nos termos do § 11 do art. 37 da Constituição Federal, as parcelas de caráter indenizatório não sujeitas ao limite remuneratório previsto no inciso XI do caput e nos §§ 9º e 12 do art. 37 da Constituição Federal.",
+   "apresentacao": "2026-12-17",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667386",
+   "primeiro_autor": true
+  },
   {
    "id": 2649057,
    "sigla": "PL",
@@ -41,7 +54,7 @@
    "ano": 2026,
    "ementa": "Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social.",
    "apresentacao": "2026-08-14",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Deliberação",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643842",

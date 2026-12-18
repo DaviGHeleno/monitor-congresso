@@ -3,11 +3,24 @@
  "resumo": {
   "lei": 2,
   "aprovado": 7,
-  "tramitacao": 100,
+  "tramitacao": 99,
   "encerrado": 9,
-  "sem_informacao": 11
+  "sem_informacao": 13
  },
  "projetos": [
+  {
+   "id": 2666537,
+   "sigla": "PL",
+   "numero": 6326,
+   "ano": 2026,
+   "ementa": "Institui o Dia Nacional da Escrevivência.",
+   "apresentacao": "2026-12-16",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666537",
+   "primeiro_autor": false
+  },
   {
    "id": 2654838,
    "sigla": "PL",
@@ -431,9 +444,9 @@
    "ano": 2025,
    "ementa": "Institui a Política Nacional de Combate ao Racismo Ambiental e dá outras providências.",
    "apresentacao": "2025-10-21",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573501",
    "primeiro_autor": false
   },
@@ -639,7 +652,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para incluir expressamente, no conceito de propaganda enganosa, a publicidade ou comunicação sobre práticas e/ou ações ambientais positivas do produto ou serviço sem a devida comprovação.",
    "apresentacao": "2025-03-14",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487173",
@@ -1055,7 +1068,7 @@
    "ano": 2024,
    "ementa": "Assegura que os entregadores de aplicativo não são obrigados a subir até a porta das unidades habitacionais ou comerciais dos consumidores e dá outras providências",
    "apresentacao": "2024-03-06",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419445",

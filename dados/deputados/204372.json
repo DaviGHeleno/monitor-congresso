@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 1,
-  "tramitacao": 73,
+  "tramitacao": 70,
   "encerrado": 1,
-  "sem_informacao": 11
+  "sem_informacao": 14
  },
  "projetos": [
   {
@@ -28,9 +28,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 14.597, de 14 de junho de 2023 (Lei Geral do Esporte), para estabelecer medidas de responsabilização disciplinar de atletas pela prática de violência contra a mulher.",
    "apresentacao": "2026-11-13",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653948",
    "primeiro_autor": true
   },
@@ -275,9 +275,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 14.597, de 14 de junho de 2023 (Lei Geral do Esporte), para instituir incentivo educacional no âmbito do Programa Bolsa-Atleta.",
    "apresentacao": "2026-03-16",
-   "situacao": "Pronta para Pauta",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609080",
    "primeiro_autor": true
   },
@@ -470,7 +470,7 @@
    "ano": 2025,
    "ementa": "Institui a Política Nacional de Prevenção ao Uso Criminoso de Substâncias Químicas Tóxicas, estabelece critérios para a comercialização e rastreabilidade dessas substâncias e dispõe sobre penalidades administrativas e agravantes penais.",
    "apresentacao": "2025-06-05",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520702",
@@ -587,7 +587,7 @@
    "ano": 2025,
    "ementa": "Altera o artigo 40 da Lei nº 10.741, de 1º de outubro de 2003 (Estatuto do Idoso), para assegurar o direito ao transporte interestadual gratuito ou com desconto em todas as categorias de serviço de transporte coletivo.",
    "apresentacao": "2025-02-19",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484668",
@@ -1003,9 +1003,9 @@
    "ano": 2023,
    "ementa": "Altera a Lei nº 14.597 de 14 de junho de 2023, que Institui a Lei Geral do Esporte para dispor sobre a advertência quanto ao uso de substância ou método proibido, antes de iniciar competição esportiva.",
    "apresentacao": "2023-10-10",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2395530",
    "primeiro_autor": true
   },

@@ -3,11 +3,50 @@
  "resumo": {
   "lei": 0,
   "aprovado": 1,
-  "tramitacao": 60,
-  "encerrado": 2,
-  "sem_informacao": 7
+  "tramitacao": 56,
+  "encerrado": 4,
+  "sem_informacao": 13
  },
  "projetos": [
+  {
+   "id": 2667362,
+   "sigla": "PL",
+   "numero": 6459,
+   "ano": 2026,
+   "ementa": "Institui linha de crédito, no âmbito do Programa Nacional de Apoio às Microempresas e Empresas de Pequeno Porte (Pronampe), destinada a microempresas e empresas de pequeno porte que atuem como autoescolas, autoriza aporte adicional de recursos no Fundo Garantidor de Operações (FGO) para a garantia dessas operações e estabelece condições diferenciadas de parcelamento de débitos tributários, previdenciários, do Simples Nacional e relativos ao Fundo de Garantia do Tempo de Serviço (FGTS) para essas empresas.",
+   "apresentacao": "2026-12-17",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667362",
+   "primeiro_autor": true
+  },
+  {
+   "id": 2667175,
+   "sigla": "PL",
+   "numero": 6384,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+   "apresentacao": "2026-12-17",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667175",
+   "primeiro_autor": false
+  },
+  {
+   "id": 2667174,
+   "sigla": "PL",
+   "numero": 6383,
+   "ano": 2026,
+   "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+   "apresentacao": "2026-12-17",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667174",
+   "primeiro_autor": false
+  },
   {
    "id": 2654838,
    "sigla": "PL",
@@ -228,6 +267,19 @@
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624996",
    "primeiro_autor": true
+  },
+  {
+   "id": 2667176,
+   "sigla": "PLP",
+   "numero": 360,
+   "ano": 2026,
+   "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
+   "apresentacao": "2026-12-17",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667176",
+   "primeiro_autor": false
   },
   {
    "id": 2654382,
@@ -509,9 +561,9 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 14.533, de 11 de janeiro de 2023, para dispor sobre a inclusão de aspectos relacionados à inteligência artificial, à segurança na rede e à proteção de dados pessoais na formação continuada dos profissionais da educação.",
    "apresentacao": "2025-04-09",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2496418",
    "primeiro_autor": true
   },
@@ -522,9 +574,9 @@
    "ano": 2025,
    "ementa": "Altera a Lei  nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro (CTB), para dispor sobre a liberação do uso dos veículos de câmbio automático no processo de habilitação, bem como reconhecimento dos CFCs – CENTROS DE FORMAÇÃO DE CONDUTORES como empresas credenciadas pelo órgão de trânsito dos  Estados ou Distrito Federal para exercerem a atividade exclusiva na Formação de condutores.",
    "apresentacao": "2025-04-02",
-   "situacao": "Aguardando Deliberação",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494375",
    "primeiro_autor": true
   },
@@ -626,9 +678,9 @@
    "ano": 2025,
    "ementa": "Dispõe sobre a permissão de ultrapassagem em semáforos com sinal vermelho no período noturno, sob condições específicas.",
    "apresentacao": "2025-02-20",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": "Arquivada",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "encerrado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484675",
    "primeiro_autor": true
   },
@@ -808,9 +860,9 @@
    "ano": 2023,
    "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para dispor sobre a exclusividade dos CFC’s para o processo de formação de condutores de veículos automotores.",
    "apresentacao": "2023-06-02",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": "Arquivada",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "encerrado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2367049",
    "primeiro_autor": true
   },

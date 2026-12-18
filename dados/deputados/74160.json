@@ -5,7 +5,7 @@
   "aprovado": 2,
   "tramitacao": 46,
   "encerrado": 7,
-  "sem_informacao": 5
+  "sem_informacao": 6
  },
  "projetos": [
   {
@@ -280,6 +280,19 @@
    "categoria": "encerrado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602629",
    "primeiro_autor": true
+  },
+  {
+   "id": 2667176,
+   "sigla": "PLP",
+   "numero": 360,
+   "ano": 2026,
+   "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
+   "apresentacao": "2026-12-17",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667176",
+   "primeiro_autor": false
   },
   {
    "id": 2654382,

@@ -3,11 +3,24 @@
  "resumo": {
   "lei": 5,
   "aprovado": 4,
-  "tramitacao": 118,
+  "tramitacao": 117,
   "encerrado": 7,
-  "sem_informacao": 15
+  "sem_informacao": 17
  },
  "projetos": [
+  {
+   "id": 2666734,
+   "sigla": "PL",
+   "numero": 6344,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 13.895, de 30 de outubro de 2019, que institui a Política Nacional de Prevenção do Diabetes e de Assistência Integral à Pessoa Diabética, para estabelecer diretrizes de prevenção, diagnóstico precoce e acompanhamento do diabetes gestacional no Sistema Único de Saúde.",
+   "apresentacao": "2026-12-16",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666734",
+   "primeiro_autor": true
+  },
   {
    "id": 2660589,
    "sigla": "PL",
@@ -639,7 +652,7 @@
    "ano": 2026,
    "ementa": "Estabelece diretrizes gerais para o fortalecimento da atuação das enfermeiras obstétricas e das obstetrizes na atenção ao parto, ao nascimento e ao puerpério, no âmbito do Sistema Único de Saúde.",
    "apresentacao": "2026-02-20",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603690",
@@ -847,9 +860,9 @@
    "ano": 2025,
    "ementa": "Altera a Lei n.º 8.080, de 19 de setembro de 1990, para reconhecer o acesso facilitado a produtos de higiene bucal como instrumento das ações de promoção e prevenção em saúde bucal, e a Lei n.º 11.346, de 15 de setembro de 2006, para incluir kits de higiene bucal nas cestas básicas distribuídas no âmbito do Sistema Nacional de Segurança Alimentar e Nutricional.",
    "apresentacao": "2025-11-05",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582000",
    "primeiro_autor": true
   },
@@ -1536,7 +1549,7 @@
    "ano": 2023,
    "ementa": "Denomina Viaduto Amandio Castellain o viaduto localizado no Bairro Badenfurt, no Município de Blumenau/SC, no KM 57 da BR-470/SC, Estado de Santa Catarina.",
    "apresentacao": "2023-12-06",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2410510",

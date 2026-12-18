@@ -2,10 +2,10 @@
  "id": 206018,
  "resumo": {
   "lei": 4,
-  "aprovado": 6,
-  "tramitacao": 118,
-  "encerrado": 4,
-  "sem_informacao": 10
+  "aprovado": 7,
+  "tramitacao": 115,
+  "encerrado": 5,
+  "sem_informacao": 11
  },
  "projetos": [
   {
@@ -379,7 +379,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para vedar a apresentação e a aprovação de emendas parlamentares por comissões permanentes da Câmara dos Deputados, do Senado Federal e do Congresso Nacional, e para estabelecer novos critérios de atualização dos limites das emendas parlamentares individuais e de bancada estadual.",
    "apresentacao": "2026-12-08",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662695",
@@ -561,9 +561,9 @@
    "ano": 2025,
    "ementa": "Institui a Política Nacional de Combate ao Racismo Ambiental e dá outras providências.",
    "apresentacao": "2025-10-21",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573501",
    "primeiro_autor": true
   },
@@ -1068,9 +1068,9 @@
    "ano": 2024,
    "ementa": "Dispõe sobre criação, regulamentação e medidas de valorização, proteção e promoção da profissão de Brigadistas Florestais.",
    "apresentacao": "2024-09-18",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": "Arquivada",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "encerrado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458624",
    "primeiro_autor": true
   },
@@ -1094,9 +1094,9 @@
    "ano": 2024,
    "ementa": "Cria e regulamenta a profissão de Brigadista Florestal.",
    "apresentacao": "2024-09-09",
-   "situacao": "Pronta para Pauta",
+   "situacao": "Aguardando Apreciação pelo Senado Federal",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2457270",
    "primeiro_autor": false
   },
@@ -1237,7 +1237,7 @@
    "ano": 2024,
    "ementa": "Assegura que os entregadores de aplicativo não são obrigados a subir até a porta das unidades habitacionais ou comerciais dos consumidores e dá outras providências",
    "apresentacao": "2024-03-06",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419445",

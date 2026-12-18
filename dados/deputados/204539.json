@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 1,
-  "tramitacao": 40,
+  "tramitacao": 41,
   "encerrado": 1,
-  "sem_informacao": 3
+  "sem_informacao": 2
  },
  "projetos": [
   {
@@ -28,7 +28,7 @@
    "ano": 2026,
    "ementa": "Institui o Programa Nacional da Segunda Oportunidade – PRONASO e estabelece diretrizes para a reinserção social e produtiva de pessoas em situação de vulnerabilidade decorrente de eventos críticos da vida.",
    "apresentacao": "2026-10-22",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+   "situacao": "Aguardando Encaminhamento",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648715",
@@ -366,9 +366,9 @@
    "ano": 2023,
    "ementa": "Altera a Lei nº 14.133, de 2021, e a Lei nº 9.503, de 1997, para prever a divulgação de relatório de estado veicular antes da realização de leilão de veículo automotor.",
    "apresentacao": "2023-07-18",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374236",
    "primeiro_autor": true
   },

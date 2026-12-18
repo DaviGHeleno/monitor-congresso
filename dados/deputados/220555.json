@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 6,
-  "tramitacao": 55,
+  "tramitacao": 53,
   "encerrado": 6,
-  "sem_informacao": 5
+  "sem_informacao": 8
  },
  "projetos": [
   {
@@ -28,9 +28,9 @@
    "ano": 2026,
    "ementa": "Institui o Fundo Soberano de Desenvolvimento Nacional (FSDN) e estabelece diretrizes para sua organização, governança, gestão e aplicação de recursos.",
    "apresentacao": "2026-11-19",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655613",
    "primeiro_autor": false
   },
@@ -217,6 +217,19 @@
    "primeiro_autor": false
   },
   {
+   "id": 2667238,
+   "sigla": "PRC",
+   "numero": 62,
+   "ano": 2026,
+   "ementa": "Cria a Bancada do Povo de Terreiro e das Comunidades Tradicionais da Câmara dos Deputados e dá outras providências",
+   "apresentacao": "2026-12-17",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667238",
+   "primeiro_autor": true
+  },
+  {
    "id": 2606313,
    "sigla": "PLP",
    "numero": 41,
@@ -275,9 +288,9 @@
    "ano": 2025,
    "ementa": "Institui a Política Nacional de Combate ao Racismo Ambiental e dá outras providências.",
    "apresentacao": "2025-10-21",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573501",
    "primeiro_autor": false
   },

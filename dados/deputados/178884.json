@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 0,
-  "tramitacao": 49,
+  "tramitacao": 48,
   "encerrado": 1,
-  "sem_informacao": 6
+  "sem_informacao": 7
  },
  "projetos": [
   {
@@ -665,9 +665,9 @@
    "ano": 2024,
    "ementa": "Garante à população de baixa renda o acesso a produtos de higiene bucal.",
    "apresentacao": "2024-06-18",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441564",
    "primeiro_autor": true
   },

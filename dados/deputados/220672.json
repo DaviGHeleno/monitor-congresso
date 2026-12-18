@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 0,
-  "tramitacao": 46,
+  "tramitacao": 45,
   "encerrado": 5,
-  "sem_informacao": 1
+  "sem_informacao": 2
  },
  "projetos": [
   {
@@ -197,7 +197,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 14.785, de 27 de dezembro de 2023, para adequação terminológica.",
    "apresentacao": "2025-05-26",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2516726",
@@ -574,9 +574,9 @@
    "ano": 2023,
    "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021, para dispor que os contratos com objeto a ser executado na Amazônia Legal devem internalizar os custos incrementais decorrentes das especificidades relacionadas a logística e clima.",
    "apresentacao": "2023-08-10",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2377611",
    "primeiro_autor": true
   },

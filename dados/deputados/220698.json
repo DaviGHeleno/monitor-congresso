@@ -3,8 +3,8 @@
  "resumo": {
   "lei": 1,
   "aprovado": 3,
-  "tramitacao": 18,
-  "encerrado": 2,
+  "tramitacao": 17,
+  "encerrado": 3,
   "sem_informacao": 0
  },
  "projetos": [
@@ -197,9 +197,9 @@
    "ano": 2023,
    "ementa": "Acrescenta artigo à Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para dispor sobre o despachante de trânsito.",
    "apresentacao": "2023-03-15",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": "Arquivada",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "encerrado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351561",
    "primeiro_autor": true
   },

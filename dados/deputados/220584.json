@@ -3,11 +3,24 @@
  "resumo": {
   "lei": 2,
   "aprovado": 4,
-  "tramitacao": 61,
+  "tramitacao": 58,
   "encerrado": 7,
-  "sem_informacao": 4
+  "sem_informacao": 8
  },
  "projetos": [
+  {
+   "id": 2666842,
+   "sigla": "PL",
+   "numero": 6354,
+   "ano": 2026,
+   "ementa": "Acrescenta os arts. 461-A e 461-B à Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para dispor sobre o desvio de função, suas consequências e o procedimento de apuração e regularização extrajudicial.",
+   "apresentacao": "2026-12-16",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666842",
+   "primeiro_autor": true
+  },
   {
    "id": 2657828,
    "sigla": "PL",
@@ -15,9 +28,9 @@
    "ano": 2026,
    "ementa": "Institui a Semana Nacional de Conscientização sobre a Doação e a Transfusão de Sangue em Cães e Gatos.",
    "apresentacao": "2026-11-23",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2657828",
    "primeiro_autor": true
   },
@@ -28,9 +41,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 9.503, de 1997 (Código de Trânsito Brasileiro), para criar o Registro Nacional de Identificação de Emergência de Motociclistas (RENIEM).",
    "apresentacao": "2026-11-19",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655580",
    "primeiro_autor": true
   },
@@ -405,9 +418,9 @@
    "ano": 2025,
    "ementa": "Altera a Lei no 9.472, de 16 de julho de 1997 (Lei Geral de Telecomunicações), para considerar como uso indevido de serviço de telecomunicações o disparo massivo de chamadas, nos termos em que especifica",
    "apresentacao": "2025-03-14",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487145",
    "primeiro_autor": true
   },

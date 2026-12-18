@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 4,
-  "tramitacao": 92,
+  "tramitacao": 93,
   "encerrado": 6,
-  "sem_informacao": 7
+  "sem_informacao": 6
  },
  "projetos": [
   {
@@ -288,9 +288,9 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 14.598, de 14 de junho de 2023, que dispõe sobre a realização de exames em gestantes, para tratar da indicação de ultrassonografias.",
    "apresentacao": "2025-10-27",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2576185",
    "primeiro_autor": true
   },
@@ -405,7 +405,7 @@
    "ano": 2025,
    "ementa": "Estabelece à obrigatoriedade de venda de lugares exclusivamente sentados em voos, proibindo a venda para viagens em pé em aviões de carreira no Brasil",
    "apresentacao": "2025-09-18",
-   "situacao": "Aguardando Deliberação",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562192",

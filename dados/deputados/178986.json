@@ -3,11 +3,37 @@
  "resumo": {
   "lei": 1,
   "aprovado": 1,
-  "tramitacao": 95,
+  "tramitacao": 93,
   "encerrado": 3,
-  "sem_informacao": 8
+  "sem_informacao": 13
  },
  "projetos": [
+  {
+   "id": 2667175,
+   "sigla": "PL",
+   "numero": 6384,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+   "apresentacao": "2026-12-17",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667175",
+   "primeiro_autor": false
+  },
+  {
+   "id": 2667174,
+   "sigla": "PL",
+   "numero": 6383,
+   "ano": 2026,
+   "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+   "apresentacao": "2026-12-17",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667174",
+   "primeiro_autor": false
+  },
   {
    "id": 2660404,
    "sigla": "PL",
@@ -15,9 +41,9 @@
    "ano": 2026,
    "ementa": "Institui a Política Nacional de Combate à Discriminação e à Estigmatização de Povos e Comunidades em Contextos Internacionais e dá outras providências.",
    "apresentacao": "2026-11-27",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660404",
    "primeiro_autor": false
   },
@@ -28,9 +54,9 @@
    "ano": 2026,
    "ementa": "Institui a Rota Cultural Caiçara Mestre Ciro, interligando os Municípios de Iguape e Peruíbe, no Estado de São Paulo, no âmbito da Área de Proteção Ambiental Cananéia-Iguape-Peruíbe (APACIP), e dá outras providências.",
    "apresentacao": "2026-11-25",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659987",
    "primeiro_autor": true
   },
@@ -425,13 +451,26 @@
    "primeiro_autor": true
   },
   {
+   "id": 2667176,
+   "sigla": "PLP",
+   "numero": 360,
+   "ano": 2026,
+   "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
+   "apresentacao": "2026-12-17",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667176",
+   "primeiro_autor": false
+  },
+  {
    "id": 2660024,
    "sigla": "PLP",
    "numero": 321,
    "ano": 2026,
    "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular.",
    "apresentacao": "2026-11-25",
-   "situacao": "Aguardando Envio ao Senado Federal",
+   "situacao": "Aguardando Sanção",
    "situacao_data": null,
    "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660024",
@@ -496,7 +535,7 @@
    "ano": 2025,
    "ementa": "Institui o Mapa do Caminho Brasileiro da Transição Justa para a Economia de Baixo Carbono e o Desmatamento Zero, como instrumento da Política Nacional sobre Mudança do Clima, e altera as Leis nºs 12.114, de 9 de dezembro de 2009, que cria o Fundo Nacional sobre Mudança do Clima; 12.187, de 29 de dezembro de 2009, que institui a Política Nacional sobre Mudança do Clima; e 12.351, de 22 de dezembro de 2010, que cria o Fundo Social, para compatibilizá-las ao novo instrumento e para viabilizá-lo financeiramente.",
    "apresentacao": "2025-12-19",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598954",

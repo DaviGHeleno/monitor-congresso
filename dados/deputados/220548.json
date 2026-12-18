@@ -3,11 +3,37 @@
  "resumo": {
   "lei": 3,
   "aprovado": 4,
-  "tramitacao": 116,
+  "tramitacao": 115,
   "encerrado": 8,
-  "sem_informacao": 13
+  "sem_informacao": 17
  },
  "projetos": [
+  {
+   "id": 2667175,
+   "sigla": "PL",
+   "numero": 6384,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+   "apresentacao": "2026-12-17",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667175",
+   "primeiro_autor": false
+  },
+  {
+   "id": 2667174,
+   "sigla": "PL",
+   "numero": 6383,
+   "ano": 2026,
+   "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+   "apresentacao": "2026-12-17",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667174",
+   "primeiro_autor": false
+  },
   {
    "id": 2654838,
    "sigla": "PL",
@@ -490,6 +516,19 @@
    "primeiro_autor": false
   },
   {
+   "id": 2667176,
+   "sigla": "PLP",
+   "numero": 360,
+   "ano": 2026,
+   "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
+   "apresentacao": "2026-12-17",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667176",
+   "primeiro_autor": false
+  },
+  {
    "id": 2654382,
    "sigla": "PLP",
    "numero": 307,
@@ -587,9 +626,9 @@
    "ano": 2025,
    "ementa": "Institui a Política Nacional de Combate ao Racismo Ambiental e dá outras providências.",
    "apresentacao": "2025-10-21",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573501",
    "primeiro_autor": false
   },
