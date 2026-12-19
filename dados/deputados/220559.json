@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 5,
-  "tramitacao": 154,
+  "tramitacao": 152,
   "encerrado": 21,
-  "sem_informacao": 4
+  "sem_informacao": 6
  },
  "projetos": [
   {
@@ -15,7 +15,7 @@
    "ano": 2026,
    "ementa": "Altera os arts. 317 e 333 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e lhe acrescenta o art. 333-A, para tipificar a troca de emendas parlamentares e de outros recursos orçamentários por voto, abstenção, obstrução ou ausência em deliberação legislativa",
    "apresentacao": "2026-12-10",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664337",
@@ -80,9 +80,9 @@
    "ano": 2026,
    "ementa": "Proíbe a execução de atividades e de experimentos de campo de modificação da radiação solar no território nacional e nos demais espaços sujeitos à jurisdição brasileira, nos limites do direito internacional, e dá outras providências.",
    "apresentacao": "2026-08-25",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644551",
    "primeiro_autor": true
   },
@@ -223,9 +223,9 @@
    "ano": 2026,
    "ementa": "Acrescenta art. 25-A à Lei nº 10.826, de 22 de dezembro de 2003, para estabelecer prazo máximo para realização de perícia e disciplinar a restituição de arma de fogo regularmente registrada apreendida em investigação na qual haja alegação formal de legítima defesa.",
    "apresentacao": "2026-04-02",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613341",
    "primeiro_autor": true
   },

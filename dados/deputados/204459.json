@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 2,
-  "tramitacao": 35,
+  "tramitacao": 34,
   "encerrado": 2,
-  "sem_informacao": 7
+  "sem_informacao": 8
  },
  "projetos": [
   {
@@ -418,9 +418,9 @@
    "ano": 2024,
    "ementa": "Dispõe sobre o incentivo à criação e o fortalecimento das capacidades institucionais de órgãos de defesa e promoção de direitos e enfrentamento à violência contra a mulher nas Unidades da Federação.",
    "apresentacao": "2024-12-10",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2477895",
    "primeiro_autor": true
   },

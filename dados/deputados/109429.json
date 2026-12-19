@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 5,
-  "tramitacao": 63,
+  "tramitacao": 62,
   "encerrado": 7,
-  "sem_informacao": 2
+  "sem_informacao": 3
  },
  "projetos": [
   {
@@ -236,7 +236,7 @@
    "ano": 2025,
    "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial.",
    "apresentacao": "2025-02-25",
-   "situacao": "Aguardando Envio ao Senado Federal",
+   "situacao": "Aguardando Autógrafos na Mesa",
    "situacao_data": null,
    "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485273",
@@ -288,9 +288,9 @@
    "ano": 2025,
    "ementa": "Estabelece o direito da mulher em situação de violência doméstica e familiar a equipamento eletrônico de acionamento policial de emergência.",
    "apresentacao": "2025-02-25",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485259",
    "primeiro_autor": true
   },

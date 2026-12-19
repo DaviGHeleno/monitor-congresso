@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 25,
   "aprovado": 50,
-  "tramitacao": 257,
+  "tramitacao": 255,
   "encerrado": 15,
-  "sem_informacao": 22
+  "sem_informacao": 24
  },
  "projetos": [
   {
@@ -15,7 +15,7 @@
    "ano": 2026,
    "ementa": "Institui o Programa Nacional de Conversão de Pastagens Degradadas em Sistemas de Produção Agropecuários e Florestais Sustentáveis (PNCPD).",
    "apresentacao": "2026-12-10",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664382",
@@ -28,7 +28,7 @@
    "ano": 2026,
    "ementa": "Estabelece diretrizes para a oferta integrada de serviços públicos federais relacionados à realização de investimentos no País por meio da Janela Única de Investimentos do Brasil.",
    "apresentacao": "2026-12-09",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663706",
@@ -444,9 +444,9 @@
    "ano": 2026,
    "ementa": "Altera as Leis nº 10.741, de 1º de outubro de 2003 - Estatuto da Pessoa Idosa, nº 13.146, de 6 de julho de 2015 - Estatuto da Pessoa com Deficiência, e nº 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente, para majorar em um terço as penas dos crimes cometidos por cuidador ou cuidador social contra pessoa idosa, pessoa com deficiência, criança e adolescente.",
    "apresentacao": "2026-07-31",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641751",
    "primeiro_autor": true
   },
@@ -938,9 +938,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para prever que as despesas com o sistema de monitoração eletrônica sejam ressarcidas ao Estado pelo condenado.",
    "apresentacao": "2026-06-18",
-   "situacao": "Tramitando em Conjunto",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2634066",
    "primeiro_autor": true
   },
@@ -1120,7 +1120,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), a fim de determinar a isenção de custas processuais para a solicitação, a revisão e a adoção de medidas protetivas à mulher em situação de violência doméstica e familiar, independentemente de comprovação de hipossuficiência financeira.",
    "apresentacao": "2026-06-03",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630021",
@@ -1159,7 +1159,7 @@
    "ano": 2026,
    "ementa": "Altera o art. 92 da Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), para dispor sobre as informações do Cadastro Nacional de Inclusão da Pessoa com Deficiência (Cadastro-Inclusão).",
    "apresentacao": "2026-06-03",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629982",
