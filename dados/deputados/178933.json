@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 2,
-  "tramitacao": 41,
+  "tramitacao": 42,
   "encerrado": 3,
-  "sem_informacao": 6
+  "sem_informacao": 5
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Institui a Letra de Crédito para Seguro Rural (LCSR), estabelece normas para sua emissão, tributação e aplicação no financiamento de prêmios de seguro rural e de investimentos de prevenção, mitigação e adaptação a riscos climáticos, e altera as Leis nº 11.076, de 30 de dezembro de 2004, e nº 8.171, de 17 de janeiro de 1991.",
    "apresentacao": "2026-12-14",
-   "situacao": null,
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665046",
    "primeiro_autor": true
   },
@@ -28,7 +28,7 @@
    "ano": 2026,
    "ementa": "Acrescenta dispositivos na Lei nº 14.601, de 19 de junho de 2023, para autorizar os municípios desenvolverem ações de inclusão socioeconômica destinadas às famílias inscritas no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico) e alterar a regra de transição aplicável às famílias beneficiárias do Programa Bolsa Família que ultrapassarem o limite de elegibilidade.",
    "apresentacao": "2026-12-01",
-   "situacao": "Aguardando Autorização do Despacho",
+   "situacao": "Aguardando Chancela e Publicação do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660929",
@@ -171,7 +171,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025 para manutenção do adequado tratamento tributário às cooperativas de crédito.",
    "apresentacao": "2026-12-03",
-   "situacao": "Aguardando Autorização do Despacho",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662080",

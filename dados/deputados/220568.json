@@ -2,10 +2,10 @@
  "id": 220568,
  "resumo": {
   "lei": 2,
-  "aprovado": 2,
-  "tramitacao": 103,
+  "aprovado": 3,
+  "tramitacao": 102,
   "encerrado": 11,
-  "sem_informacao": 1
+  "sem_informacao": 2
  },
  "projetos": [
   {
@@ -15,7 +15,7 @@
    "ano": 2026,
    "ementa": "Susta os efeitos da Portaria SG/PR nº 218, de 16 de novembro de 2026, que institui o Observatório Nacional da Participação Digital, no âmbito da Secretaria-Geral da Presidência da República.",
    "apresentacao": "2026-12-01",
-   "situacao": "Aguardando Autorização do Despacho",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660949",
@@ -32,6 +32,19 @@
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626866",
+   "primeiro_autor": true
+  },
+  {
+   "id": 2668137,
+   "sigla": "PLP",
+   "numero": 373,
+   "ano": 2026,
+   "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para incluir a água potável industrializada destinada ao consumo humano na Cesta Básica Nacional de Alimentos, com redução a zero das alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS).",
+   "apresentacao": "2026-12-21",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668137",
    "primeiro_autor": true
   },
   {
@@ -353,9 +366,9 @@
    "ano": 2025,
    "ementa": "Dispõe sobre a unificação obrigatória do teor das certidões dos feitos distribuídos de natureza civil ou criminal no âmbito dos diversos órgãos e tribunais do Poder Judiciário da União ou dos Estados em um único documento com validade em todo o território nacional para os diversos fins indicados em lei.",
    "apresentacao": "2025-02-05",
-   "situacao": "Aguardando Recurso",
+   "situacao": "Aguardando Envio à Redação Final",
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483085",
    "primeiro_autor": true
   },
@@ -704,7 +717,7 @@
    "ano": 2024,
    "ementa": "Obriga o Sistema Único de Saúde a garantir a realização da reversão da cirurgia de mudança de sexo.",
    "apresentacao": "2024-07-02",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2444647",

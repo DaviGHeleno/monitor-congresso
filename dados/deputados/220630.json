@@ -3,7 +3,7 @@
  "resumo": {
   "lei": 2,
   "aprovado": 4,
-  "tramitacao": 165,
+  "tramitacao": 166,
   "encerrado": 10,
   "sem_informacao": 13
  },
@@ -54,7 +54,7 @@
    "ano": 2026,
    "ementa": "Define antissemitismo com a finalidade de instruir as políticas públicas nacionais.",
    "apresentacao": "2026-03-26",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612333",
@@ -202,6 +202,19 @@
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605498",
    "primeiro_autor": true
+  },
+  {
+   "id": 2668448,
+   "sigla": "PEC",
+   "numero": 30,
+   "ano": 2026,
+   "ementa": "Dá nova redação ao inciso III do Título I do artigo 1º da Constituição Federal, para conferir dignidade aos seres não humanos, acrescenta o capítulo VI ao Título II e dá nova redação ao artigo 225 e seu parágrafo 4°, para conferir direitos fundamentais aos seres pertencentes à natureza e necessários para sua preservação.",
+   "apresentacao": "2026-12-22",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668448",
+   "primeiro_autor": false
   },
   {
    "id": 2633488,
@@ -834,9 +847,9 @@
    "ano": 2024,
    "ementa": "Acrescenta o art. 71-A na Lei nº 9.503, de 23 de setembro de 1997 – Código de Trânsito Brasileiro.",
    "apresentacao": "2024-12-06",
-   "situacao": null,
+   "situacao": "Aguardando Recurso",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476597",
    "primeiro_autor": true
   },

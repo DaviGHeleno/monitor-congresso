@@ -3,11 +3,24 @@
  "resumo": {
   "lei": 4,
   "aprovado": 4,
-  "tramitacao": 61,
+  "tramitacao": 62,
   "encerrado": 5,
-  "sem_informacao": 14
+  "sem_informacao": 15
  },
  "projetos": [
+  {
+   "id": 2668191,
+   "sigla": "PL",
+   "numero": 6815,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 9.250, de 26 de dezembro de 1995, para elevar a alíquota da tributação mínima para as pessoas físicas que auferem renda anual superior a R$ 1.200.000 (um milhão e duzentos mil reais).",
+   "apresentacao": "2026-12-22",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668191",
+   "primeiro_autor": false
+  },
   {
    "id": 2667175,
    "sigla": "PL",
@@ -41,9 +54,9 @@
    "ano": 2026,
    "ementa": "Institui o Dia Nacional da Escrevivência.",
    "apresentacao": "2026-12-16",
-   "situacao": null,
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666537",
    "primeiro_autor": true
   },
@@ -171,7 +184,7 @@
    "ano": 2026,
    "ementa": "Institui medidas de prevenção e enfrentamento à discriminação por idade em sua dimensão interseccional, assim entendida aquela agravada quando associada a gênero, raça, cor, deficiência, origem social ou territorial, em complemento à Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), e dá outras providências.",
    "apresentacao": "2026-08-12",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643119",
@@ -340,7 +353,7 @@
    "ano": 2026,
    "ementa": "Dispõe sobre o reconhecimento, valorização, proteção previdenciária e salvaguarda do ofício, saberes e práticas das parteiras tradicionais como atividade essencial à reprodução social, cultural e comunitária, e dá outras providências, nos termos da Constituição Federal.",
    "apresentacao": "2026-03-30",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612861",
@@ -487,6 +500,19 @@
    "situacao_data": null,
    "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606313",
+   "primeiro_autor": false
+  },
+  {
+   "id": 2668448,
+   "sigla": "PEC",
+   "numero": 30,
+   "ano": 2026,
+   "ementa": "Dá nova redação ao inciso III do Título I do artigo 1º da Constituição Federal, para conferir dignidade aos seres não humanos, acrescenta o capítulo VI ao Título II e dá nova redação ao artigo 225 e seu parágrafo 4°, para conferir direitos fundamentais aos seres pertencentes à natureza e necessários para sua preservação.",
+   "apresentacao": "2026-12-22",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668448",
    "primeiro_autor": false
   },
   {

@@ -5,7 +5,7 @@
   "aprovado": 2,
   "tramitacao": 48,
   "encerrado": 3,
-  "sem_informacao": 4
+  "sem_informacao": 5
  },
  "projetos": [
   {
@@ -15,7 +15,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para estabelecer garantias de encaminhamento profissional protegido, reconhecimento de competências e acompanhamento da permanência no trabalho de mulheres em situação de violência doméstica e familiar.",
    "apresentacao": "2026-12-07",
-   "situacao": "Aguardando Autorização do Despacho",
+   "situacao": "Aguardando Chancela e Publicação do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662555",
@@ -28,7 +28,7 @@
    "ano": 2026,
    "ementa": "Institui a Política Nacional de Proteção Previdenciária e Assistencial à Mulher Vítima de Violência Doméstica e Familiar, disciplina o Benefício de Afastamento Preventivo e altera as Leis nº 8.213, de 24 de julho de 1991, nº 8.742, de 7 de dezembro de 1993, e nº 11.340, de 7 de agosto de 2006.",
    "apresentacao": "2026-11-25",
-   "situacao": "Aguardando Autorização do Despacho",
+   "situacao": "Aguardando Chancela e Publicação do Despacho",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660014",
@@ -93,7 +93,7 @@
    "ano": 2026,
    "ementa": "Institui, no âmbito da Política Nacional de Mobilidade Urbana, o Programa Transporte Seguro para Elas, destinado à promoção de espaços seguros de prevenção à violência, ao assédio e a outras formas de abuso contra mulheres no serviço de transporte coletivo público de passageiros, e dá outras providências.",
    "apresentacao": "2026-04-07",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613749",
@@ -149,6 +149,19 @@
    "situacao_data": null,
    "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606313",
+   "primeiro_autor": false
+  },
+  {
+   "id": 2668448,
+   "sigla": "PEC",
+   "numero": 30,
+   "ano": 2026,
+   "ementa": "Dá nova redação ao inciso III do Título I do artigo 1º da Constituição Federal, para conferir dignidade aos seres não humanos, acrescenta o capítulo VI ao Título II e dá nova redação ao artigo 225 e seu parágrafo 4°, para conferir direitos fundamentais aos seres pertencentes à natureza e necessários para sua preservação.",
+   "apresentacao": "2026-12-22",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668448",
    "primeiro_autor": false
   },
   {

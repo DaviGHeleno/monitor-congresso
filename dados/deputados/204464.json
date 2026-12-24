@@ -3,11 +3,50 @@
  "resumo": {
   "lei": 2,
   "aprovado": 7,
-  "tramitacao": 98,
+  "tramitacao": 99,
   "encerrado": 9,
-  "sem_informacao": 15
+  "sem_informacao": 18
  },
  "projetos": [
+  {
+   "id": 2668549,
+   "sigla": "PL",
+   "numero": 6936,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 9.096, de 19 de setembro de 1995 (Lei dos Partidos Políticos), para dispor sobre a prevenção e o enfrentamento da violência política de gênero e de raça no âmbito intrapartidário, e a Lei nº 15.409, de 20 de maio de 2026, para incluir os condenados por violência política contra a mulher no Cadastro Nacional de Pessoas Condenadas por Violência contra a Mulher (CNVM), e a Lei nº 4.737, de 15 de julho de 1965, para incluir dirigentes e pré-candidatas na tipificação do crime de violência política contra a mulher.",
+   "apresentacao": "2026-12-22",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668549",
+   "primeiro_autor": false
+  },
+  {
+   "id": 2667648,
+   "sigla": "PL",
+   "numero": 6482,
+   "ano": 2026,
+   "ementa": "Institui a Conferência Nacional dos Povos e Comunidades Tradicionais como instância periódica de participação social, debate e formulação de propostas para o aprimoramento das políticas públicas destinadas a esses povos e comunidades.",
+   "apresentacao": "2026-12-21",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667648",
+   "primeiro_autor": false
+  },
+  {
+   "id": 2667647,
+   "sigla": "PL",
+   "numero": 6481,
+   "ano": 2026,
+   "ementa": "Institui o Programa Nacional de Educação em Navegação Fluvial (PNENF) e estabelece diretrizes para a formação e a qualificação de pessoas envolvidas na navegação interior.",
+   "apresentacao": "2026-12-21",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667647",
+   "primeiro_autor": false
+  },
   {
    "id": 2667468,
    "sigla": "PL",
@@ -28,9 +67,9 @@
    "ano": 2026,
    "ementa": "Institui o Dia Nacional da Escrevivência.",
    "apresentacao": "2026-12-16",
-   "situacao": null,
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666537",
    "primeiro_autor": false
   },
@@ -223,7 +262,7 @@
    "ano": 2026,
    "ementa": "Dispõe sobre o fomento, a adequação de espaços e a estruturação de redes de apoio para mulheres mães, responsáveis legais e cuidadoras principais, na Cultura Hip-Hop e nas manifestações culturais urbanas de ocupação do espaço público.",
    "apresentacao": "2026-03-11",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608256",
@@ -327,7 +366,7 @@
    "ano": 2026,
    "ementa": "Altera o Código de Ética e Decoro Parlamentar da Câmara dos Deputados e o Regulamento do Conselho de Ética e Decoro Parlamentar da Câmara dos Deputados para prever o conceito de violência política de gênero e raça e outras disposições correlatas.",
    "apresentacao": "2026-12-02",
-   "situacao": "Aguardando Autorização do Despacho",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661427",
@@ -344,6 +383,19 @@
    "situacao_data": null,
    "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606313",
+   "primeiro_autor": false
+  },
+  {
+   "id": 2668448,
+   "sigla": "PEC",
+   "numero": 30,
+   "ano": 2026,
+   "ementa": "Dá nova redação ao inciso III do Título I do artigo 1º da Constituição Federal, para conferir dignidade aos seres não humanos, acrescenta o capítulo VI ao Título II e dá nova redação ao artigo 225 e seu parágrafo 4°, para conferir direitos fundamentais aos seres pertencentes à natureza e necessários para sua preservação.",
+   "apresentacao": "2026-12-22",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668448",
    "primeiro_autor": false
   },
   {

@@ -3,11 +3,37 @@
  "resumo": {
   "lei": 2,
   "aprovado": 4,
-  "tramitacao": 119,
+  "tramitacao": 120,
   "encerrado": 8,
-  "sem_informacao": 10
+  "sem_informacao": 12
  },
  "projetos": [
+  {
+   "id": 2668548,
+   "sigla": "PL",
+   "numero": 6935,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 15.432, de 13 de junho de 2026, para instituir a reparação automática devida aos passageiros em casos de atraso, interrupção e acidente na prestação do serviço de transporte público coletivo.",
+   "apresentacao": "2026-12-22",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668548",
+   "primeiro_autor": true
+  },
+  {
+   "id": 2668121,
+   "sigla": "PL",
+   "numero": 6802,
+   "ano": 2026,
+   "ementa": "Institui o Programa Nacional de Gratuidade no Transporte Rodoviário Interestadual para Mulheres em Situação de Violência de Gênero - Passagem Segura, e dá outras providências.",
+   "apresentacao": "2026-12-21",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668121",
+   "primeiro_autor": true
+  },
   {
    "id": 2667627,
    "sigla": "PL",
@@ -28,7 +54,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 14.620, de 13 de julho de 2023, a Lei nº 11.124, de 16 de junho de 2005, e a Lei nº 15.069, de 23 de dezembro de 2024, para dispor sobre equipamentos comunitários de cuidado e convivência, como lavanderias coletivas, brinquedotecas, espaços de acolhimento de crianças e creches nos empreendimentos do Programa Minha Casa, Minha Vida e da habitação de interesse social.",
    "apresentacao": "2026-12-01",
-   "situacao": "Aguardando Chancela e Publicação do Despacho",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660860",
@@ -457,9 +483,9 @@
    "ano": 2026,
    "ementa": "Acrescenta o Art. 126-A à Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal) para proibir que o condenado que cumpra pena por crimes contra o Estado Democrático de Direito tenha remição de pena por trabalho em áreas estratégicas de atividade do Estado brasileiro.",
    "apresentacao": "2026-02-02",
-   "situacao": null,
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600153",
    "primeiro_autor": true
   },
@@ -470,7 +496,7 @@
    "ano": 2026,
    "ementa": "Altera o Código de Ética e Decoro Parlamentar da Câmara dos Deputados e o Regulamento do Conselho de Ética e Decoro Parlamentar da Câmara dos Deputados para prever o conceito de violência política de gênero e raça e outras disposições correlatas.",
    "apresentacao": "2026-12-02",
-   "situacao": "Aguardando Autorização do Despacho",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661427",
@@ -487,6 +513,19 @@
    "situacao_data": null,
    "categoria": "aprovado",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606313",
+   "primeiro_autor": false
+  },
+  {
+   "id": 2668448,
+   "sigla": "PEC",
+   "numero": 30,
+   "ano": 2026,
+   "ementa": "Dá nova redação ao inciso III do Título I do artigo 1º da Constituição Federal, para conferir dignidade aos seres não humanos, acrescenta o capítulo VI ao Título II e dá nova redação ao artigo 225 e seu parágrafo 4°, para conferir direitos fundamentais aos seres pertencentes à natureza e necessários para sua preservação.",
+   "apresentacao": "2026-12-22",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668448",
    "primeiro_autor": false
   },
   {

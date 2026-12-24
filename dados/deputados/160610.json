@@ -5,9 +5,22 @@
   "aprovado": 1,
   "tramitacao": 64,
   "encerrado": 2,
-  "sem_informacao": 10
+  "sem_informacao": 12
  },
  "projetos": [
+  {
+   "id": 2668191,
+   "sigla": "PL",
+   "numero": 6815,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 9.250, de 26 de dezembro de 1995, para elevar a alíquota da tributação mínima para as pessoas físicas que auferem renda anual superior a R$ 1.200.000 (um milhão e duzentos mil reais).",
+   "apresentacao": "2026-12-22",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668191",
+   "primeiro_autor": false
+  },
   {
    "id": 2667175,
    "sigla": "PL",
@@ -314,7 +327,7 @@
    "ano": 2026,
    "ementa": "Dispõe sobre o reconhecimento, valorização, proteção previdenciária e salvaguarda do ofício, saberes e práticas das parteiras tradicionais como atividade essencial à reprodução social, cultural e comunitária, e dá outras providências, nos termos da Constituição Federal.",
    "apresentacao": "2026-03-30",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Aguardando Designação de Relator(a)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612861",
@@ -487,6 +500,19 @@
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630791",
+   "primeiro_autor": false
+  },
+  {
+   "id": 2668448,
+   "sigla": "PEC",
+   "numero": 30,
+   "ano": 2026,
+   "ementa": "Dá nova redação ao inciso III do Título I do artigo 1º da Constituição Federal, para conferir dignidade aos seres não humanos, acrescenta o capítulo VI ao Título II e dá nova redação ao artigo 225 e seu parágrafo 4°, para conferir direitos fundamentais aos seres pertencentes à natureza e necessários para sua preservação.",
+   "apresentacao": "2026-12-22",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668448",
    "primeiro_autor": false
   },
   {

@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 0,
   "aprovado": 12,
-  "tramitacao": 166,
+  "tramitacao": 167,
   "encerrado": 16,
-  "sem_informacao": 15
+  "sem_informacao": 14
  },
  "projetos": [
   {
@@ -54,9 +54,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro) para permitir que pessoa não alfabetizada obtenha a Carteira Nacional de Habilitação, e dá outras providências.",
    "apresentacao": "2026-02-02",
-   "situacao": null,
+   "situacao": "Aguardando Recurso",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600076",
    "primeiro_autor": true
   },
@@ -457,7 +457,7 @@
    "ano": 2025,
    "ementa": "Altera o § 2º do art. 21 da Lei 8.212, de 24 de julho de 1991, para prever a alíquota de contribuição de 3% (três por cento) ao segurado facultativo sem renda própria que se dedique exclusivamente ao trabalho doméstico no âmbito de sua residência, desde que pertencente à família de baixa renda.",
    "apresentacao": "2025-05-13",
-   "situacao": "Aguardando Parecer",
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508335",
@@ -561,7 +561,7 @@
    "ano": 2025,
    "ementa": "Institui o selo “Selo Roxo da Luta contra a Adenomiose”, com a finalidade de identificar sociedades empresárias que adotem práticas voltadas à inclusão profissional de pessoa com adenomiose ou de seus pais, cônjuge ou responsável legal, conforme o caso, e dá outras providências.",
    "apresentacao": "2025-04-01",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2491697",

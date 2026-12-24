@@ -5,7 +5,7 @@
   "aprovado": 1,
   "tramitacao": 21,
   "encerrado": 0,
-  "sem_informacao": 3
+  "sem_informacao": 4
  },
  "projetos": [
   {
@@ -61,6 +61,19 @@
    "primeiro_autor": true
   },
   {
+   "id": 2668448,
+   "sigla": "PEC",
+   "numero": 30,
+   "ano": 2026,
+   "ementa": "Dá nova redação ao inciso III do Título I do artigo 1º da Constituição Federal, para conferir dignidade aos seres não humanos, acrescenta o capítulo VI ao Título II e dá nova redação ao artigo 225 e seu parágrafo 4°, para conferir direitos fundamentais aos seres pertencentes à natureza e necessários para sua preservação.",
+   "apresentacao": "2026-12-22",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668448",
+   "primeiro_autor": false
+  },
+  {
    "id": 2665442,
    "sigla": "PEC",
    "numero": 28,
@@ -93,7 +106,7 @@
    "ano": 2025,
    "ementa": "Institui o Sistema Nacional de Prevenção e Combate ao Feminicídio – SINA-FEM, estabelece mecanismos integrados de proteção às mulheres, cria o Alerta Imediato de Risco Feminicida, o Monitoramento Obrigatório do Agressor, o Protocolo Nacional de Execução de Medidas Protetivas, a Rede Nacional de Acolhimento às Mulheres, o Fundo Nacional de Amparo aos Órfãos do Feminicídio, e dá outras providências.",
    "apresentacao": "2025-12-02",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2590135",

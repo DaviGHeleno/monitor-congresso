@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 1,
   "aprovado": 10,
-  "tramitacao": 194,
+  "tramitacao": 196,
   "encerrado": 15,
-  "sem_informacao": 14
+  "sem_informacao": 12
  },
  "projetos": [
   {
@@ -15,9 +15,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 12.340, de 1º de dezembro de 2010, para aperfeiçoar os mecanismos de transferência, planejamento, gestão, distribuição, aplicação e controle dos recursos do Fundo Nacional para Calamidades Públicas, Proteção e Defesa Civil (Funcap).",
    "apresentacao": "2026-12-16",
-   "situacao": null,
+   "situacao": "Aguardando Autorização do Despacho",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667021",
    "primeiro_autor": true
   },
@@ -41,7 +41,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, e a Lei nº 13.756, de 12 de dezembro de 2018, para aprimorar a governança, a gestão baseada em evidências, a racionalização administrativa e a parametrização do uso de inteligência artificial no âmbito do Sistema Único de Segurança Pública, bem como para estabelecer mecanismo de indução financeira conexo a indicadores de desempenho.",
    "apresentacao": "2026-12-03",
-   "situacao": "Aguardando Autorização do Despacho",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661951",
@@ -327,7 +327,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para estabelecer diretrizes de padronização terminológica em atos, documentos e comunicações oficiais da Administração Pública Federal relacionados à saúde da mulher, à maternidade e a categorias biológicas objetivas.",
    "apresentacao": "2026-06-15",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632311",
@@ -652,7 +652,7 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para estabelecer critérios objetivos e avaliação técnica obrigatória nos casos de realocação prisional fundada em autodeclaração superveniente de identidade de gênero, assegurando a proteção integral das pessoas custodiadas e dos profissionais do sistema penitenciário.",
    "apresentacao": "2026-02-23",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603805",
@@ -2004,9 +2004,9 @@
    "ano": 2024,
    "ementa": "Altera o artigo 261 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal Brasileiro, para dispor sobre aquisição, preparação ou utilização de embarcação ou aeronave para ato de violência, inclui o art. 261-A à referida lei, para estabelecer como crime a direção de aeronave sem o devido licenciamento,  revoga os artigos 33 e 35 da Lei nº 3.688, de 3 de outubro de  1941,e dá outras providências.",
    "apresentacao": "2024-07-10",
-   "situacao": null,
+   "situacao": "Pronta para Pauta",
    "situacao_data": null,
-   "categoria": null,
+   "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448532",
    "primeiro_autor": false
   },
@@ -2030,7 +2030,7 @@
    "ano": 2024,
    "ementa": "Obriga o Sistema Único de Saúde a garantir a realização da reversão da cirurgia de mudança de sexo.",
    "apresentacao": "2024-07-02",
-   "situacao": "Aguardando Designação de Relator(a)",
+   "situacao": "Aguardando Parecer",
    "situacao_data": null,
    "categoria": "tramitacao",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2444647",

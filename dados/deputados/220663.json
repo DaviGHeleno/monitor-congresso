@@ -3,11 +3,37 @@
  "resumo": {
   "lei": 3,
   "aprovado": 10,
-  "tramitacao": 35,
+  "tramitacao": 34,
   "encerrado": 2,
-  "sem_informacao": 3
+  "sem_informacao": 6
  },
  "projetos": [
+  {
+   "id": 2668235,
+   "sigla": "PL",
+   "numero": 6837,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, para estabelecer o abatimento proporcional e o desconto compensatório na cobrança pelo serviço público de abastecimento de água em caso de interrupção do fornecimento",
+   "apresentacao": "2026-12-22",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668235",
+   "primeiro_autor": true
+  },
+  {
+   "id": 2668234,
+   "sigla": "PL",
+   "numero": 6832,
+   "ano": 2026,
+   "ementa": "Dispõe sobre a prevenção de ataques de cães contra pessoas e animais de criação ou de companhia nas áreas urbanas e rurais, estabelece normas de guarda responsável, responsabilização civil e administrativa e manejo populacional ético de cães errantes e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 9.099, de 26 de setembro de 1995.",
+   "apresentacao": "2026-12-22",
+   "situacao": null,
+   "situacao_data": null,
+   "categoria": null,
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668234",
+   "primeiro_autor": true
+  },
   {
    "id": 2602373,
    "sigla": "PL",
@@ -15,9 +41,9 @@
    "ano": 2026,
    "ementa": "Altera a Lei nº 7.560, de 19 de dezembro de 1986, e a Lei nº 11.343, de 23 de agosto de 2006, para aperfeiçoar o regime de destinação de bens e valores apreendidos em crimes relacionados ao tráfico de drogas e conexos, garantir repasse automático às unidades responsáveis pela apreensão, disciplinar o uso direto de bens in natura e instituir mecanismos de transparência e controle.",
    "apresentacao": "2026-02-11",
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602373",
    "primeiro_autor": true
   },
