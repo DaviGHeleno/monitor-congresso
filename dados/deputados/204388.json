@@ -3,9 +3,9 @@
  "resumo": {
   "lei": 2,
   "aprovado": 8,
-  "tramitacao": 145,
+  "tramitacao": 144,
   "encerrado": 8,
-  "sem_informacao": 8
+  "sem_informacao": 9
  },
  "projetos": [
   {
@@ -28,9 +28,9 @@
    "ano": 2026,
    "ementa": "Dispõe sobre a importação, por pessoa física, de medicamento sem registro sanitário no Brasil destinado a uso próprio ou individual, altera a Lei nº 6.360, de 23 de setembro de 1976, e estabelece garantias aplicáveis ao controle sanitário dessa modalidade de importação.",
    "apresentacao": "2026-11-10",
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+   "situacao": null,
    "situacao_data": null,
-   "categoria": "tramitacao",
+   "categoria": null,
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652528",
    "primeiro_autor": true
   },
